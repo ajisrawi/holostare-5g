@@ -1,0 +1,6 @@
+* text=auto
+*.png binary
+*.blend binary
+*.zip binary
+*.npz binary
+*.step -diff

@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>HoloStare-5G: 4D holographic staring antenna simulator</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{--bg:#0b0f14;--panel:#121821;--line:#223041;--txt:#d7e2ee;--dim:#8193a7;--acc:#38d3c3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:13px/1.45 system-ui,"Segoe UI",sans-serif}
+header{padding:12px 16px;border-bottom:1px solid var(--line)}
+h1{font-size:16px;margin:0 0 4px;font-weight:600}
+.sub{color:var(--dim);max-width:1100px}
+main{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:12px;padding:12px;max-width:1400px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px;margin-bottom:12px}
+.card h2{font-size:11px;margin:0 0 8px;color:var(--dim);font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+canvas{display:block;width:100%;border-radius:6px;background:#000}
+label{display:block;margin:8px 0 2px;color:var(--dim)}
+select,input[type=range]{width:100%}
+select{background:#0d131b;color:var(--txt);border:1px solid var(--line);border-radius:4px;padding:5px}
+.btns{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+button{background:#17212d;color:var(--txt);border:1px solid var(--line);border-radius:4px;padding:6px 10px;cursor:pointer;font:inherit}
+button:hover{border-color:var(--acc)}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:3px 4px;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}
+tr.sel td{background:#1a2633}
+tbody tr{cursor:pointer}
+.kpi{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.kpi div{background:#0d131b;border:1px solid var(--line);border-radius:6px;padding:6px 8px}
+.kpi b{display:block;font-size:17px}
+.kpi span{color:var(--dim);font-size:11px}
+.legend{display:flex;justify-content:space-between;color:var(--dim);font-size:11px;margin-top:4px}
+.note{color:var(--dim);font-size:12px}
+@media (max-width:900px){main{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <h1>HoloStare-5G: a holographic surface that "stares" at the whole room and focuses 5G into 3D points</h1>
+  <div class="sub">28 GHz, 96×48-element holographic surface (0.51 m × 0.26 m). Users are inside its near field (Rayleigh distance ≈ 61 m), so the surface can focus energy on a point in x, y and depth, not only in a direction. It never scans or sweeps a beam. Every slot it builds a new hologram from the users' uplink pilots, so the focal spots move with the users over time. That's the 4th dimension. Switch the mode to <i>Conventional beam steering</i> to compare against today's MIMO beams that only follow a user's angle.</div>
+</header>
+<main>
+  <section>
+    <div class="card">
+      <h2>Top view: field intensity at slice height <span id="sliceLbl"></span> (antenna at bottom centre)</h2>
+      <canvas id="top" width="660" height="660"></canvas>
+      <div class="legend"><span>−35 dB</span><span>relative field intensity (snapshot of the total radiated field)</span><span>0 dB</span></div>
+    </div>
+    <div class="card">
+      <h2>Side view: vertical slice through the selected user (x = <span id="sideLbl"></span> m)</h2>
+      <canvas id="side" width="660" height="170"></canvas>
+    </div>
+  </section>
+  <aside>
+    <div class="card">
+      <h2>Controls</h2>
+      <label for="mode">Beamforming mode</label>
+      <select id="mode">
+        <option value="zf">Holographic near-field focus, zero-forcing (4D)</option>
+        <option value="mrt">Holographic near-field focus, phase conjugation</option>
+        <option value="ff">Conventional MIMO beam steering (angle only)</option>
+      </select>
+      <label for="nu">Users: <span id="nuV"></span></label>
+      <input id="nu" type="range" min="1" max="6" value="4">
+      <label for="slice">Top-view slice height: <span id="sliceV"></span></label>
+      <input id="slice" type="range" min="-2.4" max="1.8" step="0.1" value="-1.3">
+      <label for="pt">Transmit power: <span id="ptV"></span> dBm</label>
+      <input id="pt" type="range" min="0" max="33" value="20">
+      <label for="spd">Motion speed: <span id="spdV"></span>×</label>
+      <input id="spd" type="range" min="0" max="3" step="0.25" value="1">
+      <div class="btns">
+        <button id="crowd">Moving crowd</button>
+        <button id="ray">Two users on one ray</button>
+        <button id="pause">Pause</button>
+      </div>
+    </div>
+    <div class="card">
+      <h2>Per-user link (click a row to slice through it)</h2>
+      <table>
+        <thead><tr><th>User</th><th>Range</th><th>Height</th><th>SINR</th><th>Rate</th></tr></thead>
+        <tbody id="tb"></tbody>
+      </table>
+      <div class="kpi">
+        <div><b id="sum">–</b><span>sum throughput</span></div>
+        <div><b id="minS">–</b><span>worst-user SINR</span></div>
+        <div><b id="slot">–</b><span>hologram refreshes (slots)</span></div>
+        <div><b id="fps">–</b><span>field map refresh</span></div>
+      </div>
+    </div>
+    <div class="card">
+      <h2>Live hologram on the surface (hue = phase, brightness = amplitude)</h2>
+      <canvas id="holo" width="336" height="168"></canvas>
+      <p class="note">This pattern is the antenna's whole "beamformer". In the holographic modes it is the complex conjugate of the spherical wavefronts arriving from each user's uplink pilot, so it holds each user's direction <i>and</i> distance. Try <b>Two users on one ray</b>: angle-only beams can't separate them, depth focusing can.</p>
+    </div>
+  </aside>
+</main>
+
+<script id="workerSrc" type="text/js-worker">
+// Field solver: sums the spherical wave from every element at every grid point.
+const TB = 4096, COS = new Float32Array(TB), SIN = new Float32Array(TB);
+for (let i = 0; i < TB; i++) { COS[i] = Math.cos(2*Math.PI*i/TB); SIN[i] = Math.sin(2*Math.PI*i/TB); }
+let EX, EY, INVLAM;
+onmessage = (e) => {
+  const d = e.data;
+  if (d.init) { EX = d.ex; EY = d.ey; INVLAM = 1/d.lam; return; }
+  const t0 = performance.now();
+  const wr = d.wr, wi = d.wi, N = EX.length;
+  const outs = d.grids.map((pts) => {
+    const M = pts.length/3, I = new Float32Array(M);
+    for (let m = 0; m < M; m++) {
+      const px = pts[3*m], py = pts[3*m+1], pz = pts[3*m+2], pz2 = pz*pz;
+      let re = 0, im = 0;
+      for (let n = 0; n < N; n++) {
+        const dx = px - EX[n], dy = py - EY[n];
+        const r = Math.sqrt(dx*dx + dy*dy + pz2);
+        const f = r*INVLAM, idx = ((f - Math.floor(f))*TB) | 0;
+        const c = COS[idx], s = -SIN[idx], inv = 1/r;   // e^{-jkr}/r
+        const a = wr[n]*inv, b = wi[n]*inv;
+        re += a*c - b*s; im += a*s + b*c;
+      }
+      I[m] = re*re + im*im;
+    }
+    return I;
+  });
+  postMessage({ outs, ms: performance.now() - t0 }, outs.map(o => o.buffer));
+};
+</script>
+
+<script>
+// ---------- Physics ----------
+const C = 3e8, FREQ = 28e9, LAM = C/FREQ, K0 = 2*Math.PI/LAM;
+const NX = 96, NY = 48, N = NX*NY, DS = LAM/2;
+const EX = new Float32Array(N), EY = new Float32Array(N);
+for (let iy = 0; iy < NY; iy++) for (let ix = 0; ix < NX; ix++) {
+  EX[iy*NX+ix] = (ix-(NX-1)/2)*DS; EY[iy*NX+ix] = (iy-(NY-1)/2)*DS;
+}
+const APX = NX*DS, APY = NY*DS;
+const GEL = Math.pow(10, 5/10);                  // element gain 5 dBi
+const BW = 400e6, NOISE_DBM = -174 + 10*Math.log10(BW) + 7;
+const NOISE_MW = Math.pow(10, NOISE_DBM/10);
+const SE_MAX = 7.4;                               // 256-QAM ceiling, b/s/Hz
+const FLOOR = -2.5;                               // floor height (antenna centre at 0, ~2.5 m up)
+const COLORS = ['#38d3c3','#f0b44c','#e86bd0','#7aa7ff','#8be36b','#ff7b6b'];
+
+// ---------- Scene ----------
+const rnd = (a,b) => a + Math.random()*(b-a);
+let users = [], frozen = false, paused = false, sel = 0, slots = 0;
+function pickWp(u){ u.wp = [rnd(-8,8), u.type==='drone' ? rnd(-0.8,1.6) : u.p[1], rnd(2.5,19)]; }
+function makeUser(i){
+  const type = (i === 2) ? 'drone' : 'person';
+  const u = { id:i+1, type, p:[rnd(-6,6), type==='drone' ? rnd(-0.5,1.5) : rnd(-1.5,-1.1), rnd(3,18)],
+              v:[0,0,0], speed: type==='drone' ? 1.8 : rnd(0.7,1.4), ph: rnd(0, 2*Math.PI) };
+  pickWp(u); return u;
+}
+function crowd(n){ users = []; for (let i = 0; i < n; i++) users.push(makeUser(i)); frozen = false; sel = Math.min(sel, n-1); }
+function oneRay(){
+  // Both users sit exactly on the same line from the antenna centre (same azimuth & elevation)
+  users = [
+    { id:1, type:'person', p:[0,-0.6,4],  v:[0,0,0], speed:0, ph:0.3 },
+    { id:2, type:'person', p:[0,-1.8,12], v:[0,0,0], speed:0, ph:2.1 },
+  ];
+  frozen = true; sel = 0; el('nu').value = 2; el('nuV').textContent = 2;
+}
+function step(dt){
+  if (frozen) return;
+  for (const u of users) {
+    const d = [u.wp[0]-u.p[0], u.wp[1]-u.p[1], u.wp[2]-u.p[2]], L = Math.hypot(...d);
+    if (L < 0.6) { pickWp(u); continue; }
+    const a = Math.min(1, dt*2);
+    for (let i = 0; i < 3; i++) { u.v[i] += (d[i]/L*u.speed - u.v[i])*a; u.p[i] += u.v[i]*dt; }
+  }
+}
+
+// ---------- Channel + precoding (redone every slot from uplink pilots) ----------
+let Hr, Hi, Wr, Wi, Kc = 0;
+function channels(){
+  Kc = users.length; Hr = new Float64Array(Kc*N); Hi = new Float64Array(Kc*N);
+  for (let k = 0; k < Kc; k++) {
+    const p = users[k].p;
+    for (let n = 0; n < N; n++) {
+      const dx = p[0]-EX[n], dy = p[1]-EY[n], dz = p[2];
+      const r = Math.sqrt(dx*dx+dy*dy+dz*dz);
+      const amp = LAM/(4*Math.PI*r)*Math.sqrt(GEL*Math.max(dz/r, 0));
+      const ph = -K0*r;
+      Hr[k*N+n] = amp*Math.cos(ph); Hi[k*N+n] = amp*Math.sin(ph);
+    }
+  }
+}
+function normalize(k, P){
+  let s = 0; for (let n = 0; n < N; n++) s += Wr[k*N+n]**2 + Wi[k*N+n]**2;
+  const g = Math.sqrt(P/s); for (let n = 0; n < N; n++) { Wr[k*N+n] *= g; Wi[k*N+n] *= g; }
+}
+function cinv(Ar, Ai, n){            // complex Gauss-Jordan inverse
+  const w = 2*n, R = new Float64Array(n*w), I = new Float64Array(n*w);
+  for (let i = 0; i < n; i++) { for (let j = 0; j < n; j++) { R[i*w+j] = Ar[i*n+j]; I[i*w+j] = Ai[i*n+j]; } R[i*w+n+i] = 1; }
+  for (let c = 0; c < n; c++) {
+    let pr = c, best = -1;
+    for (let r = c; r < n; r++) { const m = R[r*w+c]**2 + I[r*w+c]**2; if (m > best) { best = m; pr = r; } }
+    if (pr !== c) for (let j = 0; j < w; j++) { [R[c*w+j], R[pr*w+j]] = [R[pr*w+j], R[c*w+j]]; [I[c*w+j], I[pr*w+j]] = [I[pr*w+j], I[c*w+j]]; }
+    const dr = R[c*w+c], di = I[c*w+c], dm = dr*dr + di*di;
+    const ir = dr/dm, ii = -di/dm;
+    for (let j = 0; j < w; j++) { const a = R[c*w+j], b = I[c*w+j]; R[c*w+j] = a*ir - b*ii; I[c*w+j] = a*ii + b*ir; }
+    for (let r = 0; r < n; r++) if (r !== c) {
+      const fr = R[r*w+c], fi = I[r*w+c];
+      if (fr === 0 && fi === 0) continue;
+      for (let j = 0; j < w; j++) { const a = R[c*w+j], b = I[c*w+j]; R[r*w+j] -= fr*a - fi*b; I[r*w+j] -= fr*b + fi*a; }
+    }
+  }
+  const Or = new Float64Array(n*n), Oi = new Float64Array(n*n);
+  for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) { Or[i*n+j] = R[i*w+n+j]; Oi[i*n+j] = I[i*w+n+j]; }
+  return [Or, Oi];
+}
+function precode(mode, Pmw){
+  const K = Kc; Wr = new Float64Array(K*N); Wi = new Float64Array(K*N);
+  if (!K) return;
+  if (mode === 'mrt') {
+    for (let i = 0; i < K*N; i++) { Wr[i] = Hr[i]; Wi[i] = -Hi[i]; }
+  } else if (mode === 'ff') {
+    for (let k = 0; k < K; k++) {
+      const p = users[k].p, R = Math.hypot(...p), u = p[0]/R, v = p[1]/R;
+      for (let n = 0; n < N; n++) { const ph = -K0*(EX[n]*u + EY[n]*v); Wr[k*N+n] = Math.cos(ph); Wi[k*N+n] = Math.sin(ph); }
+    }
+  } else { // zero-forcing on the exact near-field (spherical-wave) channels
+    const Gr = new Float64Array(K*K), Gi = new Float64Array(K*K);
+    for (let i = 0; i < K; i++) for (let j = 0; j < K; j++) {
+      let sr = 0, si = 0;
+      for (let n = 0; n < N; n++) { const ar = Hr[i*N+n], ai = Hi[i*N+n], br = Hr[j*N+n], bi = -Hi[j*N+n]; sr += ar*br - ai*bi; si += ar*bi + ai*br; }
+      Gr[i*K+j] = sr; Gi[i*K+j] = si;
+    }
+    const [Ir, Ii] = cinv(Gr, Gi, K);
+    for (let k = 0; k < K; k++) for (let n = 0; n < N; n++) {
+      let sr = 0, si = 0;
+      for (let j = 0; j < K; j++) { const ar = Hr[j*N+n], ai = -Hi[j*N+n], br = Ir[j*K+k], bi = Ii[j*K+k]; sr += ar*br - ai*bi; si += ar*bi + ai*br; }
+      Wr[k*N+n] = sr; Wi[k*N+n] = si;
+    }
+  }
+  for (let k = 0; k < K; k++) normalize(k, Pmw/K);
+}
+function linkStats(){
+  const K = Kc, out = [];
+  for (let k = 0; k < K; k++) {
+    let sig = 0, intf = 0;
+    for (let j = 0; j < K; j++) {
+      let re = 0, im = 0;
+      for (let n = 0; n < N; n++) { const a = Hr[k*N+n], b = Hi[k*N+n], c = Wr[j*N+n], d = Wi[j*N+n]; re += a*c - b*d; im += a*d + b*c; }
+      const p = re*re + im*im; if (j === k) sig = p; else intf += p;
+    }
+    const sinr = sig/(intf + NOISE_MW);
+    const db = 10*Math.log10(sinr);
+    out.push({ sinr, db: Math.abs(db) < 0.05 ? 0 : db, rate: BW*Math.min(Math.log2(1+sinr), SE_MAX) });
+  }
+  return out;
+}
+
+// ---------- Field-map worker ----------
+const worker = new Worker(URL.createObjectURL(new Blob([el('workerSrc').textContent], {type:'text/javascript'})));
+worker.postMessage({ init:true, ex:EX, ey:EY, lam:LAM });
+const TOP = { nx:80, nz:80, x0:-10, x1:10, z0:0.3, z1:21 };
+const SIDE = { nz:100, ny:26, z0:0.3, z1:21, y0:FLOOR, y1:2 };
+let busy = false, lastField = null, fieldMs = 0, fieldStamp = 0, fieldRate = 0;
+function requestField(){
+  if (busy || !Kc) return;
+  busy = true;
+  const sy = +el('slice').value, sx = users[sel] ? users[sel].p[0] : 0;
+  const top = new Float32Array(TOP.nx*TOP.nz*3);
+  for (let j = 0; j < TOP.nz; j++) for (let i = 0; i < TOP.nx; i++) {
+    const m = (j*TOP.nx+i)*3;
+    top[m] = TOP.x0 + (TOP.x1-TOP.x0)*i/(TOP.nx-1); top[m+1] = sy; top[m+2] = TOP.z0 + (TOP.z1-TOP.z0)*j/(TOP.nz-1);
+  }
+  const side = new Float32Array(SIDE.nz*SIDE.ny*3);
+  for (let j = 0; j < SIDE.ny; j++) for (let i = 0; i < SIDE.nz; i++) {
+    const m = (j*SIDE.nz+i)*3;
+    side[m] = sx; side[m+1] = SIDE.y0 + (SIDE.y1-SIDE.y0)*j/(SIDE.ny-1); side[m+2] = SIDE.z0 + (SIDE.z1-SIDE.z0)*i/(SIDE.nz-1);
+  }
+  // Snapshot of the total field: each user's stream with its own symbol phase
+  const wr = new Float32Array(N), wi = new Float32Array(N);
+  for (let k = 0; k < Kc; k++) {
+    const c = Math.cos(users[k].ph), s = Math.sin(users[k].ph);
+    for (let n = 0; n < N; n++) { wr[n] += Wr[k*N+n]*c - Wi[k*N+n]*s; wi[n] += Wr[k*N+n]*s + Wi[k*N+n]*c; }
+  }
+  worker.postMessage({ wr, wi, grids:[top, side], sx, sy }, [wr.buffer, wi.buffer, top.buffer, side.buffer]);
+}
+worker.onmessage = (e) => {
+  busy = false; lastField = e.data.outs; fieldMs = e.data.ms;
+  const now = performance.now(); if (fieldStamp) fieldRate = 0.7*fieldRate + 0.3*(1000/(now-fieldStamp)); fieldStamp = now;
+  drawField();
+};
+
+// ---------- Drawing ----------
+function el(id){ return document.getElementById(id); }
+function cmap(t){ // dark → purple → orange → yellow
+  const st = [[0,0,0,4],[0.3,60,15,100],[0.6,190,55,80],[0.82,250,150,30],[1,252,250,180]];
+  t = Math.max(0, Math.min(1, t));
+  for (let i = 1; i < st.length; i++) if (t <= st[i][0]) {
+    const a = st[i-1], b = st[i], f = (t-a[0])/(b[0]-a[0]);
+    return [a[1]+(b[1]-a[1])*f, a[2]+(b[2]-a[2])*f, a[3]+(b[3]-a[3])*f];
+  }
+  return st[st.length-1].slice(1);
+}
+function heat(arr, w, h, ref){
+  const off = document.createElement('canvas'); off.width = w; off.height = h;
+  const ctx = off.getContext('2d'), img = ctx.createImageData(w, h);
+  for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) {
+    const v = arr[j*w+i], db = 10*Math.log10(v/ref + 1e-12);
+    const [r,g,b] = cmap((db+35)/35), o = ((h-1-j)*w+i)*4;   // flip so +z / +y is up
+    img.data[o]=r; img.data[o+1]=g; img.data[o+2]=b; img.data[o+3]=255;
+  }
+  ctx.putImageData(img, 0, 0); return off;
+}
+function drawField(){
+  if (!lastField) return;
+  const [T, S] = lastField;
+  let ref = 0; for (const v of T) ref = Math.max(ref, v); for (const v of S) ref = Math.max(ref, v);
+  const tc = el('top'), tx = tc.getContext('2d');
+  tx.imageSmoothingEnabled = true; tx.drawImage(heat(T, TOP.nx, TOP.nz, ref), 0, 0, tc.width, tc.height);
+  const sc = el('side'), sxc = sc.getContext('2d');
+  sxc.imageSmoothingEnabled = true; sxc.drawImage(heat(S, SIDE.nz, SIDE.ny, ref), 0, 0, sc.width, sc.height);
+  overlays();
+}
+const topXY = (x, z) => { const c = el('top'); return [(x-TOP.x0)/(TOP.x1-TOP.x0)*c.width, c.height - (z-TOP.z0)/(TOP.z1-TOP.z0)*c.height]; };
+const sideXY = (z, y) => { const c = el('side'); return [(z-SIDE.z0)/(SIDE.z1-SIDE.z0)*c.width, c.height - (y-SIDE.y0)/(SIDE.y1-SIDE.y0)*c.height]; };
+function overlays(){
+  const sy = +el('slice').value, stats = lastStats || [];
+  const t = el('top').getContext('2d');
+  t.font = '12px system-ui'; t.lineWidth = 2;
+  // grid
+  t.strokeStyle = 'rgba(255,255,255,0.07)'; t.lineWidth = 1;
+  for (let z = 5; z <= 20; z += 5) { const [, y] = topXY(0, z); t.beginPath(); t.moveTo(0, y); t.lineTo(el('top').width, y); t.stroke(); t.fillStyle = 'rgba(255,255,255,0.35)'; t.fillText(z+' m', 4, y-3); }
+  // antenna
+  const [a0] = topXY(-APX/2, 0), [a1, ay] = topXY(APX/2, 0);
+  t.fillStyle = '#fff'; t.fillRect(a0-3, ay-6, a1-a0+6, 6);
+  users.forEach((u, k) => {
+    const [px, py] = topXY(u.p[0], u.p[2]), inSlice = Math.abs(u.p[1]-sy) < 0.35;
+    t.strokeStyle = COLORS[k%6]; t.lineWidth = 2;
+    t.beginPath(); t.arc(px, py, 11, 0, 2*Math.PI); t.setLineDash(inSlice ? [] : [3,3]); t.stroke(); t.setLineDash([]);
+    t.fillStyle = COLORS[k%6];
+    const s = stats[k] ? ` ${stats[k].db.toFixed(1)} dB` : '';
+    t.fillText(`U${u.id}${u.type==='drone'?' (drone)':''}${s}`, px+14, py+4);
+  });
+  if (mode() === 'ff') { // show where the angle-only beams point
+    t.strokeStyle = 'rgba(255,255,255,0.25)'; t.setLineDash([4,4]);
+    users.forEach(u => { const [x0, y0] = topXY(0, 0), R = Math.hypot(u.p[0], u.p[2]), [x1, y1] = topXY(u.p[0]/R*30, u.p[2]/R*30); t.beginPath(); t.moveTo(x0, y0); t.lineTo(x1, y1); t.stroke(); });
+    t.setLineDash([]);
+  }
+  // side view
+  const s = el('side').getContext('2d'), sx = users[sel] ? users[sel].p[0] : 0;
+  s.font = '12px system-ui';
+  const [, fy] = sideXY(0, FLOOR + 0.02);
+  s.strokeStyle = 'rgba(255,255,255,0.3)'; s.beginPath(); s.moveTo(0, fy); s.lineTo(el('side').width, fy); s.stroke();
+  const [, sly] = sideXY(0, sy); s.setLineDash([5,5]); s.strokeStyle = 'rgba(255,255,255,0.25)'; s.beginPath(); s.moveTo(0, sly); s.lineTo(el('side').width, sly); s.stroke(); s.setLineDash([]);
+  const [p0x, p0y] = sideXY(0, APY/2), [, p1y] = sideXY(0, -APY/2);
+  s.fillStyle = '#fff'; s.fillRect(p0x, p0y, 5, p1y-p0y);
+  users.forEach((u, k) => {
+    if (Math.abs(u.p[0]-sx) > 0.6) return;
+    const [px, py] = sideXY(u.p[2], u.p[1]);
+    s.strokeStyle = COLORS[k%6]; s.lineWidth = 2; s.beginPath(); s.arc(px, py, 8, 0, 2*Math.PI); s.stroke();
+    s.fillStyle = COLORS[k%6]; s.fillText('U'+u.id, px+11, py+4);
+  });
+  el('sliceLbl').textContent = `${(sy-FLOOR).toFixed(1)} m above floor`;
+  el('sideLbl').textContent = sx.toFixed(1);
+}
+function drawHolo(){
+  const c = el('holo'), ctx = c.getContext('2d'), off = document.createElement('canvas');
+  off.width = NX; off.height = NY; const o = off.getContext('2d'), img = o.createImageData(NX, NY);
+  const wr = new Float32Array(N), wi = new Float32Array(N); let mx = 1e-30;
+  for (let k = 0; k < Kc; k++) { const cc = Math.cos(users[k].ph), ss = Math.sin(users[k].ph);
+    for (let n = 0; n < N; n++) { wr[n] += Wr[k*N+n]*cc - Wi[k*N+n]*ss; wi[n] += Wr[k*N+n]*ss + Wi[k*N+n]*cc; } }
+  for (let n = 0; n < N; n++) mx = Math.max(mx, Math.hypot(wr[n], wi[n]));
+  for (let iy = 0; iy < NY; iy++) for (let ix = 0; ix < NX; ix++) {
+    const n = iy*NX+ix, h = (Math.atan2(wi[n], wr[n])/(2*Math.PI) + 1) % 1, v = Math.hypot(wr[n], wi[n])/mx;
+    const [r,g,b] = hsv(h, 0.85, 0.25 + 0.75*v), q = ((NY-1-iy)*NX+ix)*4;
+    img.data[q]=r; img.data[q+1]=g; img.data[q+2]=b; img.data[q+3]=255;
+  }
+  o.putImageData(img, 0, 0); ctx.imageSmoothingEnabled = false; ctx.drawImage(off, 0, 0, c.width, c.height);
+}
+function hsv(h, s, v){ const i = Math.floor(h*6), f = h*6-i, p = v*(1-s), q = v*(1-f*s), t = v*(1-(1-f)*s);
+  const m = [[v,t,p],[q,v,p],[p,v,t],[p,q,v],[t,p,v],[v,p,q]][i%6]; return m.map(x => x*255); }
+
+// ---------- UI ----------
+const mode = () => el('mode').value;
+let lastStats = null, lastUi = 0, lastT = performance.now();
+function fmtRate(b){ return b >= 1e9 ? (b/1e9).toFixed(2)+' Gb/s' : (b/1e6).toFixed(0)+' Mb/s'; }
+function updateTable(){
+  const tb = el('tb'); tb.innerHTML = '';
+  users.forEach((u, k) => {
+    const s = lastStats[k], tr = document.createElement('tr');
+    if (k === sel) tr.className = 'sel';
+    tr.innerHTML = `<td><span style="color:${COLORS[k%6]}">●</span> U${u.id}${u.type==='drone'?' drone':''}</td><td>${Math.hypot(...u.p).toFixed(1)} m</td><td>${(u.p[1]-FLOOR).toFixed(1)} m</td><td>${s.db.toFixed(1)} dB</td><td>${fmtRate(s.rate)}</td>`;
+    tr.onclick = () => { sel = k; updateTable(); };
+    tb.appendChild(tr);
+  });
+  const sum = lastStats.reduce((a, s) => a + s.rate, 0), mn = Math.min(...lastStats.map(s => s.db));
+  el('sum').textContent = fmtRate(sum); el('minS').textContent = mn.toFixed(1)+' dB';
+  el('slot').textContent = slots.toLocaleString();
+  el('fps').textContent = fieldRate ? fieldRate.toFixed(1)+' /s' : '–';
+}
+function syncLabels(){
+  el('nuV').textContent = el('nu').value; el('ptV').textContent = el('pt').value;
+  el('spdV').textContent = el('spd').value; el('sliceV').textContent = `${(+el('slice').value - FLOOR).toFixed(1)} m above floor`;
+}
+el('nu').oninput = () => { syncLabels(); crowd(+el('nu').value); };
+['pt','spd','slice'].forEach(id => el(id).oninput = syncLabels);
+el('crowd').onclick = () => crowd(+el('nu').value);
+el('ray').onclick = () => { oneRay(); el('slice').value = -1.2; syncLabels(); };
+el('pause').onclick = () => { paused = !paused; el('pause').textContent = paused ? 'Resume' : 'Pause'; };
+
+function loop(now){
+  const dt = Math.min(0.05, (now - lastT)/1000); lastT = now;
+  if (!paused) step(dt * +el('spd').value);
+  // One "slot": uplink pilots → spherical-wave channels → new hologram
+  channels(); precode(mode(), Math.pow(10, +el('pt').value/10)); slots++;
+  lastStats = linkStats();
+  requestField();
+  if (now - lastUi > 200) { updateTable(); drawHolo(); lastUi = now; }
+  requestAnimationFrame(loop);
+}
+syncLabels(); crowd(4); requestAnimationFrame(loop);
+</script>
+</body>
+</html>
