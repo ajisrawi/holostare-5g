@@ -1,0 +1,2451 @@
+(pcb HoloStare-D64-frontend
+  (parser
+    (string_quote ")
+    (space_in_quoted_tokens on)
+    (host_cad OpenBoard)
+    (host_version 0.1)
+  )
+  (resolution um 1)
+  (unit um)
+  (structure
+    (layer F.Cu
+      (type signal)
+      (property
+        (index 0)
+      )
+      (direct horizontal)
+    )
+    (layer In1.Cu
+      (type power)
+      (property
+        (index 1)
+      )
+      (direct vertical)
+    )
+    (layer In2.Cu
+      (type signal)
+      (property
+        (index 2)
+      )
+      (direct horizontal)
+    )
+    (layer B.Cu
+      (type power)
+      (property
+        (index 3)
+      )
+      (direct vertical)
+    )
+    (boundary
+      (path pcb 0 0 0 168000 0 168000 92000 0 92000 0 0)
+    )
+    (plane GND
+      (polygon In1.Cu 0 300 300 167700 300 167700 91700 300 91700)
+    )
+    (plane GND
+      (polygon B.Cu 0 300 300 167700 300 167700 91700 300 91700)
+    )
+    (plane GND
+      (polygon F.Cu 0 300 300 167700 300 167700 91700 300 91700)
+    )
+    (via_keepout
+      (circle pcb 1550 21000 23000)
+    )
+    (via_keepout
+      (circle pcb 1550 21000 17500)
+    )
+    (via_keepout
+      (circle pcb 1550 21000 28500)
+    )
+    (via_keepout
+      (circle pcb 1550 63000 23000)
+    )
+    (via_keepout
+      (circle pcb 1550 63000 17500)
+    )
+    (via_keepout
+      (circle pcb 1550 63000 28500)
+    )
+    (via_keepout
+      (circle pcb 1550 105000 23000)
+    )
+    (via_keepout
+      (circle pcb 1550 105000 17500)
+    )
+    (via_keepout
+      (circle pcb 1550 105000 28500)
+    )
+    (via_keepout
+      (circle pcb 1550 147000 23000)
+    )
+    (via_keepout
+      (circle pcb 1550 147000 17500)
+    )
+    (via_keepout
+      (circle pcb 1550 147000 28500)
+    )
+    (via_keepout
+      (circle pcb 1550 21000 69000)
+    )
+    (via_keepout
+      (circle pcb 1550 21000 74500)
+    )
+    (via_keepout
+      (circle pcb 1550 21000 63500)
+    )
+    (via_keepout
+      (circle pcb 1550 63000 69000)
+    )
+    (via_keepout
+      (circle pcb 1550 63000 74500)
+    )
+    (via_keepout
+      (circle pcb 1550 63000 63500)
+    )
+    (via_keepout
+      (circle pcb 1550 105000 69000)
+    )
+    (via_keepout
+      (circle pcb 1550 105000 74500)
+    )
+    (via_keepout
+      (circle pcb 1550 105000 63500)
+    )
+    (via_keepout
+      (circle pcb 1550 147000 69000)
+    )
+    (via_keepout
+      (circle pcb 1550 147000 74500)
+    )
+    (via_keepout
+      (circle pcb 1550 147000 63500)
+    )
+    (via_keepout
+      (circle pcb 1250 123080 44730)
+    )
+    (via_keepout
+      (circle pcb 1250 123080 47270)
+    )
+    (via_keepout
+      (circle pcb 1250 120540 44730)
+    )
+    (via_keepout
+      (circle pcb 1250 120540 47270)
+    )
+    (via_keepout
+      (circle pcb 1250 118000 44730)
+    )
+    (via_keepout
+      (circle pcb 1250 118000 47270)
+    )
+    (via_keepout
+      (circle pcb 1250 115460 44730)
+    )
+    (via_keepout
+      (circle pcb 1250 115460 47270)
+    )
+    (via_keepout
+      (circle pcb 1250 112920 44730)
+    )
+    (via_keepout
+      (circle pcb 1250 112920 47270)
+    )
+    (via_keepout
+      (circle pcb 1250 145810 46000)
+    )
+    (via_keepout
+      (circle pcb 1250 143270 46000)
+    )
+    (via_keepout
+      (circle pcb 1250 140730 46000)
+    )
+    (via_keepout
+      (circle pcb 1250 138190 46000)
+    )
+    (via_keepout
+      (circle pcb 3450 4000 4000)
+    )
+    (via_keepout
+      (circle pcb 3450 164000 4000)
+    )
+    (via_keepout
+      (circle pcb 3450 4000 88000)
+    )
+    (via_keepout
+      (circle pcb 3450 164000 88000)
+    )
+    (via Via[0-3]_500:250_um)
+    (rule
+      (width 200)
+      (clearance 150)
+    )
+  )
+  (placement
+    (component U.FL_Hirose_U.FL-R-SMT-1_Vertical
+      (place J101 2200 29600 front 180
+        (PN "U.FL-R-SMT-1 TX_IN")
+      )
+      (place J102 6640 18000 front 270
+        (PN "U.FL-R-SMT-1 RX_OUT")
+      )
+      (place J201 44200 29600 front 180
+        (PN "U.FL-R-SMT-1 TX_IN")
+      )
+      (place J202 48640 18000 front 270
+        (PN "U.FL-R-SMT-1 RX_OUT")
+      )
+      (place J301 86200 29600 front 180
+        (PN "U.FL-R-SMT-1 TX_IN")
+      )
+      (place J302 90640 18000 front 270
+        (PN "U.FL-R-SMT-1 RX_OUT")
+      )
+      (place J401 128200 29600 front 180
+        (PN "U.FL-R-SMT-1 TX_IN")
+      )
+      (place J402 132640 18000 front 270
+        (PN "U.FL-R-SMT-1 RX_OUT")
+      )
+      (place J501 39800 62400 front 0
+        (PN "U.FL-R-SMT-1 TX_IN")
+      )
+      (place J502 35360 74000 front 90
+        (PN "U.FL-R-SMT-1 RX_OUT")
+      )
+      (place J601 81800 62400 front 0
+        (PN "U.FL-R-SMT-1 TX_IN")
+      )
+      (place J602 77360 74000 front 90
+        (PN "U.FL-R-SMT-1 RX_OUT")
+      )
+      (place J701 123800 62400 front 0
+        (PN "U.FL-R-SMT-1 TX_IN")
+      )
+      (place J702 119360 74000 front 90
+        (PN "U.FL-R-SMT-1 RX_OUT")
+      )
+      (place J801 165800 62400 front 0
+        (PN "U.FL-R-SMT-1 TX_IN")
+      )
+      (place J802 161360 74000 front 90
+        (PN "U.FL-R-SMT-1 RX_OUT")
+      )
+    )
+    (component DFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.6mm
+      (place U106 6390 25000 front 270
+        (PN QPL9547)
+      )
+      (place U104 10250 25500 front 90
+        (PN QPL9547)
+      )
+      (place U206 48390 25000 front 270
+        (PN QPL9547)
+      )
+      (place U204 52250 25500 front 90
+        (PN QPL9547)
+      )
+      (place U306 90390 25000 front 270
+        (PN QPL9547)
+      )
+      (place U304 94250 25500 front 90
+        (PN QPL9547)
+      )
+      (place U406 132390 25000 front 270
+        (PN QPL9547)
+      )
+      (place U404 136250 25500 front 90
+        (PN QPL9547)
+      )
+      (place U506 35610 67000 front 90
+        (PN QPL9547)
+      )
+      (place U504 31750 66500 front 270
+        (PN QPL9547)
+      )
+      (place U606 77610 67000 front 90
+        (PN QPL9547)
+      )
+      (place U604 73750 66500 front 270
+        (PN QPL9547)
+      )
+      (place U706 119610 67000 front 90
+        (PN QPL9547)
+      )
+      (place U704 115750 66500 front 270
+        (PN QPL9547)
+      )
+      (place U806 161610 67000 front 90
+        (PN QPL9547)
+      )
+      (place U804 157750 66500 front 270
+        (PN QPL9547)
+      )
+    )
+    (component C_0402_1005Metric
+      (place C111 6640 21000 front 90
+        (PN 10p)
+      )
+      (place C112 8600 20600 front 0
+        (PN 100n)
+      )
+      (place C101 4700 31000 front 90
+        (PN 10p)
+      )
+      (place C102 13000 29000 front 90
+        (PN 10p)
+      )
+      (place C103 10000 23000 front 90
+        (PN 10p)
+      )
+      (place C104 10000 29200 front 90
+        (PN 10p)
+      )
+      (place C105 16600 31000 front 0
+        (PN 100n)
+      )
+      (place C106 12000 30900 front 90
+        (PN 100n)
+      )
+      (place C110 19600 20600 front 0
+        (PN 100n)
+      )
+      (place C211 48640 21000 front 90
+        (PN 10p)
+      )
+      (place C212 50600 20600 front 0
+        (PN 100n)
+      )
+      (place C201 46700 31000 front 90
+        (PN 10p)
+      )
+      (place C202 55000 29000 front 90
+        (PN 10p)
+      )
+      (place C203 52000 23000 front 90
+        (PN 10p)
+      )
+      (place C204 52000 29200 front 90
+        (PN 10p)
+      )
+      (place C205 58600 31000 front 0
+        (PN 100n)
+      )
+      (place C206 54000 30900 front 90
+        (PN 100n)
+      )
+      (place C210 61600 20600 front 0
+        (PN 100n)
+      )
+      (place C311 90640 21000 front 90
+        (PN 10p)
+      )
+      (place C312 92600 20600 front 0
+        (PN 100n)
+      )
+      (place C301 88700 31000 front 90
+        (PN 10p)
+      )
+      (place C302 97000 29000 front 90
+        (PN 10p)
+      )
+      (place C303 94000 23000 front 90
+        (PN 10p)
+      )
+      (place C304 94000 29200 front 90
+        (PN 10p)
+      )
+      (place C305 100600 31000 front 0
+        (PN 100n)
+      )
+      (place C306 96000 30900 front 90
+        (PN 100n)
+      )
+      (place C310 103600 20600 front 0
+        (PN 100n)
+      )
+      (place C411 132640 21000 front 90
+        (PN 10p)
+      )
+      (place C412 134600 20600 front 0
+        (PN 100n)
+      )
+      (place C401 130700 31000 front 90
+        (PN 10p)
+      )
+      (place C402 139000 29000 front 90
+        (PN 10p)
+      )
+      (place C403 136000 23000 front 90
+        (PN 10p)
+      )
+      (place C404 136000 29200 front 90
+        (PN 10p)
+      )
+      (place C405 142600 31000 front 0
+        (PN 100n)
+      )
+      (place C406 138000 30900 front 90
+        (PN 100n)
+      )
+      (place C410 145600 20600 front 0
+        (PN 100n)
+      )
+      (place C511 35360 71000 front 270
+        (PN 10p)
+      )
+      (place C512 33400 71400 front 180
+        (PN 100n)
+      )
+      (place C501 37300 61000 front 270
+        (PN 10p)
+      )
+      (place C502 29000 63000 front 270
+        (PN 10p)
+      )
+      (place C503 32000 69000 front 270
+        (PN 10p)
+      )
+      (place C504 32000 62800 front 270
+        (PN 10p)
+      )
+      (place C505 25400 61000 front 180
+        (PN 100n)
+      )
+      (place C506 30000 61100 front 270
+        (PN 100n)
+      )
+      (place C510 22400 71400 front 180
+        (PN 100n)
+      )
+      (place C611 77360 71000 front 270
+        (PN 10p)
+      )
+      (place C612 75400 71400 front 180
+        (PN 100n)
+      )
+      (place C601 79300 61000 front 270
+        (PN 10p)
+      )
+      (place C602 71000 63000 front 270
+        (PN 10p)
+      )
+      (place C603 74000 69000 front 270
+        (PN 10p)
+      )
+      (place C604 74000 62800 front 270
+        (PN 10p)
+      )
+      (place C605 67400 61000 front 180
+        (PN 100n)
+      )
+      (place C606 72000 61100 front 270
+        (PN 100n)
+      )
+      (place C610 64400 71400 front 180
+        (PN 100n)
+      )
+      (place C711 119360 71000 front 270
+        (PN 10p)
+      )
+      (place C712 117400 71400 front 180
+        (PN 100n)
+      )
+      (place C701 121300 61000 front 270
+        (PN 10p)
+      )
+      (place C702 113000 63000 front 270
+        (PN 10p)
+      )
+      (place C703 116000 69000 front 270
+        (PN 10p)
+      )
+      (place C704 116000 62800 front 270
+        (PN 10p)
+      )
+      (place C705 109400 61000 front 180
+        (PN 100n)
+      )
+      (place C706 114000 61100 front 270
+        (PN 100n)
+      )
+      (place C710 106400 71400 front 180
+        (PN 100n)
+      )
+      (place C811 161360 71000 front 270
+        (PN 10p)
+      )
+      (place C812 159400 71400 front 180
+        (PN 100n)
+      )
+      (place C801 163300 61000 front 270
+        (PN 10p)
+      )
+      (place C802 155000 63000 front 270
+        (PN 10p)
+      )
+      (place C803 158000 69000 front 270
+        (PN 10p)
+      )
+      (place C804 158000 62800 front 270
+        (PN 10p)
+      )
+      (place C805 151400 61000 front 180
+        (PN 100n)
+      )
+      (place C806 156000 61100 front 270
+        (PN 100n)
+      )
+      (place C810 148400 71400 front 180
+        (PN 100n)
+      )
+    )
+    (component L_0402_1005Metric
+      (place L103 7900 22200 front 0
+        (PN 22n)
+      )
+      (place L101 14500 31000 front 0
+        (PN 22n)
+      )
+      (place L102 11600 28610 front 90
+        (PN 22n)
+      )
+      (place L203 49900 22200 front 0
+        (PN 22n)
+      )
+      (place L201 56500 31000 front 0
+        (PN 22n)
+      )
+      (place L202 53600 28610 front 90
+        (PN 22n)
+      )
+      (place L303 91900 22200 front 0
+        (PN 22n)
+      )
+      (place L301 98500 31000 front 0
+        (PN 22n)
+      )
+      (place L302 95600 28610 front 90
+        (PN 22n)
+      )
+      (place L403 133900 22200 front 0
+        (PN 22n)
+      )
+      (place L401 140500 31000 front 0
+        (PN 22n)
+      )
+      (place L402 137600 28610 front 90
+        (PN 22n)
+      )
+      (place L503 34100 69800 front 180
+        (PN 22n)
+      )
+      (place L501 27500 61000 front 180
+        (PN 22n)
+      )
+      (place L502 30400 63390 front 270
+        (PN 22n)
+      )
+      (place L603 76100 69800 front 180
+        (PN 22n)
+      )
+      (place L601 69500 61000 front 180
+        (PN 22n)
+      )
+      (place L602 72400 63390 front 270
+        (PN 22n)
+      )
+      (place L703 118100 69800 front 180
+        (PN 22n)
+      )
+      (place L701 111500 61000 front 180
+        (PN 22n)
+      )
+      (place L702 114400 63390 front 270
+        (PN 22n)
+      )
+      (place L803 160100 69800 front 180
+        (PN 22n)
+      )
+      (place L801 153500 61000 front 180
+        (PN 22n)
+      )
+      (place L802 156400 63390 front 270
+        (PN 22n)
+      )
+    )
+    (component R_0402_1005Metric
+      (place R102 8000 27600 front 0
+        (PN 0R)
+      )
+      (place R101 8300 23200 front 0
+        (PN 0R)
+      )
+      (place R202 50000 27600 front 0
+        (PN 0R)
+      )
+      (place R201 50300 23200 front 0
+        (PN 0R)
+      )
+      (place R302 92000 27600 front 0
+        (PN 0R)
+      )
+      (place R301 92300 23200 front 0
+        (PN 0R)
+      )
+      (place R402 134000 27600 front 0
+        (PN 0R)
+      )
+      (place R401 134300 23200 front 0
+        (PN 0R)
+      )
+      (place R502 34000 64400 front 180
+        (PN 0R)
+      )
+      (place R501 33700 68800 front 180
+        (PN 0R)
+      )
+      (place R602 76000 64400 front 180
+        (PN 0R)
+      )
+      (place R601 75700 68800 front 180
+        (PN 0R)
+      )
+      (place R702 118000 64400 front 180
+        (PN 0R)
+      )
+      (place R701 117700 68800 front 180
+        (PN 0R)
+      )
+      (place R802 160000 64400 front 180
+        (PN 0R)
+      )
+      (place R801 159700 68800 front 180
+        (PN 0R)
+      )
+    )
+    (component LFCSP-16-1EP_4x4mm_P0.65mm_EP2.4x2.4mm
+      (place U103 16500 22670 front 180
+        (PN HMC849ALP4CE)
+      )
+      (place U203 58500 22670 front 180
+        (PN HMC849ALP4CE)
+      )
+      (place U303 100500 22670 front 180
+        (PN HMC849ALP4CE)
+      )
+      (place U403 142500 22670 front 180
+        (PN HMC849ALP4CE)
+      )
+      (place U503 25500 69330 front 0
+        (PN HMC849ALP4CE)
+      )
+      (place U603 67500 69330 front 0
+        (PN HMC849ALP4CE)
+      )
+      (place U703 109500 69330 front 0
+        (PN HMC849ALP4CE)
+      )
+      (place U803 151500 69330 front 0
+        (PN HMC849ALP4CE)
+      )
+    )
+    (component SOT-89-3
+      (place U105 9000 36000 front 90
+        (PN GVA-84+)
+      )
+      (place U205 51000 36000 front 90
+        (PN GVA-84+)
+      )
+      (place U305 93000 36000 front 90
+        (PN GVA-84+)
+      )
+      (place U405 135000 36000 front 90
+        (PN GVA-84+)
+      )
+      (place U505 33000 56000 front 270
+        (PN GVA-84+)
+      )
+      (place U605 75000 56000 front 270
+        (PN GVA-84+)
+      )
+      (place U705 117000 56000 front 270
+        (PN GVA-84+)
+      )
+      (place U805 159000 56000 front 270
+        (PN GVA-84+)
+      )
+    )
+    (component Pin_D1.3mm_L11.0mm
+      (place P101 21000 23000 front 0
+        (PN "feed: balun card RF")
+      )
+      (place P102 21000 17500 front 0
+        (PN "feed: balun card GND")
+      )
+      (place P103 21000 28500 front 0
+        (PN "feed: balun card GND")
+      )
+      (place P201 63000 23000 front 0
+        (PN "feed: balun card RF")
+      )
+      (place P202 63000 17500 front 0
+        (PN "feed: balun card GND")
+      )
+      (place P203 63000 28500 front 0
+        (PN "feed: balun card GND")
+      )
+      (place P301 105000 23000 front 0
+        (PN "feed: balun card RF")
+      )
+      (place P302 105000 17500 front 0
+        (PN "feed: balun card GND")
+      )
+      (place P303 105000 28500 front 0
+        (PN "feed: balun card GND")
+      )
+      (place P401 147000 23000 front 0
+        (PN "feed: balun card RF")
+      )
+      (place P402 147000 17500 front 0
+        (PN "feed: balun card GND")
+      )
+      (place P403 147000 28500 front 0
+        (PN "feed: balun card GND")
+      )
+      (place P501 21000 69000 front 180
+        (PN "feed: balun card RF")
+      )
+      (place P502 21000 74500 front 180
+        (PN "feed: balun card GND")
+      )
+      (place P503 21000 63500 front 180
+        (PN "feed: balun card GND")
+      )
+      (place P601 63000 69000 front 180
+        (PN "feed: balun card RF")
+      )
+      (place P602 63000 74500 front 180
+        (PN "feed: balun card GND")
+      )
+      (place P603 63000 63500 front 180
+        (PN "feed: balun card GND")
+      )
+      (place P701 105000 69000 front 180
+        (PN "feed: balun card RF")
+      )
+      (place P702 105000 74500 front 180
+        (PN "feed: balun card GND")
+      )
+      (place P703 105000 63500 front 180
+        (PN "feed: balun card GND")
+      )
+      (place P801 147000 69000 front 180
+        (PN "feed: balun card RF")
+      )
+      (place P802 147000 74500 front 180
+        (PN "feed: balun card GND")
+      )
+      (place P803 147000 63500 front 180
+        (PN "feed: balun card GND")
+      )
+    )
+    (component Header_2x5
+      (place J3 118000 46000 front 90
+        (PN "CTRL: 5V GND TXEN GND SW_EN GND")
+      )
+    )
+    (component Header_1x4
+      (place J4 142000 46000 front 90
+        (PN "PWR: +5V +5V GND GND (4 A)")
+      )
+    )
+    (component C_1206
+      (place C93 150000 50000 front 0
+        (PN 22u)
+      )
+      (place C94 150000 42000 front 0
+        (PN 22u)
+      )
+    )
+    (component Hole_3.2mm
+      (place H1 4000 4000 front 0)
+      (place H2 164000 4000 front 0)
+      (place H3 4000 88000 front 0)
+      (place H4 164000 88000 front 0)
+    )
+  )
+  (library
+    (image U.FL_Hirose_U.FL-R-SMT-1_Vertical
+      (outline
+        (path signal 0 -1360 1400 -1360 760)
+      )
+      (outline
+        (path signal 0 -1360 760 -1990 760)
+      )
+      (outline
+        (path signal 0 -1360 -1400 -1360 -760)
+      )
+      (outline
+        (path signal 0 1360 1350 1360 -1350)
+      )
+      (pin Rect[T]Pad_1050x1000_um 1 -1525 0)
+      (pin Rect[T]Pad_2200x1050_um 2 0 1475)
+      (pin Rect[T]Pad_2200x1050_um 2 0 -1475)
+    )
+    (image DFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.6mm
+      (outline
+        (path signal 0 -706 1135 1110 1135)
+      )
+      (outline
+        (path signal 0 1110 -1135 -1110 -1135)
+      )
+      (outline
+        (path signal 0 -1000 1140 -1140 1330 -860 1330 -1000 1140)
+      )
+      (pin Rect[T]Pad_700x250_um 1 -1000 750)
+      (pin Rect[T]Pad_700x250_um 2 -1000 250)
+      (pin Rect[T]Pad_700x250_um 3 -1000 -250)
+      (pin Rect[T]Pad_700x250_um 4 -1000 -750)
+      (pin Rect[T]Pad_700x250_um 5 1000 -750)
+      (pin Rect[T]Pad_700x250_um 6 1000 -250)
+      (pin Rect[T]Pad_700x250_um 7 1000 250)
+      (pin Rect[T]Pad_700x250_um 8 1000 750)
+      (pin Rect[T]Pad_800x1600_um 9 0 0)
+    )
+    (image C_0402_1005Metric
+      (outline
+        (path signal 0 -108 360 108 360)
+      )
+      (outline
+        (path signal 0 -108 -360 108 -360)
+      )
+      (pin Rect[T]Pad_560x620_um 1 -480 0)
+      (pin Rect[T]Pad_560x620_um 2 480 0)
+    )
+    (image L_0402_1005Metric
+      (pin Rect[T]Pad_590x640_um 1 -485 0)
+      (pin Rect[T]Pad_590x640_um 2 485 0)
+    )
+    (image R_0402_1005Metric
+      (outline
+        (path signal 0 -154 380 154 380)
+      )
+      (outline
+        (path signal 0 -154 -380 154 -380)
+      )
+      (pin Rect[T]Pad_540x640_um 1 -510 0)
+      (pin Rect[T]Pad_540x640_um 2 510 0)
+    )
+    (image LFCSP-16-1EP_4x4mm_P0.65mm_EP2.4x2.4mm
+      (outline
+        (path signal 0 -2110 2110 -1410 2110)
+      )
+      (outline
+        (path signal 0 -2110 1410 -2110 2110)
+      )
+      (outline
+        (path signal 0 -2110 -2110 -2110 -1410)
+      )
+      (outline
+        (path signal 0 -1410 -2110 -2110 -2110)
+      )
+      (outline
+        (path signal 0 1410 2110 2110 2110)
+      )
+      (outline
+        (path signal 0 2110 2110 2110 1410)
+      )
+      (outline
+        (path signal 0 2110 -1410 2110 -2110)
+      )
+      (outline
+        (path signal 0 2110 -2110 1410 -2110)
+      )
+      (outline
+        (path signal 0 -2640 980 -2970 740 -2970 1220 -2640 980)
+      )
+      (pin Rect[T]Pad_975x350_um 1 -1887 975)
+      (pin Rect[T]Pad_975x350_um 2 -1887 325)
+      (pin Rect[T]Pad_975x350_um 3 -1887 -325)
+      (pin Rect[T]Pad_975x350_um 4 -1887 -975)
+      (pin Rect[T]Pad_350x975_um 5 -975 -1887)
+      (pin Rect[T]Pad_350x975_um 6 -325 -1887)
+      (pin Rect[T]Pad_350x975_um 7 325 -1887)
+      (pin Rect[T]Pad_350x975_um 8 975 -1887)
+      (pin Rect[T]Pad_975x350_um 9 1888 -975)
+      (pin Rect[T]Pad_975x350_um 10 1888 -325)
+      (pin Rect[T]Pad_975x350_um 11 1888 325)
+      (pin Rect[T]Pad_975x350_um 12 1888 975)
+      (pin Rect[T]Pad_350x975_um 13 975 1888)
+      (pin Rect[T]Pad_350x975_um 14 325 1888)
+      (pin Rect[T]Pad_350x975_um 15 -325 1888)
+      (pin Rect[T]Pad_350x975_um 16 -975 1888)
+      (pin Rect[T]Pad_2400x2400_um 17 0 0)
+    )
+    (image SOT-89-3
+      (outline
+        (path signal 0 -1220 2360 1360 2360)
+      )
+      (outline
+        (path signal 0 1360 1380 1360 2360)
+      )
+      (outline
+        (path signal 0 1360 -1380 1360 -2360)
+      )
+      (outline
+        (path signal 0 1360 -2360 -1360 -2360)
+      )
+      (outline
+        (path signal 0 -1770 2210 -2010 2540 -1530 2540 -1770 2210 -1770 2210)
+      )
+      (pin Rect[T]Pad_1300x900_um 1 -1950 1500)
+      (pin Rect[T]Pad_1475x900_um 2 -1862 0)
+      (pin Rect[T]Pad_1300x900_um 3 -1950 -1500)
+    )
+    (image Pin_D1.3mm_L11.0mm
+      (outline
+        (path signal 0 1601 0 1546 414 1386 800 1132 1132 800 1386 414 1546 0 1601 -414 1546 -800 1386 -1132 1132 -1386 800 -1546 414 -1601 0 -1546 -414 -1386 -800 -1132 -1132 -800 -1386 -414 -1546 0 -1601 414 -1546 800 -1386 1132 -1132 1386 -800 1546 -414 1601 0)
+      )
+      (pin Round[A]Pad_2600_um 1 0 0)
+    )
+    (image Header_2x5
+      (outline
+        (path signal 0 -2540 -6350 2540 -6350 2540 6350 -2540 6350 -2540 -6350)
+      )
+      (pin Rect[A]Pad_1700x1700_um 1 -1270 -5080)
+      (pin Round[A]Pad_1700_um 2 1270 -5080)
+      (pin Round[A]Pad_1700_um 3 -1270 -2540)
+      (pin Round[A]Pad_1700_um 4 1270 -2540)
+      (pin Round[A]Pad_1700_um 5 -1270 0)
+      (pin Round[A]Pad_1700_um 6 1270 0)
+      (pin Round[A]Pad_1700_um 7 -1270 2540)
+      (pin Round[A]Pad_1700_um 8 1270 2540)
+      (pin Round[A]Pad_1700_um 9 -1270 5080)
+      (pin Round[A]Pad_1700_um 10 1270 5080)
+    )
+    (image Header_1x4
+      (outline
+        (path signal 0 -1270 -5080 1270 -5080 1270 5080 -1270 5080 -1270 -5080)
+      )
+      (pin Rect[A]Pad_1700x1700_um 1 0 -3810)
+      (pin Round[A]Pad_1700_um 2 0 -1270)
+      (pin Round[A]Pad_1700_um 3 0 1270)
+      (pin Round[A]Pad_1700_um 4 0 3810)
+    )
+    (image C_1206
+      (outline
+        (path signal 0 -600 1200 600 1200)
+      )
+      (outline
+        (path signal 0 -600 -1200 600 -1200)
+      )
+      (pin Rect[T]Pad_1200x1800_um 1 -1500 0)
+      (pin Rect[T]Pad_1200x1800_um 2 1500 0)
+    )
+    (image Hole_3.2mm
+      (pin Round[A]Pad_6000_um 1 0 0)
+    )
+    (padstack Via[0-3]_500:250_um
+      (shape
+        (circle F.Cu 500)
+      )
+      (shape
+        (circle In1.Cu 500)
+      )
+      (shape
+        (circle In2.Cu 500)
+      )
+      (shape
+        (circle B.Cu 500)
+      )
+      (attach off)
+    )
+    (padstack Rect[T]Pad_1050x1000_um
+      (shape
+        (rect F.Cu -525 -500 525 500)
+      )
+    )
+    (padstack Rect[T]Pad_2200x1050_um
+      (shape
+        (rect F.Cu -1100 -525 1100 525)
+      )
+    )
+    (padstack Rect[T]Pad_700x250_um
+      (shape
+        (rect F.Cu -350 -125 350 125)
+      )
+    )
+    (padstack Rect[T]Pad_800x1600_um
+      (shape
+        (rect F.Cu -400 -800 400 800)
+      )
+    )
+    (padstack Rect[T]Pad_560x620_um
+      (shape
+        (rect F.Cu -280 -310 280 310)
+      )
+    )
+    (padstack Rect[T]Pad_590x640_um
+      (shape
+        (rect F.Cu -295 -320 295 320)
+      )
+    )
+    (padstack Rect[T]Pad_540x640_um
+      (shape
+        (rect F.Cu -270 -320 270 320)
+      )
+    )
+    (padstack Rect[T]Pad_975x350_um
+      (shape
+        (rect F.Cu -487.5 -175 487.5 175)
+      )
+    )
+    (padstack Rect[T]Pad_350x975_um
+      (shape
+        (rect F.Cu -175 -487.5 175 487.5)
+      )
+    )
+    (padstack Rect[T]Pad_2400x2400_um
+      (shape
+        (rect F.Cu -1200 -1200 1200 1200)
+      )
+    )
+    (padstack Rect[T]Pad_1300x900_um
+      (shape
+        (rect F.Cu -650 -450 650 450)
+      )
+    )
+    (padstack Rect[T]Pad_1475x900_um
+      (shape
+        (rect F.Cu -737.5 -450 737.5 450)
+      )
+    )
+    (padstack Round[A]Pad_2600_um
+      (shape
+        (circle F.Cu 2600)
+      )
+      (shape
+        (circle In2.Cu 2600)
+      )
+    )
+    (padstack Rect[A]Pad_1700x1700_um
+      (shape
+        (rect F.Cu -850 -850 850 850)
+      )
+      (shape
+        (rect In2.Cu -850 -850 850 850)
+      )
+    )
+    (padstack Round[A]Pad_1700_um
+      (shape
+        (circle F.Cu 1700)
+      )
+      (shape
+        (circle In2.Cu 1700)
+      )
+    )
+    (padstack Rect[T]Pad_1200x1800_um
+      (shape
+        (rect F.Cu -600 -900 600 900)
+      )
+    )
+    (padstack Round[A]Pad_6000_um
+      (shape
+        (circle F.Cu 6000)
+      )
+      (shape
+        (circle In2.Cu 6000)
+      )
+    )
+  )
+  (network
+    (class RF TXA0 TXB0 TXC0 TXD0 RXA0 RXB0 RXC0 RXD0 RXE0 RXF0 ANT0 TXA1 TXB1 TXC1 TXD1 RXA1 RXB1 RXC1 RXD1 RXE1 RXF1 ANT1 TXA2 TXB2 TXC2 TXD2 RXA2 RXB2 RXC2 RXD2 RXE2 RXF2 ANT2 TXA3 TXB3 TXC3 TXD3 RXA3 RXB3 RXC3 RXD3 RXE3 RXF3 ANT3 TXA4 TXB4 TXC4 TXD4 RXA4 RXB4 RXC4 RXD4 RXE4 RXF4 ANT4 TXA5 TXB5 TXC5 TXD5 RXA5 RXB5 RXC5 RXD5 RXE5 RXF5 ANT5 TXA6 TXB6 TXC6 TXD6 RXA6 RXB6 RXC6 RXD6 RXE6 RXF6 ANT6 TXA7 TXB7 TXC7 TXD7 RXA7 RXB7 RXC7 RXD7 RXE7 RXF7 ANT7
+      (circuit (use_layer F.Cu))
+    )
+    (class DC LNA2VB0 LNAVB0 LNA2VB1 LNAVB1 LNA2VB2 LNAVB2 LNA2VB3 LNAVB3 LNA2VB4 LNAVB4 LNA2VB5 LNAVB5 LNA2VB6 LNAVB6 LNA2VB7 LNAVB7 GND "+5V" TXEN SW_EN
+      (circuit (use_layer F.Cu In2.Cu))
+    )
+    (net TXA0
+      (pins J101-1 C101-1)
+    )
+    (net TXB0
+      (pins C101-2 U105-1)
+    )
+    (net TXC0
+      (pins U105-3 C102-2 L101-1)
+    )
+    (net TXD0
+      (pins C102-1 U103-9)
+    )
+    (net RXA0
+      (pins U103-12 C103-1)
+    )
+    (net RXB0
+      (pins C103-2 U104-2)
+    )
+    (net RXC0
+      (pins U104-7 C104-1 L102-1)
+    )
+    (net RXD0
+      (pins C104-2 U106-2)
+    )
+    (net RXE0
+      (pins U106-7 C111-2 L103-1)
+    )
+    (net RXF0
+      (pins C111-1 J102-1)
+    )
+    (net LNA2VB0
+      (pins U106-1 R102-1)
+    )
+    (net ANT0
+      (pins U103-3 P101-1)
+    )
+    (net LNAVB0
+      (pins U104-1 R101-1)
+    )
+    (net TXA1
+      (pins J201-1 C201-1)
+    )
+    (net TXB1
+      (pins C201-2 U205-1)
+    )
+    (net TXC1
+      (pins U205-3 C202-2 L201-1)
+    )
+    (net TXD1
+      (pins C202-1 U203-9)
+    )
+    (net RXA1
+      (pins U203-12 C203-1)
+    )
+    (net RXB1
+      (pins C203-2 U204-2)
+    )
+    (net RXC1
+      (pins U204-7 C204-1 L202-1)
+    )
+    (net RXD1
+      (pins C204-2 U206-2)
+    )
+    (net RXE1
+      (pins U206-7 C211-2 L203-1)
+    )
+    (net RXF1
+      (pins C211-1 J202-1)
+    )
+    (net LNA2VB1
+      (pins U206-1 R202-1)
+    )
+    (net ANT1
+      (pins U203-3 P201-1)
+    )
+    (net LNAVB1
+      (pins U204-1 R201-1)
+    )
+    (net TXA2
+      (pins J301-1 C301-1)
+    )
+    (net TXB2
+      (pins C301-2 U305-1)
+    )
+    (net TXC2
+      (pins U305-3 C302-2 L301-1)
+    )
+    (net TXD2
+      (pins C302-1 U303-9)
+    )
+    (net RXA2
+      (pins U303-12 C303-1)
+    )
+    (net RXB2
+      (pins C303-2 U304-2)
+    )
+    (net RXC2
+      (pins U304-7 C304-1 L302-1)
+    )
+    (net RXD2
+      (pins C304-2 U306-2)
+    )
+    (net RXE2
+      (pins U306-7 C311-2 L303-1)
+    )
+    (net RXF2
+      (pins C311-1 J302-1)
+    )
+    (net LNA2VB2
+      (pins U306-1 R302-1)
+    )
+    (net ANT2
+      (pins U303-3 P301-1)
+    )
+    (net LNAVB2
+      (pins U304-1 R301-1)
+    )
+    (net TXA3
+      (pins J401-1 C401-1)
+    )
+    (net TXB3
+      (pins C401-2 U405-1)
+    )
+    (net TXC3
+      (pins U405-3 C402-2 L401-1)
+    )
+    (net TXD3
+      (pins C402-1 U403-9)
+    )
+    (net RXA3
+      (pins U403-12 C403-1)
+    )
+    (net RXB3
+      (pins C403-2 U404-2)
+    )
+    (net RXC3
+      (pins U404-7 C404-1 L402-1)
+    )
+    (net RXD3
+      (pins C404-2 U406-2)
+    )
+    (net RXE3
+      (pins U406-7 C411-2 L403-1)
+    )
+    (net RXF3
+      (pins C411-1 J402-1)
+    )
+    (net LNA2VB3
+      (pins U406-1 R402-1)
+    )
+    (net ANT3
+      (pins U403-3 P401-1)
+    )
+    (net LNAVB3
+      (pins U404-1 R401-1)
+    )
+    (net TXA4
+      (pins J501-1 C501-1)
+    )
+    (net TXB4
+      (pins C501-2 U505-1)
+    )
+    (net TXC4
+      (pins U505-3 C502-2 L501-1)
+    )
+    (net TXD4
+      (pins C502-1 U503-9)
+    )
+    (net RXA4
+      (pins U503-12 C503-1)
+    )
+    (net RXB4
+      (pins C503-2 U504-2)
+    )
+    (net RXC4
+      (pins U504-7 C504-1 L502-1)
+    )
+    (net RXD4
+      (pins C504-2 U506-2)
+    )
+    (net RXE4
+      (pins U506-7 C511-2 L503-1)
+    )
+    (net RXF4
+      (pins C511-1 J502-1)
+    )
+    (net LNA2VB4
+      (pins U506-1 R502-1)
+    )
+    (net ANT4
+      (pins U503-3 P501-1)
+    )
+    (net LNAVB4
+      (pins U504-1 R501-1)
+    )
+    (net TXA5
+      (pins J601-1 C601-1)
+    )
+    (net TXB5
+      (pins C601-2 U605-1)
+    )
+    (net TXC5
+      (pins U605-3 C602-2 L601-1)
+    )
+    (net TXD5
+      (pins C602-1 U603-9)
+    )
+    (net RXA5
+      (pins U603-12 C603-1)
+    )
+    (net RXB5
+      (pins C603-2 U604-2)
+    )
+    (net RXC5
+      (pins U604-7 C604-1 L602-1)
+    )
+    (net RXD5
+      (pins C604-2 U606-2)
+    )
+    (net RXE5
+      (pins U606-7 C611-2 L603-1)
+    )
+    (net RXF5
+      (pins C611-1 J602-1)
+    )
+    (net LNA2VB5
+      (pins U606-1 R602-1)
+    )
+    (net ANT5
+      (pins U603-3 P601-1)
+    )
+    (net LNAVB5
+      (pins U604-1 R601-1)
+    )
+    (net TXA6
+      (pins J701-1 C701-1)
+    )
+    (net TXB6
+      (pins C701-2 U705-1)
+    )
+    (net TXC6
+      (pins U705-3 C702-2 L701-1)
+    )
+    (net TXD6
+      (pins C702-1 U703-9)
+    )
+    (net RXA6
+      (pins U703-12 C703-1)
+    )
+    (net RXB6
+      (pins C703-2 U704-2)
+    )
+    (net RXC6
+      (pins U704-7 C704-1 L702-1)
+    )
+    (net RXD6
+      (pins C704-2 U706-2)
+    )
+    (net RXE6
+      (pins U706-7 C711-2 L703-1)
+    )
+    (net RXF6
+      (pins C711-1 J702-1)
+    )
+    (net LNA2VB6
+      (pins U706-1 R702-1)
+    )
+    (net ANT6
+      (pins U703-3 P701-1)
+    )
+    (net LNAVB6
+      (pins U704-1 R701-1)
+    )
+    (net TXA7
+      (pins J801-1 C801-1)
+    )
+    (net TXB7
+      (pins C801-2 U805-1)
+    )
+    (net TXC7
+      (pins U805-3 C802-2 L801-1)
+    )
+    (net TXD7
+      (pins C802-1 U803-9)
+    )
+    (net RXA7
+      (pins U803-12 C803-1)
+    )
+    (net RXB7
+      (pins C803-2 U804-2)
+    )
+    (net RXC7
+      (pins U804-7 C804-1 L802-1)
+    )
+    (net RXD7
+      (pins C804-2 U806-2)
+    )
+    (net RXE7
+      (pins U806-7 C811-2 L803-1)
+    )
+    (net RXF7
+      (pins C811-1 J802-1)
+    )
+    (net LNA2VB7
+      (pins U806-1 R802-1)
+    )
+    (net ANT7
+      (pins U803-3 P801-1)
+    )
+    (net LNAVB7
+      (pins U804-1 R801-1)
+    )
+    (net GND
+      (pins U106-3 U106-4 U106-5 U106-8 U106-9 C112-2 U103-4 U103-6 U103-7 U103-8 U103-10 U103-11 U103-13 U103-14 U103-15 U103-16 U103-17 J101-2 J102-2 U104-3 U104-4 U104-5 U104-8 U104-9 U105-2 P102-1 P103-1 C105-2 C106-2 C110-2 U206-3 U206-4 U206-5 U206-8 U206-9 C212-2 U203-4 U203-6 U203-7 U203-8 U203-10 U203-11 U203-13 U203-14 U203-15 U203-16 U203-17 J201-2 J202-2 U204-3 U204-4 U204-5 U204-8 U204-9 U205-2 P202-1 P203-1 C205-2 C206-2 C210-2 U306-3 U306-4 U306-5 U306-8 U306-9 C312-2 U303-4 U303-6 U303-7 U303-8 U303-10 U303-11 U303-13 U303-14 U303-15 U303-16 U303-17 J301-2 J302-2 U304-3 U304-4 U304-5 U304-8 U304-9 U305-2 P302-1 P303-1 C305-2 C306-2 C310-2 U406-3 U406-4 U406-5 U406-8 U406-9 C412-2 U403-4 U403-6 U403-7 U403-8 U403-10 U403-11 U403-13 U403-14 U403-15 U403-16 U403-17 J401-2 J402-2 U404-3 U404-4 U404-5 U404-8 U404-9 U405-2 P402-1 P403-1 C405-2 C406-2 C410-2 U506-3 U506-4 U506-5 U506-8 U506-9 C512-2 U503-4 U503-6 U503-7 U503-8 U503-10 U503-11 U503-13 U503-14 U503-15 U503-16 U503-17 J501-2 J502-2 U504-3 U504-4 U504-5 U504-8 U504-9 U505-2 P502-1 P503-1 C505-2 C506-2 C510-2 U606-3 U606-4 U606-5 U606-8 U606-9 C612-2 U603-4 U603-6 U603-7 U603-8 U603-10 U603-11 U603-13 U603-14 U603-15 U603-16 U603-17 J601-2 J602-2 U604-3 U604-4 U604-5 U604-8 U604-9 U605-2 P602-1 P603-1 C605-2 C606-2 C610-2 U706-3 U706-4 U706-5 U706-8 U706-9 C712-2 U703-4 U703-6 U703-7 U703-8 U703-10 U703-11 U703-13 U703-14 U703-15 U703-16 U703-17 J701-2 J702-2 U704-3 U704-4 U704-5 U704-8 U704-9 U705-2 P702-1 P703-1 C705-2 C706-2 C710-2 U806-3 U806-4 U806-5 U806-8 U806-9 C812-2 U803-4 U803-6 U803-7 U803-8 U803-10 U803-11 U803-13 U803-14 U803-15 U803-16 U803-17 J801-2 J802-2 U804-3 U804-4 U804-5 U804-8 U804-9 U805-2 P802-1 P803-1 C805-2 C806-2 C810-2 J3-2 J3-4 J3-6 J3-8 J3-10 J4-3 J4-4 C93-2 C94-2)
+    )
+    (net +5V
+      (pins L103-2 R102-2 C112-1 U103-1 L101-2 L102-2 R101-2 C105-1 C106-1 C110-1 L203-2 R202-2 C212-1 U203-1 L201-2 L202-2 R201-2 C205-1 C206-1 C210-1 L303-2 R302-2 C312-1 U303-1 L301-2 L302-2 R301-2 C305-1 C306-1 C310-1 L403-2 R402-2 C412-1 U403-1 L401-2 L402-2 R401-2 C405-1 C406-1 C410-1 L503-2 R502-2 C512-1 U503-1 L501-2 L502-2 R501-2 C505-1 C506-1 C510-1 L603-2 R602-2 C612-1 U603-1 L601-2 L602-2 R601-2 C605-1 C606-1 C610-1 L703-2 R702-2 C712-1 U703-1 L701-2 L702-2 R701-2 C705-1 C706-1 C710-1 L803-2 R802-2 C812-1 U803-1 L801-2 L802-2 R801-2 C805-1 C806-1 C810-1 J3-1 J4-1 J4-2 C93-1 C94-1)
+    )
+    (net TXEN
+      (pins U103-2 U104-6 U106-6 U203-2 U204-6 U206-6 U303-2 U304-6 U306-6 U403-2 U404-6 U406-6 U503-2 U504-6 U506-6 U603-2 U604-6 U606-6 U703-2 U704-6 U706-6 U803-2 U804-6 U806-6 J3-3)
+    )
+    (net SW_EN
+      (pins U103-5 U203-5 U303-5 U403-5 U503-5 U603-5 U703-5 U803-5 J3-5)
+    )
+  )
+  (wiring
+    (wire
+      (path F.Cu 470 3725 29600 4700 29600 4700 30520)
+      (net TXA0)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 4700 31480 4700 32500 7500 32500 7500 34050)
+      (net TXB0)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 10500 34050 10500 32500 13000 32500 13000 29480)
+      (net TXC0)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 13000 31000 14015 31000)
+      (net TXC0)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 13813 23643 14613 23645)
+      (net TXD0)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 13000 28520 13000 23640 13813 23643)
+      (net TXD0)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 14613 21695 13813 21696)
+      (net RXA0)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 13813 21696 10000 21700 10000 22520)
+      (net RXA0)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 10000 23990 10000 24500)
+      (net RXB0)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 10000 23480 10000 23990)
+      (net RXB0)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 10000 26500 10000 27300)
+      (net RXC0)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 10000 27300 10000 28720)
+      (net RXC0)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 10000 28100 11600 28125)
+      (net RXC0)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 6640 26800 6640 26000)
+      (net RXD0)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 10000 29680 10000 30600 6640 30600 6640 26800)
+      (net RXD0)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 6640 24000 6640 23200)
+      (net RXE0)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 6640 23200 6640 21480)
+      (net RXE0)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 6640 22200 7415 22200)
+      (net RXE0)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 6640 20520 6640 19525)
+      (net RXF0)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 200 10500 26500 10500 27200 11100 27450)
+      (net TXEN)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 200 18387 22345 19350 22340)
+      (net TXEN)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 200 6140 24000 6140 23300 5600 23000)
+      (net TXEN)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 18387 22995 19187 22997)
+      (net ANT0)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 19187 22997 21000 23000)
+      (net ANT0)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 45725 29600 46700 29600 46700 30520)
+      (net TXA1)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 46700 31480 46700 32500 49500 32500 49500 34050)
+      (net TXB1)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 52500 34050 52500 32500 55000 32500 55000 29480)
+      (net TXC1)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 55000 31000 56015 31000)
+      (net TXC1)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 55813 23643 56612 23645)
+      (net TXD1)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 55000 28520 55000 23640 55813 23643)
+      (net TXD1)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 56612 21695 55813 21696)
+      (net RXA1)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 55813 21696 52000 21700 52000 22520)
+      (net RXA1)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 52000 23990 52000 24500)
+      (net RXB1)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 52000 23480 52000 23990)
+      (net RXB1)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 52000 26500 52000 27300)
+      (net RXC1)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 52000 27300 52000 28720)
+      (net RXC1)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 52000 28100 53600 28125)
+      (net RXC1)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 48640 26800 48640 26000)
+      (net RXD1)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 52000 29680 52000 30600 48640 30600 48640 26800)
+      (net RXD1)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 48640 24000 48640 23200)
+      (net RXE1)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 48640 23200 48640 21480)
+      (net RXE1)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 48640 22200 49415 22200)
+      (net RXE1)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 48640 20520 48640 19525)
+      (net RXF1)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 200 52500 26500 52500 27200 53100 27450)
+      (net TXEN)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 200 60388 22345 61350 22340)
+      (net TXEN)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 200 48140 24000 48140 23300 47600 23000)
+      (net TXEN)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 60388 22995 61187 22997)
+      (net ANT1)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 61187 22997 63000 23000)
+      (net ANT1)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 87725 29600 88700 29600 88700 30520)
+      (net TXA2)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 88700 31480 88700 32500 91500 32500 91500 34050)
+      (net TXB2)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 94500 34050 94500 32500 97000 32500 97000 29480)
+      (net TXC2)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 97000 31000 98015 31000)
+      (net TXC2)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 97813 23643 98612 23645)
+      (net TXD2)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 97000 28520 97000 23640 97813 23643)
+      (net TXD2)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 98612 21695 97813 21696)
+      (net RXA2)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 97813 21696 94000 21700 94000 22520)
+      (net RXA2)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 94000 23990 94000 24500)
+      (net RXB2)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 94000 23480 94000 23990)
+      (net RXB2)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 94000 26500 94000 27300)
+      (net RXC2)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 94000 27300 94000 28720)
+      (net RXC2)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 94000 28100 95600 28125)
+      (net RXC2)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 90640 26800 90640 26000)
+      (net RXD2)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 94000 29680 94000 30600 90640 30600 90640 26800)
+      (net RXD2)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 90640 24000 90640 23200)
+      (net RXE2)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 90640 23200 90640 21480)
+      (net RXE2)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 90640 22200 91415 22200)
+      (net RXE2)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 90640 20520 90640 19525)
+      (net RXF2)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 200 94500 26500 94500 27200 95100 27450)
+      (net TXEN)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 200 102388 22345 103350 22340)
+      (net TXEN)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 200 90140 24000 90140 23300 89600 23000)
+      (net TXEN)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 102388 22995 103187 22997)
+      (net ANT2)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 103187 22997 105000 23000)
+      (net ANT2)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 129725 29600 130700 29600 130700 30520)
+      (net TXA3)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 130700 31480 130700 32500 133500 32500 133500 34050)
+      (net TXB3)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 136500 34050 136500 32500 139000 32500 139000 29480)
+      (net TXC3)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 139000 31000 140015 31000)
+      (net TXC3)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 139813 23643 140613 23645)
+      (net TXD3)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 139000 28520 139000 23640 139813 23643)
+      (net TXD3)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 140613 21695 139813 21696)
+      (net RXA3)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 139813 21696 136000 21700 136000 22520)
+      (net RXA3)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 136000 23990 136000 24500)
+      (net RXB3)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 136000 23480 136000 23990)
+      (net RXB3)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 136000 26500 136000 27300)
+      (net RXC3)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 136000 27300 136000 28720)
+      (net RXC3)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 136000 28100 137600 28125)
+      (net RXC3)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 132640 26800 132640 26000)
+      (net RXD3)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 136000 29680 136000 30600 132640 30600 132640 26800)
+      (net RXD3)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 132640 24000 132640 23200)
+      (net RXE3)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 132640 23200 132640 21480)
+      (net RXE3)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 132640 22200 133415 22200)
+      (net RXE3)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 132640 20520 132640 19525)
+      (net RXF3)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 200 136500 26500 136500 27200 137100 27450)
+      (net TXEN)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 200 144387 22345 145350 22340)
+      (net TXEN)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 200 132140 24000 132140 23300 131600 23000)
+      (net TXEN)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 144387 22995 145187 22997)
+      (net ANT3)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 145187 22997 147000 23000)
+      (net ANT3)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 38275 62400 37300 62400 37300 61480)
+      (net TXA4)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 37300 60520 37300 59500 34500 59500 34500 57950)
+      (net TXB4)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 31500 57950 31500 59500 29000 59500 29000 62520)
+      (net TXC4)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 29000 61000 27985 61000)
+      (net TXC4)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 28187 68357 27387 68355)
+      (net TXD4)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 29000 63480 29000 68360 28187 68357)
+      (net TXD4)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 27387 70305 28187 70304)
+      (net RXA4)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 28187 70304 32000 70300 32000 69480)
+      (net RXA4)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 32000 68010 32000 67500)
+      (net RXB4)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 32000 68520 32000 68010)
+      (net RXB4)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 32000 65500 32000 64700)
+      (net RXC4)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 32000 64700 32000 63280)
+      (net RXC4)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 32000 63900 30400 63875)
+      (net RXC4)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 35360 65200 35360 66000)
+      (net RXD4)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 32000 62320 32000 61400 35360 61400 35360 65200)
+      (net RXD4)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 35360 68000 35360 68800)
+      (net RXE4)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 35360 68800 35360 70520)
+      (net RXE4)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 35360 69800 34585 69800)
+      (net RXE4)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 35360 71480 35360 72475)
+      (net RXF4)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 200 31500 65500 31500 64800 30900 64550)
+      (net TXEN)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 200 23613 69655 22650 69660)
+      (net TXEN)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 200 35860 68000 35860 68700 36400 69000)
+      (net TXEN)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 23613 69005 22813 69003)
+      (net ANT4)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 22813 69003 21000 69000)
+      (net ANT4)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 80275 62400 79300 62400 79300 61480)
+      (net TXA5)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 79300 60520 79300 59500 76500 59500 76500 57950)
+      (net TXB5)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 73500 57950 73500 59500 71000 59500 71000 62520)
+      (net TXC5)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 71000 61000 69985 61000)
+      (net TXC5)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 70187 68357 69388 68355)
+      (net TXD5)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 71000 63480 71000 68360 70187 68357)
+      (net TXD5)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 69388 70305 70187 70304)
+      (net RXA5)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 70187 70304 74000 70300 74000 69480)
+      (net RXA5)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 74000 68010 74000 67500)
+      (net RXB5)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 74000 68520 74000 68010)
+      (net RXB5)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 74000 65500 74000 64700)
+      (net RXC5)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 74000 64700 74000 63280)
+      (net RXC5)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 74000 63900 72400 63875)
+      (net RXC5)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 77360 65200 77360 66000)
+      (net RXD5)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 74000 62320 74000 61400 77360 61400 77360 65200)
+      (net RXD5)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 77360 68000 77360 68800)
+      (net RXE5)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 77360 68800 77360 70520)
+      (net RXE5)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 77360 69800 76585 69800)
+      (net RXE5)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 77360 71480 77360 72475)
+      (net RXF5)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 200 73500 65500 73500 64800 72900 64550)
+      (net TXEN)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 200 65612 69655 64650 69660)
+      (net TXEN)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 200 77860 68000 77860 68700 78400 69000)
+      (net TXEN)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 65612 69005 64813 69003)
+      (net ANT5)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 64813 69003 63000 69000)
+      (net ANT5)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 122275 62400 121300 62400 121300 61480)
+      (net TXA6)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 121300 60520 121300 59500 118500 59500 118500 57950)
+      (net TXB6)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 115500 57950 115500 59500 113000 59500 113000 62520)
+      (net TXC6)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 113000 61000 111985 61000)
+      (net TXC6)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 112187 68357 111388 68355)
+      (net TXD6)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 113000 63480 113000 68360 112187 68357)
+      (net TXD6)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 111388 70305 112187 70304)
+      (net RXA6)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 112187 70304 116000 70300 116000 69480)
+      (net RXA6)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 116000 68010 116000 67500)
+      (net RXB6)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 116000 68520 116000 68010)
+      (net RXB6)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 116000 65500 116000 64700)
+      (net RXC6)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 116000 64700 116000 63280)
+      (net RXC6)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 116000 63900 114400 63875)
+      (net RXC6)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 119360 65200 119360 66000)
+      (net RXD6)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 116000 62320 116000 61400 119360 61400 119360 65200)
+      (net RXD6)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 119360 68000 119360 68800)
+      (net RXE6)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 119360 68800 119360 70520)
+      (net RXE6)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 119360 69800 118585 69800)
+      (net RXE6)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 119360 71480 119360 72475)
+      (net RXF6)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 200 115500 65500 115500 64800 114900 64550)
+      (net TXEN)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 200 107612 69655 106650 69660)
+      (net TXEN)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 200 119860 68000 119860 68700 120400 69000)
+      (net TXEN)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 107612 69005 106813 69003)
+      (net ANT6)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 106813 69003 105000 69000)
+      (net ANT6)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 164275 62400 163300 62400 163300 61480)
+      (net TXA7)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 163300 60520 163300 59500 160500 59500 160500 57950)
+      (net TXB7)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 157500 57950 157500 59500 155000 59500 155000 62520)
+      (net TXC7)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 155000 61000 153985 61000)
+      (net TXC7)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 154187 68357 153387 68355)
+      (net TXD7)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 155000 63480 155000 68360 154187 68357)
+      (net TXD7)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 153387 70305 154187 70304)
+      (net RXA7)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 154187 70304 158000 70300 158000 69480)
+      (net RXA7)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 158000 68010 158000 67500)
+      (net RXB7)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 158000 68520 158000 68010)
+      (net RXB7)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 158000 65500 158000 64700)
+      (net RXC7)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 158000 64700 158000 63280)
+      (net RXC7)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 158000 63900 156400 63875)
+      (net RXC7)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 161360 65200 161360 66000)
+      (net RXD7)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 158000 62320 158000 61400 161360 61400 161360 65200)
+      (net RXD7)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 161360 68000 161360 68800)
+      (net RXE7)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 161360 68800 161360 70520)
+      (net RXE7)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 161360 69800 160585 69800)
+      (net RXE7)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 161360 71480 161360 72475)
+      (net RXF7)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 200 157500 65500 157500 64800 156900 64550)
+      (net TXEN)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 200 149613 69655 148650 69660)
+      (net TXEN)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 200 161860 68000 161860 68700 162400 69000)
+      (net TXEN)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 300 149613 69005 148813 69003)
+      (net ANT7)
+      (type fix)
+    )
+    (wire
+      (path F.Cu 470 148813 69003 147000 69000)
+      (net ANT7)
+      (type fix)
+    )
+    (via Via[0-3]_500:250_um 11100 27450
+      (net TXEN)
+      (type fix)
+    )
+    (via Via[0-3]_500:250_um 19350 22340
+      (net TXEN)
+      (type fix)
+    )
+    (via Via[0-3]_500:250_um 5600 23000
+      (net TXEN)
+      (type fix)
+    )
+    (via Via[0-3]_500:250_um 53100 27450
+      (net TXEN)
+      (type fix)
+    )
+    (via Via[0-3]_500:250_um 61350 22340
+      (net TXEN)
+      (type fix)
+    )
+    (via Via[0-3]_500:250_um 47600 23000
+      (net TXEN)
+      (type fix)
+    )
+    (via Via[0-3]_500:250_um 95100 27450
+      (net TXEN)
+      (type fix)
+    )
+    (via Via[0-3]_500:250_um 103350 22340
+      (net TXEN)
+      (type fix)
+    )
+    (via Via[0-3]_500:250_um 89600 23000
+      (net TXEN)
+      (type fix)
+    )
+    (via Via[0-3]_500:250_um 137100 27450
+      (net TXEN)
+      (type fix)
+    )
+    (via Via[0-3]_500:250_um 145350 22340
+      (net TXEN)
+      (type fix)
+    )
+    (via Via[0-3]_500:250_um 131600 23000
+      (net TXEN)
+      (type fix)
+    )
+    (via Via[0-3]_500:250_um 30900 64550
+      (net TXEN)
+      (type fix)
+    )
+    (via Via[0-3]_500:250_um 22650 69660
+      (net TXEN)
+      (type fix)
+    )
+    (via Via[0-3]_500:250_um 36400 69000
+      (net TXEN)
+      (type fix)
+    )
+    (via Via[0-3]_500:250_um 72900 64550
+      (net TXEN)
+      (type fix)
+    )
+    (via Via[0-3]_500:250_um 64650 69660
+      (net TXEN)
+      (type fix)
+    )
+    (via Via[0-3]_500:250_um 78400 69000
+      (net TXEN)
+      (type fix)
+    )
+    (via Via[0-3]_500:250_um 114900 64550
+      (net TXEN)
+      (type fix)
+    )
+    (via Via[0-3]_500:250_um 106650 69660
+      (net TXEN)
+      (type fix)
+    )
+    (via Via[0-3]_500:250_um 120400 69000
+      (net TXEN)
+      (type fix)
+    )
+    (via Via[0-3]_500:250_um 156900 64550
+      (net TXEN)
+      (type fix)
+    )
+    (via Via[0-3]_500:250_um 148650 69660
+      (net TXEN)
+      (type fix)
+    )
+    (via Via[0-3]_500:250_um 162400 69000
+      (net TXEN)
+      (type fix)
+    )
+  )
+)

@@ -1,0 +1,3762 @@
+(session HoloStare-D64-frontend
+  (base_design HoloStare-D64-frontend.dsn)
+  (routes
+    (resolution um 1)
+    (parser
+      (host_cad OpenRoute)
+      (host_version 0.1)
+    )
+    (library_out
+      (padstack Via[0-3]_500:250_um
+        (shape
+          (circle F.Cu 500)
+        )
+        (shape
+          (circle In1.Cu 500)
+        )
+        (shape
+          (circle In2.Cu 500)
+        )
+        (shape
+          (circle B.Cu 500)
+        )
+        (attach off)
+      )
+    )
+    (network_out
+      (net LNA2VB0
+        (wire
+          (path F.Cu 200 7140 26000 7175 26250 7175 27300 7350 27300 7490 27600)
+          (type route)
+        )
+      )
+      (net LNAVB0
+        (wire
+          (path F.Cu 200 9500 24500 9450 24150 8050 24150 8050 23450 7790 23200)
+          (type route)
+        )
+      )
+      (net LNA2VB1
+        (wire
+          (path F.Cu 200 49140 26000 49175 26250 49175 27300 49350 27300 49490 27600)
+          (type route)
+        )
+      )
+      (net LNAVB1
+        (wire
+          (path F.Cu 200 51500 24500 51450 24150 50050 24150 50050 23450 49790 23200)
+          (type route)
+        )
+      )
+      (net LNA2VB2
+        (wire
+          (path F.Cu 200 91140 26000 91175 26250 91175 27300 91350 27300 91490 27600)
+          (type route)
+        )
+      )
+      (net LNAVB2
+        (wire
+          (path F.Cu 200 93500 24500 93450 24150 92050 24150 92050 23450 91790 23200)
+          (type route)
+        )
+      )
+      (net LNA2VB3
+        (wire
+          (path F.Cu 200 133140 26000 133175 26250 133175 27300 133350 27300 133490 27600)
+          (type route)
+        )
+      )
+      (net LNAVB3
+        (wire
+          (path F.Cu 200 135500 24500 135450 24150 134050 24150 134050 23450 133790 23200)
+          (type route)
+        )
+      )
+      (net LNA2VB4
+        (wire
+          (path F.Cu 200 34860 66000 34825 65800 34825 64575 34650 64575 34510 64400)
+          (type route)
+        )
+      )
+      (net LNAVB4
+        (wire
+          (path F.Cu 200 32500 67500 32550 67725 33950 67725 33950 68600 34210 68800)
+          (type route)
+        )
+      )
+      (net LNA2VB5
+        (wire
+          (path F.Cu 200 76860 66000 76825 65800 76825 64575 76650 64575 76510 64400)
+          (type route)
+        )
+      )
+      (net LNAVB5
+        (wire
+          (path F.Cu 200 74500 67500 74550 67725 75950 67725 75950 68600 76210 68800)
+          (type route)
+        )
+      )
+      (net LNA2VB6
+        (wire
+          (path F.Cu 200 118860 66000 118825 65800 118825 64575 118650 64575 118510 64400)
+          (type route)
+        )
+      )
+      (net LNAVB6
+        (wire
+          (path F.Cu 200 116500 67500 116550 67725 117950 67725 117950 68600 118210 68800)
+          (type route)
+        )
+      )
+      (net LNA2VB7
+        (wire
+          (path F.Cu 200 160860 66000 160825 65800 160825 64575 160650 64575 160510 64400)
+          (type route)
+        )
+      )
+      (net LNAVB7
+        (wire
+          (path F.Cu 200 158500 67500 158550 67725 159950 67725 159950 68600 160210 68800)
+          (type route)
+        )
+      )
+      (net GND
+        (wire
+          (path F.Cu 200 6140 26000 6125 25900 5950 25900)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 5640 26000 5600 25900 5425 25900)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 5640 24000 5600 23800 5425 23800)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 7140 24000 7175 23975 7350 23975)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 6390 25000 5600 24675 5600 24500)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 9080 20600 9100 20300 9100 20125)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 18387 23645 18375 23800 18375 23975)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 16825 24557 16800 24325 16625 24325)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 16175 24557 16100 24850 15925 24850)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 15525 24557 15575 24150 15575 23975)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 14612 22995 14350 22925 14350 22750)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 14612 22345 15050 22400 15050 22575)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 15525 20782 15575 20300 15750 20300)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 16175 20782 16275 20300 16275 20125)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 16825 20782 16975 20300 17150 20300)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 17475 20782 17500 20650 17675 20650)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 16500 22670 15575 21525 15575 21350)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 2200 31075 1225 30625 1050 30625)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 5165 18000 4725 16975 4550 16975)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 10500 24500 10500 24675 10675 24675)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 11000 24500 11025 24850 11200 24850)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 11000 26500 11025 26250 11200 26250)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 9500 26500 9450 26425 9275 26425)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 10250 25500 9450 25375 9275 25375)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 9000 34138 9275 33425 9275 33250)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 21000 17500 21350 16275 21350 16100)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 21000 28500 21350 27300 21350 27125)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 17080 31000 17325 30800 17500 30800)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 12000 31380 11725 31500 11550 31500)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 20080 20600 20125 20300 20125 20125)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 48140 26000 48125 25900 47950 25900)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 47640 26000 47600 25900 47425 25900)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 47640 24000 47600 23800 47425 23800)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 49140 24000 49175 23975 49350 23975)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 48390 25000 47600 24675 47600 24500)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 51080 20600 51100 20300 51100 20125)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 60387 23645 60375 23800 60375 23975)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 58825 24557 58800 24325 58625 24325)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 58175 24557 58100 24850 57925 24850)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 57525 24557 57575 24150 57575 23975)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 56612 22995 56350 22925 56350 22750)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 56612 22345 57050 22400 57050 22575)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 57525 20782 57575 20300 57750 20300)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 58175 20782 58275 20300 58275 20125)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 58825 20782 58975 20300 59150 20300)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 59475 20782 59500 20650 59675 20650)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 58500 22670 57575 21525 57575 21350)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 44200 31075 43225 30625 43050 30625)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 47165 18000 46725 16975 46550 16975)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 52500 24500 52500 24675 52675 24675)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 53000 24500 53025 24850 53200 24850)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 53000 26500 53025 26250 53200 26250)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 51500 26500 51450 26425 51275 26425)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 52250 25500 51450 25375 51275 25375)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 51000 34138 51275 33425 51275 33250)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 63000 17500 63350 16275 63350 16100)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 63000 28500 63350 27300 63350 27125)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 59080 31000 59325 30800 59500 30800)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 54000 31380 53725 31500 53550 31500)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 62080 20600 62125 20300 62125 20125)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 90140 26000 90125 25900 89950 25900)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 89640 26000 89600 25900 89425 25900)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 89640 24000 89600 23800 89425 23800)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 91140 24000 91175 23975 91350 23975)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 90390 25000 89600 24675 89600 24500)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 93080 20600 93100 20300 93100 20125)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 102387 23645 102375 23800 102375 23975)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 100825 24557 100800 24325 100625 24325)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 100175 24557 100100 24850 99925 24850)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 99525 24557 99575 24150 99575 23975)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 98612 22995 98350 22925 98350 22750)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 98612 22345 99050 22400 99050 22575)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 99525 20782 99575 20300 99750 20300)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 100175 20782 100275 20300 100275 20125)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 100825 20782 100975 20300 101150 20300)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 101475 20782 101500 20650 101675 20650)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 100500 22670 99575 21525 99575 21350)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 86200 31075 85225 30625 85050 30625)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 89165 18000 88725 16975 88550 16975)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 94500 24500 94500 24675 94675 24675)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 95000 24500 95025 24850 95200 24850)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 95000 26500 95025 26250 95200 26250)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 93500 26500 93450 26425 93275 26425)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 94250 25500 93450 25375 93275 25375)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 93000 34138 93275 33425 93275 33250)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 105000 17500 105350 16275 105350 16100)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 105000 28500 105350 27300 105350 27125)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 101080 31000 101325 30800 101500 30800)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 96000 31380 95725 31500 95550 31500)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 104080 20600 104125 20300 104125 20125)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 132140 26000 132125 25900 131950 25900)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 131640 26000 131600 25900 131425 25900)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 131640 24000 131600 23800 131425 23800)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 133140 24000 133175 23975 133350 23975)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 132390 25000 131600 24675 131600 24500)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 135080 20600 135100 20300 135100 20125)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 144387 23645 144375 23800 144375 23975)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 142825 24557 142800 24325 142625 24325)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 142175 24557 142100 24850 141925 24850)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 141525 24557 141575 24150 141575 23975)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 140612 22995 140350 22925 140350 22750)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 140612 22345 141050 22400 141050 22575)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 141525 20782 141575 20300 141750 20300)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 142175 20782 142275 20300 142275 20125)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 142825 20782 142975 20300 143150 20300)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 143475 20782 143500 20650 143675 20650)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 142500 22670 141575 21525 141575 21350)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 128200 31075 127225 30625 127050 30625)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 131165 18000 130725 16975 130550 16975)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 136500 24500 136500 24675 136675 24675)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 137000 24500 137025 24850 137200 24850)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 137000 26500 137025 26250 137200 26250)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 135500 26500 135450 26425 135275 26425)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 136250 25500 135450 25375 135275 25375)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 135000 34138 135275 33425 135275 33250)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 147000 17500 147350 16275 147350 16100)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 147000 28500 147350 27300 147350 27125)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 143080 31000 143325 30800 143500 30800)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 138000 31380 137725 31500 137550 31500)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 146080 20600 146125 20300 146125 20125)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 35860 66000 35875 65975 36050 65975)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 36360 66000 36400 65800 36575 65800)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 36360 68000 36400 67725 36575 67725)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 34860 68000 34825 67900 34650 67900)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 35610 67000 36225 66675 36225 66500)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 32920 71400 32725 71225 32550 71225)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 23613 68355 23275 68250 23100 68250)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 25175 67443 25200 67200 25375 67200)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 25825 67443 25900 67025 25900 66850)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 26475 67443 26600 67025 26775 67025)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 27388 69005 27300 69125 27300 69300)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 27388 69655 27825 69650 28000 69650)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 26475 71218 26600 71050 26775 71050)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 25825 71218 25900 71050 26075 71050)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 25175 71218 25200 71050 25375 71050)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 24525 71218 24675 71050 24850 71050)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 25500 69330 26600 69650 26775 69650)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 39800 60925 38850 60550 38675 60550)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 36835 74000 36400 72975 36400 72800)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 31500 67500 31500 67375 31325 67375)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 31000 67500 30975 67375 30800 67375)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 31000 65500 30975 65275 30800 65275)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 32500 65500 32550 65275 32550 65100)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 31750 66500 30975 66675 30800 66675)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 33000 57862 33075 58450 33075 58625)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 21000 74500 21000 73150)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 21000 63500 21350 62300 21350 62125)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 24920 61000 24675 60725 24500 60725)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 30000 60620 29750 60375 29750 60200)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 21920 71400 21700 71225 21525 71225)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 77860 66000 77875 65975 78050 65975)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 78360 66000 78400 65800 78575 65800)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 78360 68000 78400 67725 78575 67725)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 76860 68000 76825 67900 76650 67900)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 77610 67000 78225 66675 78225 66500)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 74920 71400 74725 71225 74550 71225)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 65613 68355 65275 68250 65100 68250)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 67175 67443 67200 67200 67375 67200)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 67825 67443 67900 67025 67900 66850)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 68475 67443 68600 67025 68775 67025)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 69388 69005 69300 69125 69300 69300)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 69388 69655 69825 69650 70000 69650)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 68475 71218 68600 71050 68775 71050)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 67825 71218 67900 71050 68075 71050)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 67175 71218 67200 71050 67375 71050)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 66525 71218 66675 71050 66850 71050)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 67500 69330 68600 69650 68775 69650)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 81800 60925 80850 60550 80675 60550)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 78835 74000 78400 72975 78400 72800)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 73500 67500 73500 67375 73325 67375)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 73000 67500 72975 67375 72800 67375)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 73000 65500 72975 65275 72800 65275)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 74500 65500 74550 65275 74725 65275)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 73750 66500 72975 66675 72800 66675)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 75000 57862 75075 58450 75075 58625)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 63000 74500 63000 73150)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 63000 63500 63350 62300 63350 62125)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 66920 61000 66675 60725 66500 60725)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 72000 60620 71750 60375 71750 60200)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 63920 71400 63700 71225 63525 71225)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 119860 66000 119875 65975 120050 65975)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 120360 66000 120400 65800 120575 65800)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 120360 68000 120400 67725 120575 67725)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 118860 68000 118825 67900 118650 67900)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 119610 67000 120225 66675 120225 66500)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 116920 71400 116725 71225 116550 71225)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 107613 68355 107275 68250 107100 68250)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 109175 67443 109200 67200 109375 67200)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 109825 67443 109900 67025 109900 66850)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 110475 67443 110600 67025 110775 67025)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 111388 69005 111300 69125 111300 69300)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 111388 69655 111825 69650 112000 69650)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 110475 71218 110600 71050 110775 71050)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 109825 71218 109900 71050 110075 71050)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 109175 71218 109200 71050 109375 71050)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 108525 71218 108675 71050 108850 71050)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 109500 69330 110600 69650 110775 69650)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 123800 60925 122850 60550 122675 60550)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 120835 74000 120400 72975 120400 72800)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 115500 67500 115500 67375 115325 67375)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 115000 67500 114975 67375 114800 67375)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 115000 65500 114975 65275 114800 65275)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 116500 65500 116550 65275 116550 65100)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 115750 66500 114975 66675 114800 66675)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 117000 57862 117075 58450 117075 58625)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 105000 74500 105000 73150)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 105000 63500 105350 62300 105350 62125)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 108920 61000 108675 60725 108500 60725)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 114000 60620 113750 60375 113750 60200)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 105920 71400 105700 71225 105525 71225)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 161860 66000 161875 65975 162050 65975)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 162360 66000 162400 65800 162575 65800)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 162360 68000 162400 67725 162575 67725)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 160860 68000 160825 67900 160650 67900)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 161610 67000 162225 66675 162225 66500)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 158920 71400 158725 71225 158550 71225)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 149613 68355 149275 68250 149100 68250)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 151175 67443 151200 67200 151375 67200)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 151825 67443 151900 67025 151900 66850)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 152475 67443 152600 67025 152775 67025)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 153388 69005 153300 69125 153300 69300)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 153388 69655 153825 69650 154000 69650)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 152475 71218 152600 71050 152775 71050)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 151825 71218 151900 71050 152075 71050)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 151175 71218 151200 71050 151375 71050)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 150525 71218 150675 71050 150850 71050)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 151500 69330 152600 69650 152775 69650)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 165800 60925 164850 60550 164675 60550)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 162835 74000 162400 72975 162400 72800)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 157500 67500 157500 67375 157325 67375)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 157000 67500 156975 67375 156800 67375)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 157000 65500 156975 65275 156800 65275)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 158500 65500 158550 65275 158550 65100)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 157750 66500 156975 66675 156800 66675)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 159000 57862 159075 58450 159075 58625)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 147000 74500 147000 73150)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 147000 63500 147350 62300 147350 62125)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 150920 61000 150675 60725 150500 60725)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 156000 60620 155750 60375 155750 60200)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 147920 71400 147700 71225 147525 71225)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 123080 47270 122675 47950 122500 47950)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 120540 47270 120050 47950 120050 48125)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 118000 47270 117600 47950 117425 47950)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 115460 47270 114800 47775 114625 47775)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 112920 47270 112175 47250 112000 47250)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 140730 46000 141400 45500 141575 45500)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 138190 46000 138950 45850 139125 45850)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 151500 50000 151025 49175 150850 49175)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 151500 42000 151025 41125 150850 41125)
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 5950 25900
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 5425 25900
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 5425 23800
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 7350 23975
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 5600 24500
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 9100 20125
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 18375 23975
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 16625 24325
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 15925 24850
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 15575 23975
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 14350 22750
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 15050 22575
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 15750 20300
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 16275 20125
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 17150 20300
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 17675 20650
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 15575 21350
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 1050 30625
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 4550 16975
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 10675 24675
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 11200 24850
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 11200 26250
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 9275 26425
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 9275 25375
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 9275 33250
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 21350 16100
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 21350 27125
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 17500 30800
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 11550 31500
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 20125 20125
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 47950 25900
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 47425 25900
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 47425 23800
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 49350 23975
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 47600 24500
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 51100 20125
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 60375 23975
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 58625 24325
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 57925 24850
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 57575 23975
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 56350 22750
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 57050 22575
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 57750 20300
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 58275 20125
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 59150 20300
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 59675 20650
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 57575 21350
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 43050 30625
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 46550 16975
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 52675 24675
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 53200 24850
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 53200 26250
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 51275 26425
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 51275 25375
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 51275 33250
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 63350 16100
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 63350 27125
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 59500 30800
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 53550 31500
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 62125 20125
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 89950 25900
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 89425 25900
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 89425 23800
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 91350 23975
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 89600 24500
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 93100 20125
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 102375 23975
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 100625 24325
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 99925 24850
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 99575 23975
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 98350 22750
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 99050 22575
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 99750 20300
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 100275 20125
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 101150 20300
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 101675 20650
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 99575 21350
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 85050 30625
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 88550 16975
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 94675 24675
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 95200 24850
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 95200 26250
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 93275 26425
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 93275 25375
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 93275 33250
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 105350 16100
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 105350 27125
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 101500 30800
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 95550 31500
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 104125 20125
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 131950 25900
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 131425 25900
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 131425 23800
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 133350 23975
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 131600 24500
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 135100 20125
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 144375 23975
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 142625 24325
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 141925 24850
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 141575 23975
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 140350 22750
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 141050 22575
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 141750 20300
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 142275 20125
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 143150 20300
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 143675 20650
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 141575 21350
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 127050 30625
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 130550 16975
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 136675 24675
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 137200 24850
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 137200 26250
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 135275 26425
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 135275 25375
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 135275 33250
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 147350 16100
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 147350 27125
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 143500 30800
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 137550 31500
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 146125 20125
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 36050 65975
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 36575 65800
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 36575 67725
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 34650 67900
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 36225 66500
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 32550 71225
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 23100 68250
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 25375 67200
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 25900 66850
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 26775 67025
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 27300 69300
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 28000 69650
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 26775 71050
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 26075 71050
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 25375 71050
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 24850 71050
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 26775 69650
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 38675 60550
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 36400 72800
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 31325 67375
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 30800 67375
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 30800 65275
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 32550 65100
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 30800 66675
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 33075 58625
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 21000 73150
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 21350 62125
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 24500 60725
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 29750 60200
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 21525 71225
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 78050 65975
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 78575 65800
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 78575 67725
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 76650 67900
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 78225 66500
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 74550 71225
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 65100 68250
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 67375 67200
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 67900 66850
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 68775 67025
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 69300 69300
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 70000 69650
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 68775 71050
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 68075 71050
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 67375 71050
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 66850 71050
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 68775 69650
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 80675 60550
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 78400 72800
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 73325 67375
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 72800 67375
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 72800 65275
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 74725 65275
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 72800 66675
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 75075 58625
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 63000 73150
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 63350 62125
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 66500 60725
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 71750 60200
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 63525 71225
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 120050 65975
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 120575 65800
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 120575 67725
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 118650 67900
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 120225 66500
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 116550 71225
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 107100 68250
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 109375 67200
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 109900 66850
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 110775 67025
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 111300 69300
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 112000 69650
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 110775 71050
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 110075 71050
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 109375 71050
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 108850 71050
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 110775 69650
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 122675 60550
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 120400 72800
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 115325 67375
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 114800 67375
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 114800 65275
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 116550 65100
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 114800 66675
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 117075 58625
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 105000 73150
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 105350 62125
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 108500 60725
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 113750 60200
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 105525 71225
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 162050 65975
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 162575 65800
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 162575 67725
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 160650 67900
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 162225 66500
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 158550 71225
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 149100 68250
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 151375 67200
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 151900 66850
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 152775 67025
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 153300 69300
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 154000 69650
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 152775 71050
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 152075 71050
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 151375 71050
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 150850 71050
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 152775 69650
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 164675 60550
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 162400 72800
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 157325 67375
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 156800 67375
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 156800 65275
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 158550 65100
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 156800 66675
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 159075 58625
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 147000 73150
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 147350 62125
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 150500 60725
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 155750 60200
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 147525 71225
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 122500 47950
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 120050 48125
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 117425 47950
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 114625 47775
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 112000 47250
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 141575 45500
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 139125 45850
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 150850 49175
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 150850 41125
+          (type route)
+        )
+      )
+      (net +5V
+        (wire
+          (path F.Cu 200 8385 22200 8575 22400 8575 22925 8810 23200)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 8385 22200 8225 22050 8225 20825 8120 20600)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 9275 22050 9275 24850 8750 24850)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 8750 24850 8750 27300 8510 27600)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 8510 27600 8750 27825 8750 29750)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 8750 29750 12250 29750 12250 30625)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 11600 29095 11725 29225 11725 30275 12000 30420)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 12000 30420 12250 30625)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 12250 30625 14875 30625)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 14875 30625 14875 30800 14985 31000)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 14985 31000 15225 30800 15925 30800 16120 31000)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 8385 22200 8575 22050 9275 22050)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 9275 22050 18200 22050 18200 21700)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 18200 21700 18387 21695)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 18387 21695 18725 21525 18725 20825 18900 20825 19120 20600)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 18200 21700 20125 21700 20125 21350 51275 21350 51275 22050)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 50120 20600 50225 20825 50225 22050 50385 22200)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 50385 22200 50575 22400 50575 22925 50810 23200)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 50810 23200 50750 23450 50750 23625)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 50750 23625 50750 27825 51275 27825)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 50510 27600 50750 27825 51275 27825)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 51275 27825 52675 27825 52675 28875 53375 28875)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 53375 28875 53600 29095)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 53600 29095 53725 29225 53725 30275 54000 30420)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 53375 28875 56700 28875)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 56700 28875 56700 30800 56985 31000)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 56985 31000 57225 30800 57925 30800 58120 31000)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 50385 22200 50575 22050 51275 22050)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 51275 22050 60200 22050 60200 21700)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 60200 21700 60387 21695)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 60387 21695 60725 21525 60725 20825 60900 20825 61120 20600)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 60200 21700 60900 21700 60900 20825 93275 20825 93275 22050)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 92120 20600 92225 20825 92225 22050 92385 22200)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 92385 22200 92575 22400 92575 22925 92810 23200)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 96250 22050 96250 22400)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 96250 22400 96250 28875 95900 28875)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 92510 27600 92750 27825 92750 29750)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 92750 29750 96250 29750 96250 30625)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 95600 29095 95725 29225 95725 30275 96000 30420)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 96000 30420 96250 30625)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 96250 30625 98875 30625)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 98875 30625 98875 30800 98985 31000)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 98985 31000 99225 30800 99925 30800 100120 31000)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 92385 22200 92575 22050 93275 22050)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 93275 22050 102200 22050 102200 21700)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 102200 21700 102387 21695)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 102387 21695 102725 21525 102725 20825 102900 20825 103120 20600)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 102200 21700 102900 21700 102900 20825 135275 20825 135275 22050)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 134120 20600 134225 20825 134225 22050 134385 22200)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 134385 22200 134575 22400 134575 22925 134810 23200)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 134810 23200 134750 23450 134750 23625)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 134750 23625 134750 27825 135275 27825)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 134510 27600 134750 27825 135275 27825)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 135275 27825 136675 27825 136675 28875 137375 28875)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 137375 28875 137600 29095)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 137600 29095 137725 29225 137725 30275 138000 30420)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 137375 28875 140700 28875)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 140700 28875 140700 30800 140985 31000)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 140985 31000 141225 30800 141925 30800 142120 31000)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 134385 22200 134575 22050 135275 22050)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 135275 22050 144200 22050 144200 21700)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 144200 21700 144387 21695)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 144387 21695 144725 21525 144725 20825 144900 20825 145120 20600)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 142120 31000 142275 31150 142275 45325 142800 45325 143270 46000)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 143270 46000 144025 45675 145075 45675 145810 46000)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 145810 46000 146650 46725 148050 46725 148050 49175 148500 50000)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 145810 46000 146650 45150 148050 45150 148050 42875 148500 42000)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 148500 50000 149100 50750 149100 60200 151725 60200 151725 60725 151880 61000)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 151880 61000 152075 61250 152775 61250 153015 61000)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 153015 61000 153300 61250 153300 63175)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 153300 63175 157150 63175)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 156000 61580 156100 61775 156100 62650 156400 62905)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 156400 62905 156625 63175 157150 63175)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 157150 63175 159250 63175)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 159250 63175 159250 64225 159490 64400)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 159075 63175 159075 68250)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 159075 68250 159075 68600 159190 68800)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 159190 68800 159425 68950 159425 69650 159615 69800)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 159615 69800 159600 70000 159600 71225 159880 71400)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 159600 71575 159600 72100 149100 72100 149100 71575)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 149613 70305 149275 70350 149275 71225 149100 71225 148880 71400)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 142275 44100 123900 44100 123080 44730)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 123080 44730 122325 45500 122325 46375 121800 46375 121800 56700 116200 56700 116200 60900 114625 60900 114625 61425 114275 61425)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 117490 64400 117250 64225 117250 62125)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 117250 62125 113750 62125 113750 61425)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 114400 62905 114100 62650 114100 61775 114000 61580)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 114000 61580 113750 61425)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 113750 61425 111300 61425)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 111300 61425 111300 61250 111015 61000)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 111015 61000 110775 60725 110075 60725 109880 61000)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 114100 63175 113750 63175 113750 69300)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 113750 69300 113750 70350)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 117190 68800 117425 68950 117425 69650 117615 69800)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 117615 69800 117600 70000 117600 71225 117880 71400)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 117600 70350 116725 70350)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 116725 70350 107800 70350)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 107800 70350 107613 70305)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 107613 70305 107275 70350 107275 71225 107100 71225 106880 71400)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 107800 70350 107100 70350 107100 71750 75075 71750 75075 70350 74725 70350)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 75880 71400 75775 71225 75775 70000 75615 69800)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 75615 69800 75425 69650 75425 68950 75190 68800)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 71750 70350 71750 69650)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 71750 69650 71750 63175 72100 63175)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 75490 64400 75250 64225 75250 62300)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 75250 62300 71750 62300 71750 61425)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 72400 62905 72100 62650 72100 61775 72000 61580)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 72000 61580 71750 61425)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 71750 61425 69300 61425)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 69300 61425 69300 61250 69015 61000)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 69015 61000 68775 60725 68075 60725 67880 61000)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 75775 70350 74725 70350)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 74725 70350 65800 70350)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 65800 70350 65613 70305)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 65613 70305 65275 70350 65275 71225 65100 71225 64880 71400)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 65800 70350 63875 70350 63875 70700 32725 70700 32725 70350)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 33880 71400 33775 71225 33775 70000 33615 69800)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 33615 69800 33425 69650 33425 68950 33190 68800)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 37100 70700 37100 64225 32725 64225)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 33490 64400 33250 64225 32725 64225)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 32725 64225 31325 64225 31325 63175 30625 63175)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 30625 63175 30400 62905)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 30400 62905 30100 62650 30100 61775 30000 61580)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 30625 63175 27300 63175)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 27300 63175 27300 61250 27015 61000)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 27015 61000 26775 60725 26075 60725 25880 61000)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 33775 70350 32725 70350)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 32725 70350 23800 70350)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 23800 70350 23613 70305)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 23613 70305 23275 70350 23275 71225 23100 71225 22880 71400)
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 8750 24850
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 8750 29750
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 12250 30625
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 14875 30625
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 9275 22050
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 18200 21700
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 50750 23625
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 51275 27825
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 53375 28875
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 56700 28875
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 51275 22050
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 60200 21700
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 96250 22400
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 92750 29750
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 96250 30625
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 98875 30625
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 93275 22050
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 102200 21700
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 134750 23625
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 135275 27825
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 137375 28875
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 140700 28875
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 135275 22050
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 144200 21700
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 153300 63175
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 157150 63175
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 159250 63175
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 159075 68250
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 117250 62125
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 113750 61425
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 111300 61425
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 113750 69300
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 116725 70350
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 107800 70350
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 71750 69650
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 75250 62300
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 71750 61425
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 69300 61425
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 74725 70350
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 65800 70350
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 32725 64225
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 30625 63175
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 27300 63175
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 32725 70350
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 23800 70350
+          (type route)
+        )
+      )
+      (net TXEN
+        (wire
+          (path In2.Cu 200 19425 22575 19425 27300 11200 27300)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 11025 27300 6475 27300 6475 23100 5775 23100)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 19425 22225 19425 21350 47600 21350 47600 22750)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 47775 23100 52150 23100 52150 27300 53025 27300)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 52150 23275 61425 23275 61425 22575)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 61425 22225 61425 21350 89600 21350 89600 22750)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 89775 23100 95725 23100)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 95725 23100 95725 27300 95200 27300)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 95725 23100 97825 23100 97825 23275 103425 23275 103425 22575)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 103425 22225 103425 21350 131600 21350 131600 22750)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 131775 23100 136150 23100 136150 27300 137025 27300)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 136150 23275 145425 23275 145425 22575)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 120575 21350 120575 43925 120540 44730)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 120540 44730 120225 45500 119175 45500 119175 64400 114975 64400)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 120400 68775 114275 68775)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 114275 68775 114275 64750 114800 64750)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 114275 68775 106750 68775 106750 69475)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 120575 69125 145425 69125 145425 70700 148575 70700 148575 69825)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 148750 69475 152250 69475 152250 68775 158025 68775)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 156975 64750 158025 64750 158025 68775 162400 68775)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 106575 69825 106575 70700 78575 70700 78575 69125)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 78225 68950 72275 68950)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 72275 68950 72275 64750 72800 64750)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 72275 68950 69825 68950 69825 68775 64750 68775 64750 69475)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 64575 69825 64575 70700 36575 70700 36575 69125)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 36400 68775 33950 68775 33950 65625 31325 65625 31325 64750 30975 64750)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 33950 68775 22750 68775 22750 69475)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 10500 26500 10500 27200 11100 27450)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 200 18387 22345 19350 22340)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 200 6140 24000 6140 23300 5600 23000)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 200 52500 26500 52500 27200 53100 27450)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 200 60388 22345 61350 22340)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 200 48140 24000 48140 23300 47600 23000)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 200 94500 26500 94500 27200 95100 27450)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 200 102388 22345 103350 22340)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 200 90140 24000 90140 23300 89600 23000)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 200 136500 26500 136500 27200 137100 27450)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 200 144387 22345 145350 22340)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 200 132140 24000 132140 23300 131600 23000)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 200 31500 65500 31500 64800 30900 64550)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 200 23613 69655 22650 69660)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 200 35860 68000 35860 68700 36400 69000)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 200 73500 65500 73500 64800 72900 64550)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 200 65612 69655 64650 69660)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 200 77860 68000 77860 68700 78400 69000)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 200 115500 65500 115500 64800 114900 64550)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 200 107612 69655 106650 69660)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 200 119860 68000 119860 68700 120400 69000)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 200 157500 65500 157500 64800 156900 64550)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 200 149613 69655 148650 69660)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 200 161860 68000 161860 68700 162400 69000)
+          (type fix)
+        )
+        (via Via[0-3]_500:250_um 95725 23100
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 114275 68775
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 72275 68950
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 11100 27450
+          (type fix)
+        )
+        (via Via[0-3]_500:250_um 19350 22340
+          (type fix)
+        )
+        (via Via[0-3]_500:250_um 5600 23000
+          (type fix)
+        )
+        (via Via[0-3]_500:250_um 53100 27450
+          (type fix)
+        )
+        (via Via[0-3]_500:250_um 61350 22340
+          (type fix)
+        )
+        (via Via[0-3]_500:250_um 47600 23000
+          (type fix)
+        )
+        (via Via[0-3]_500:250_um 95100 27450
+          (type fix)
+        )
+        (via Via[0-3]_500:250_um 103350 22340
+          (type fix)
+        )
+        (via Via[0-3]_500:250_um 89600 23000
+          (type fix)
+        )
+        (via Via[0-3]_500:250_um 137100 27450
+          (type fix)
+        )
+        (via Via[0-3]_500:250_um 145350 22340
+          (type fix)
+        )
+        (via Via[0-3]_500:250_um 131600 23000
+          (type fix)
+        )
+        (via Via[0-3]_500:250_um 30900 64550
+          (type fix)
+        )
+        (via Via[0-3]_500:250_um 22650 69660
+          (type fix)
+        )
+        (via Via[0-3]_500:250_um 36400 69000
+          (type fix)
+        )
+        (via Via[0-3]_500:250_um 72900 64550
+          (type fix)
+        )
+        (via Via[0-3]_500:250_um 64650 69660
+          (type fix)
+        )
+        (via Via[0-3]_500:250_um 78400 69000
+          (type fix)
+        )
+        (via Via[0-3]_500:250_um 114900 64550
+          (type fix)
+        )
+        (via Via[0-3]_500:250_um 106650 69660
+          (type fix)
+        )
+        (via Via[0-3]_500:250_um 120400 69000
+          (type fix)
+        )
+        (via Via[0-3]_500:250_um 156900 64550
+          (type fix)
+        )
+        (via Via[0-3]_500:250_um 148650 69660
+          (type fix)
+        )
+        (via Via[0-3]_500:250_um 162400 69000
+          (type fix)
+        )
+      )
+      (net SW_EN
+        (wire
+          (path F.Cu 200 17475 24557 17500 24675 46900 24675)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 46900 24675 46900 22400 50750 22400 50750 22575 54250 22575)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 54250 22575 54250 25375)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 54250 25375 59325 25375)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 59325 25375 59325 25025 59475 24557)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 59325 25375 92750 25375 92750 25900 94675 25900 94675 25375 101325 25375)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 101325 25375 101325 25025 101475 24557)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 101475 24557 101500 25025 117775 25025 117775 43925 118000 44730)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 118000 44730 117425 45325 116725 45325 116725 58100 109025 58100 109025 66675 108675 66675)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 108675 66675 108675 67025 108525 67443)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 117775 29400 128800 29400)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 128800 29400 143325 29400)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 143325 29400 143325 25025 143475 24557)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 108675 66675 78750 66675 78750 67200 73850 67200 73850 67900 66500 67900 66500 67725)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 66500 67725 66525 67443)
+          (type route)
+        )
+        (wire
+          (path In2.Cu 200 109025 66150 119525 66150 119525 67025 150500 67025)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 150500 67025 150525 67443)
+          (type route)
+        )
+        (wire
+          (path F.Cu 200 23975 24675 23975 67025 24500 67025 24525 67443)
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 46900 24675
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 54250 22575
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 54250 25375
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 59325 25375
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 101325 25375
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 108675 66675
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 128800 29400
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 143325 29400
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 66500 67725
+          (type route)
+        )
+        (via Via[0-3]_500:250_um 150500 67025
+          (type route)
+        )
+      )
+      (net TXA0
+        (wire
+          (path F.Cu 470 3725 29600 4700 29600 4700 30520)
+          (type fix)
+        )
+      )
+      (net TXB0
+        (wire
+          (path F.Cu 470 4700 31480 4700 32500 7500 32500 7500 34050)
+          (type fix)
+        )
+      )
+      (net TXC0
+        (wire
+          (path F.Cu 470 10500 34050 10500 32500 13000 32500 13000 29480)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 13000 31000 14015 31000)
+          (type fix)
+        )
+      )
+      (net TXD0
+        (wire
+          (path F.Cu 300 13813 23643 14613 23645)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 13000 28520 13000 23640 13813 23643)
+          (type fix)
+        )
+      )
+      (net RXA0
+        (wire
+          (path F.Cu 300 14613 21695 13813 21696)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 13813 21696 10000 21700 10000 22520)
+          (type fix)
+        )
+      )
+      (net RXB0
+        (wire
+          (path F.Cu 300 10000 23990 10000 24500)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 10000 23480 10000 23990)
+          (type fix)
+        )
+      )
+      (net RXC0
+        (wire
+          (path F.Cu 300 10000 26500 10000 27300)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 10000 27300 10000 28720)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 10000 28100 11600 28125)
+          (type fix)
+        )
+      )
+      (net RXD0
+        (wire
+          (path F.Cu 300 6640 26800 6640 26000)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 10000 29680 10000 30600 6640 30600 6640 26800)
+          (type fix)
+        )
+      )
+      (net RXE0
+        (wire
+          (path F.Cu 300 6640 24000 6640 23200)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 6640 23200 6640 21480)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 6640 22200 7415 22200)
+          (type fix)
+        )
+      )
+      (net RXF0
+        (wire
+          (path F.Cu 470 6640 20520 6640 19525)
+          (type fix)
+        )
+      )
+      (net ANT0
+        (wire
+          (path F.Cu 300 18387 22995 19187 22997)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 19187 22997 21000 23000)
+          (type fix)
+        )
+      )
+      (net TXA1
+        (wire
+          (path F.Cu 470 45725 29600 46700 29600 46700 30520)
+          (type fix)
+        )
+      )
+      (net TXB1
+        (wire
+          (path F.Cu 470 46700 31480 46700 32500 49500 32500 49500 34050)
+          (type fix)
+        )
+      )
+      (net TXC1
+        (wire
+          (path F.Cu 470 52500 34050 52500 32500 55000 32500 55000 29480)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 55000 31000 56015 31000)
+          (type fix)
+        )
+      )
+      (net TXD1
+        (wire
+          (path F.Cu 300 55813 23643 56612 23645)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 55000 28520 55000 23640 55813 23643)
+          (type fix)
+        )
+      )
+      (net RXA1
+        (wire
+          (path F.Cu 300 56612 21695 55813 21696)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 55813 21696 52000 21700 52000 22520)
+          (type fix)
+        )
+      )
+      (net RXB1
+        (wire
+          (path F.Cu 300 52000 23990 52000 24500)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 52000 23480 52000 23990)
+          (type fix)
+        )
+      )
+      (net RXC1
+        (wire
+          (path F.Cu 300 52000 26500 52000 27300)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 52000 27300 52000 28720)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 52000 28100 53600 28125)
+          (type fix)
+        )
+      )
+      (net RXD1
+        (wire
+          (path F.Cu 300 48640 26800 48640 26000)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 52000 29680 52000 30600 48640 30600 48640 26800)
+          (type fix)
+        )
+      )
+      (net RXE1
+        (wire
+          (path F.Cu 300 48640 24000 48640 23200)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 48640 23200 48640 21480)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 48640 22200 49415 22200)
+          (type fix)
+        )
+      )
+      (net RXF1
+        (wire
+          (path F.Cu 470 48640 20520 48640 19525)
+          (type fix)
+        )
+      )
+      (net ANT1
+        (wire
+          (path F.Cu 300 60388 22995 61187 22997)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 61187 22997 63000 23000)
+          (type fix)
+        )
+      )
+      (net TXA2
+        (wire
+          (path F.Cu 470 87725 29600 88700 29600 88700 30520)
+          (type fix)
+        )
+      )
+      (net TXB2
+        (wire
+          (path F.Cu 470 88700 31480 88700 32500 91500 32500 91500 34050)
+          (type fix)
+        )
+      )
+      (net TXC2
+        (wire
+          (path F.Cu 470 94500 34050 94500 32500 97000 32500 97000 29480)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 97000 31000 98015 31000)
+          (type fix)
+        )
+      )
+      (net TXD2
+        (wire
+          (path F.Cu 300 97813 23643 98612 23645)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 97000 28520 97000 23640 97813 23643)
+          (type fix)
+        )
+      )
+      (net RXA2
+        (wire
+          (path F.Cu 300 98612 21695 97813 21696)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 97813 21696 94000 21700 94000 22520)
+          (type fix)
+        )
+      )
+      (net RXB2
+        (wire
+          (path F.Cu 300 94000 23990 94000 24500)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 94000 23480 94000 23990)
+          (type fix)
+        )
+      )
+      (net RXC2
+        (wire
+          (path F.Cu 300 94000 26500 94000 27300)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 94000 27300 94000 28720)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 94000 28100 95600 28125)
+          (type fix)
+        )
+      )
+      (net RXD2
+        (wire
+          (path F.Cu 300 90640 26800 90640 26000)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 94000 29680 94000 30600 90640 30600 90640 26800)
+          (type fix)
+        )
+      )
+      (net RXE2
+        (wire
+          (path F.Cu 300 90640 24000 90640 23200)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 90640 23200 90640 21480)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 90640 22200 91415 22200)
+          (type fix)
+        )
+      )
+      (net RXF2
+        (wire
+          (path F.Cu 470 90640 20520 90640 19525)
+          (type fix)
+        )
+      )
+      (net ANT2
+        (wire
+          (path F.Cu 300 102388 22995 103187 22997)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 103187 22997 105000 23000)
+          (type fix)
+        )
+      )
+      (net TXA3
+        (wire
+          (path F.Cu 470 129725 29600 130700 29600 130700 30520)
+          (type fix)
+        )
+      )
+      (net TXB3
+        (wire
+          (path F.Cu 470 130700 31480 130700 32500 133500 32500 133500 34050)
+          (type fix)
+        )
+      )
+      (net TXC3
+        (wire
+          (path F.Cu 470 136500 34050 136500 32500 139000 32500 139000 29480)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 139000 31000 140015 31000)
+          (type fix)
+        )
+      )
+      (net TXD3
+        (wire
+          (path F.Cu 300 139813 23643 140613 23645)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 139000 28520 139000 23640 139813 23643)
+          (type fix)
+        )
+      )
+      (net RXA3
+        (wire
+          (path F.Cu 300 140613 21695 139813 21696)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 139813 21696 136000 21700 136000 22520)
+          (type fix)
+        )
+      )
+      (net RXB3
+        (wire
+          (path F.Cu 300 136000 23990 136000 24500)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 136000 23480 136000 23990)
+          (type fix)
+        )
+      )
+      (net RXC3
+        (wire
+          (path F.Cu 300 136000 26500 136000 27300)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 136000 27300 136000 28720)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 136000 28100 137600 28125)
+          (type fix)
+        )
+      )
+      (net RXD3
+        (wire
+          (path F.Cu 300 132640 26800 132640 26000)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 136000 29680 136000 30600 132640 30600 132640 26800)
+          (type fix)
+        )
+      )
+      (net RXE3
+        (wire
+          (path F.Cu 300 132640 24000 132640 23200)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 132640 23200 132640 21480)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 132640 22200 133415 22200)
+          (type fix)
+        )
+      )
+      (net RXF3
+        (wire
+          (path F.Cu 470 132640 20520 132640 19525)
+          (type fix)
+        )
+      )
+      (net ANT3
+        (wire
+          (path F.Cu 300 144387 22995 145187 22997)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 145187 22997 147000 23000)
+          (type fix)
+        )
+      )
+      (net TXA4
+        (wire
+          (path F.Cu 470 38275 62400 37300 62400 37300 61480)
+          (type fix)
+        )
+      )
+      (net TXB4
+        (wire
+          (path F.Cu 470 37300 60520 37300 59500 34500 59500 34500 57950)
+          (type fix)
+        )
+      )
+      (net TXC4
+        (wire
+          (path F.Cu 470 31500 57950 31500 59500 29000 59500 29000 62520)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 29000 61000 27985 61000)
+          (type fix)
+        )
+      )
+      (net TXD4
+        (wire
+          (path F.Cu 300 28187 68357 27387 68355)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 29000 63480 29000 68360 28187 68357)
+          (type fix)
+        )
+      )
+      (net RXA4
+        (wire
+          (path F.Cu 300 27387 70305 28187 70304)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 28187 70304 32000 70300 32000 69480)
+          (type fix)
+        )
+      )
+      (net RXB4
+        (wire
+          (path F.Cu 300 32000 68010 32000 67500)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 32000 68520 32000 68010)
+          (type fix)
+        )
+      )
+      (net RXC4
+        (wire
+          (path F.Cu 300 32000 65500 32000 64700)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 32000 64700 32000 63280)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 32000 63900 30400 63875)
+          (type fix)
+        )
+      )
+      (net RXD4
+        (wire
+          (path F.Cu 300 35360 65200 35360 66000)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 32000 62320 32000 61400 35360 61400 35360 65200)
+          (type fix)
+        )
+      )
+      (net RXE4
+        (wire
+          (path F.Cu 300 35360 68000 35360 68800)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 35360 68800 35360 70520)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 35360 69800 34585 69800)
+          (type fix)
+        )
+      )
+      (net RXF4
+        (wire
+          (path F.Cu 470 35360 71480 35360 72475)
+          (type fix)
+        )
+      )
+      (net ANT4
+        (wire
+          (path F.Cu 300 23613 69005 22813 69003)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 22813 69003 21000 69000)
+          (type fix)
+        )
+      )
+      (net TXA5
+        (wire
+          (path F.Cu 470 80275 62400 79300 62400 79300 61480)
+          (type fix)
+        )
+      )
+      (net TXB5
+        (wire
+          (path F.Cu 470 79300 60520 79300 59500 76500 59500 76500 57950)
+          (type fix)
+        )
+      )
+      (net TXC5
+        (wire
+          (path F.Cu 470 73500 57950 73500 59500 71000 59500 71000 62520)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 71000 61000 69985 61000)
+          (type fix)
+        )
+      )
+      (net TXD5
+        (wire
+          (path F.Cu 300 70187 68357 69388 68355)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 71000 63480 71000 68360 70187 68357)
+          (type fix)
+        )
+      )
+      (net RXA5
+        (wire
+          (path F.Cu 300 69388 70305 70187 70304)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 70187 70304 74000 70300 74000 69480)
+          (type fix)
+        )
+      )
+      (net RXB5
+        (wire
+          (path F.Cu 300 74000 68010 74000 67500)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 74000 68520 74000 68010)
+          (type fix)
+        )
+      )
+      (net RXC5
+        (wire
+          (path F.Cu 300 74000 65500 74000 64700)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 74000 64700 74000 63280)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 74000 63900 72400 63875)
+          (type fix)
+        )
+      )
+      (net RXD5
+        (wire
+          (path F.Cu 300 77360 65200 77360 66000)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 74000 62320 74000 61400 77360 61400 77360 65200)
+          (type fix)
+        )
+      )
+      (net RXE5
+        (wire
+          (path F.Cu 300 77360 68000 77360 68800)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 77360 68800 77360 70520)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 77360 69800 76585 69800)
+          (type fix)
+        )
+      )
+      (net RXF5
+        (wire
+          (path F.Cu 470 77360 71480 77360 72475)
+          (type fix)
+        )
+      )
+      (net ANT5
+        (wire
+          (path F.Cu 300 65612 69005 64813 69003)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 64813 69003 63000 69000)
+          (type fix)
+        )
+      )
+      (net TXA6
+        (wire
+          (path F.Cu 470 122275 62400 121300 62400 121300 61480)
+          (type fix)
+        )
+      )
+      (net TXB6
+        (wire
+          (path F.Cu 470 121300 60520 121300 59500 118500 59500 118500 57950)
+          (type fix)
+        )
+      )
+      (net TXC6
+        (wire
+          (path F.Cu 470 115500 57950 115500 59500 113000 59500 113000 62520)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 113000 61000 111985 61000)
+          (type fix)
+        )
+      )
+      (net TXD6
+        (wire
+          (path F.Cu 300 112187 68357 111388 68355)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 113000 63480 113000 68360 112187 68357)
+          (type fix)
+        )
+      )
+      (net RXA6
+        (wire
+          (path F.Cu 300 111388 70305 112187 70304)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 112187 70304 116000 70300 116000 69480)
+          (type fix)
+        )
+      )
+      (net RXB6
+        (wire
+          (path F.Cu 300 116000 68010 116000 67500)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 116000 68520 116000 68010)
+          (type fix)
+        )
+      )
+      (net RXC6
+        (wire
+          (path F.Cu 300 116000 65500 116000 64700)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 116000 64700 116000 63280)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 116000 63900 114400 63875)
+          (type fix)
+        )
+      )
+      (net RXD6
+        (wire
+          (path F.Cu 300 119360 65200 119360 66000)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 116000 62320 116000 61400 119360 61400 119360 65200)
+          (type fix)
+        )
+      )
+      (net RXE6
+        (wire
+          (path F.Cu 300 119360 68000 119360 68800)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 119360 68800 119360 70520)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 119360 69800 118585 69800)
+          (type fix)
+        )
+      )
+      (net RXF6
+        (wire
+          (path F.Cu 470 119360 71480 119360 72475)
+          (type fix)
+        )
+      )
+      (net ANT6
+        (wire
+          (path F.Cu 300 107612 69005 106813 69003)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 106813 69003 105000 69000)
+          (type fix)
+        )
+      )
+      (net TXA7
+        (wire
+          (path F.Cu 470 164275 62400 163300 62400 163300 61480)
+          (type fix)
+        )
+      )
+      (net TXB7
+        (wire
+          (path F.Cu 470 163300 60520 163300 59500 160500 59500 160500 57950)
+          (type fix)
+        )
+      )
+      (net TXC7
+        (wire
+          (path F.Cu 470 157500 57950 157500 59500 155000 59500 155000 62520)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 155000 61000 153985 61000)
+          (type fix)
+        )
+      )
+      (net TXD7
+        (wire
+          (path F.Cu 300 154187 68357 153387 68355)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 155000 63480 155000 68360 154187 68357)
+          (type fix)
+        )
+      )
+      (net RXA7
+        (wire
+          (path F.Cu 300 153387 70305 154187 70304)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 154187 70304 158000 70300 158000 69480)
+          (type fix)
+        )
+      )
+      (net RXB7
+        (wire
+          (path F.Cu 300 158000 68010 158000 67500)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 158000 68520 158000 68010)
+          (type fix)
+        )
+      )
+      (net RXC7
+        (wire
+          (path F.Cu 300 158000 65500 158000 64700)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 158000 64700 158000 63280)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 158000 63900 156400 63875)
+          (type fix)
+        )
+      )
+      (net RXD7
+        (wire
+          (path F.Cu 300 161360 65200 161360 66000)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 158000 62320 158000 61400 161360 61400 161360 65200)
+          (type fix)
+        )
+      )
+      (net RXE7
+        (wire
+          (path F.Cu 300 161360 68000 161360 68800)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 161360 68800 161360 70520)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 161360 69800 160585 69800)
+          (type fix)
+        )
+      )
+      (net RXF7
+        (wire
+          (path F.Cu 470 161360 71480 161360 72475)
+          (type fix)
+        )
+      )
+      (net ANT7
+        (wire
+          (path F.Cu 300 149613 69005 148813 69003)
+          (type fix)
+        )
+        (wire
+          (path F.Cu 470 148813 69003 147000 69000)
+          (type fix)
+        )
+      )
+    )
+  )
+)

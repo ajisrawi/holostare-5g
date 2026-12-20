@@ -16,7 +16,47 @@
   <img alt="PCB" src="https://img.shields.io/badge/PCB-openpcb%20%2B%20OpenRoute-0f172a">
 </p>
 
-# HoloStare-M64
+# HoloStare-D64: a port at every element, staring at every phone at once
+
+**New design.** HoloStare-D64 gives every one of the 64 elements its own transmit and receive port, wired straight to an ADC and a DAC on four AMD RFSoC boards. There are no phase shifters, no combiner and **no beam steering**.
+
+In every uplink symbol the array records the wavefront of **every** phone. It then answers each phone with its own matched wavefront, all at the same time. That is a 4D holographic staring array: it fixes each phone in azimuth, elevation, range and time.
+
+<p align="center">
+  <img src="blender/renders/d64_01_assembled.png" alt="HoloStare-D64 assembled" width="49%">
+  <img src="blender/renders/d64_05_backend.png" alt="128 coax cables and the four RFSoC boards" width="49%">
+</p>
+
+<p align="center">
+  <img src="rf2/results/d64_multiuser.png" alt="Throughput vs number of phones" width="100%">
+  <img src="rf2/results/d64_4d.png" alt="All phones located at once in angle and range; 10 s of tracking" width="100%">
+</p>
+
+Simulated results (`rf2/digital_sim.py`). The model: 100 MHz, urban channels, phones from 50 m to 2 km, 3.3 dB system noise figure, and 0.3 dB / 3° per-channel calibration residual.
+
+| Phones served at once | D64: all at once | D64: groups of ≤ 8 taking turns | Analog M64: one per slot |
+|---|---|---|---|
+| 1 | 555 Mb/s | 555 Mb/s | 555 Mb/s |
+| 4 | 1.98 Gb/s (weakest phone 344) | same | 0.56 Gb/s |
+| 8 | 3.39 Gb/s (weakest phone 96) | same | 0.54 Gb/s |
+| 16 | 5.04 Gb/s (weakest phone 10) | 3.41 Gb/s (weakest phone 44) | 0.54 Gb/s |
+
+- **Range** is measured by time of flight. Median error is 3 mm; 95 % of fixes are within 0.26 m.
+- **Position** in 3-D for 8 moving phones out to 2 km: median error 1.2 m, 95 % within 2.7 m.
+- **One limit holds for any number of ports.** Two phones in exactly the same direction in line of sight have the same wavefront: correlation 1.00 in the simulation. The scheduler serves them in different slots or on different subcarriers.
+
+Hardware, sampling plan, clocking and limits: **[hardware/d64/README.md](hardware/d64/README.md)**.
+
+```bash
+python rf2/digital_sim.py --fresh       # multi-phone + 4D simulation -> rf2/results/d64_*
+python rfsoc/d64_rfsoc.py --plan        # RFSoC frequency plan and alias check
+node hardware/d64/build_frontend.mjs    # 8-channel front-end tile (openpcb)
+blender -b --python blender/build_d64.py
+```
+
+---
+
+# HoloStare-M64 (earlier analog design)
 
 A buildable **64-element (8 × 8) active phased array for 5G NR band n78 (3.3–3.8 GHz)** that **stares** at each user:
 it measures the phone's own wavefront and sends back its phase conjugate, out to kilometres.
@@ -110,6 +150,11 @@ Full design notes, the board stackup, connector pinouts, the power budget and br
 ├── assets/                 logo, banner + make_graphics.py
 ├── rf2/                    EMerge FEM model of the element (element.py), optimiser (opt_element.py),
 │                           array simulation (array_sim.py), results and plots
+├── hardware/d64/           D64: front-end tile (port at every element) + radiator, fab files, README
+├── rfsoc/d64_rfsoc.py      D64: RFSoC sampling plan and converter setup (PYNQ, untested)
+├── control/stare_digital.py D64 staring DSP: SRS extraction, 4D fix, RZF precoder, scheduler, tracker
+├── rf2/digital_sim.py      D64 multi-phone and 4D simulation
+├── blender/build_d64.py    D64 3-D model and renders
 ├── hardware/m64/           openpcb generators for the 8-channel tile and the radiator sheet,
 │   └── fab/                board projects, route log, Gerbers, BOM, CPL, STEP
 ├── blender/build_m64.py    3-D model from the real board data, renders, printable STLs

@@ -1,0 +1,896 @@
+{
+ "name": "HoloStare-D64-radiator",
+ "version": 1,
+ "layers": [
+  {
+   "name": "F.Cu",
+   "type": "signal",
+   "color": "#e8492f",
+   "direction": "horizontal",
+   "visible": true
+  },
+  {
+   "name": "B.Cu",
+   "type": "signal",
+   "color": "#2fa3e8",
+   "direction": "vertical",
+   "visible": true
+  }
+ ],
+ "outline": [
+  {
+   "x": 0,
+   "y": 0
+  },
+  {
+   "x": 168,
+   "y": 0
+  },
+  {
+   "x": 168,
+   "y": 92
+  },
+  {
+   "x": 0,
+   "y": 92
+  }
+ ],
+ "footprints": {
+  "Pin_D1.0mm_L10.0mm": {
+   "name": "Pin_D1.0mm_L10.0mm",
+   "pads": [
+    {
+     "id": "1",
+     "x": 0,
+     "y": 0,
+     "w": 2,
+     "h": 2,
+     "shape": "circle",
+     "th": true,
+     "drill": 1
+    }
+   ],
+   "outline": [
+    [
+     {
+      "x": 1.2509996003196804,
+      "y": 0
+     },
+     {
+      "x": 1.2083728226260815,
+      "y": 0.32378252197837476
+     },
+     {
+      "x": 1.0833974340010226,
+      "y": 0.6254998001598401
+     },
+     {
+      "x": 0.8845903006477067,
+      "y": 0.8845903006477066
+     },
+     {
+      "x": 0.6254998001598403,
+      "y": 1.0833974340010224
+     },
+     {
+      "x": 0.32378252197837476,
+      "y": 1.2083728226260815
+     },
+     {
+      "x": 7.660163281330574e-17,
+      "y": 1.2509996003196804
+     },
+     {
+      "x": -0.3237825219783749,
+      "y": 1.2083728226260815
+     },
+     {
+      "x": -0.6254998001598399,
+      "y": 1.0833974340010226
+     },
+     {
+      "x": -0.8845903006477066,
+      "y": 0.8845903006477067
+     },
+     {
+      "x": -1.0833974340010226,
+      "y": 0.6254998001598401
+     },
+     {
+      "x": -1.2083728226260813,
+      "y": 0.32378252197837515
+     },
+     {
+      "x": -1.2509996003196804,
+      "y": 1.5320326562661148e-16
+     },
+     {
+      "x": -1.2083728226260817,
+      "y": -0.3237825219783743
+     },
+     {
+      "x": -1.0833974340010224,
+      "y": -0.6254998001598403
+     },
+     {
+      "x": -0.8845903006477068,
+      "y": -0.8845903006477066
+     },
+     {
+      "x": -0.6254998001598407,
+      "y": -1.0833974340010224
+     },
+     {
+      "x": -0.32378252197837465,
+      "y": -1.2083728226260815
+     },
+     {
+      "x": -2.298048984399172e-16,
+      "y": -1.2509996003196804
+     },
+     {
+      "x": 0.3237825219783742,
+      "y": -1.2083728226260817
+     },
+     {
+      "x": 0.6254998001598403,
+      "y": -1.0833974340010224
+     },
+     {
+      "x": 0.8845903006477064,
+      "y": -0.8845903006477068
+     },
+     {
+      "x": 1.0833974340010222,
+      "y": -0.6254998001598407
+     },
+     {
+      "x": 1.2083728226260815,
+      "y": -0.3237825219783747
+     },
+     {
+      "x": 1.2509996003196804,
+      "y": -3.0640653125322296e-16
+     }
+    ]
+   ],
+   "body": {
+    "w": 2,
+    "h": 2
+   },
+   "outlineKind": "silk"
+  }
+ },
+ "components": [
+  {
+   "ref": "TA1",
+   "footprint": "Pin_D1.0mm_L10.0mm",
+   "value": "balun tab A",
+   "x": 21,
+   "y": 25.2,
+   "rot": 0,
+   "side": "front"
+  },
+  {
+   "ref": "TB1",
+   "footprint": "Pin_D1.0mm_L10.0mm",
+   "value": "balun tab B",
+   "x": 21,
+   "y": 20.8,
+   "rot": 0,
+   "side": "front"
+  },
+  {
+   "ref": "TA2",
+   "footprint": "Pin_D1.0mm_L10.0mm",
+   "value": "balun tab A",
+   "x": 63,
+   "y": 25.2,
+   "rot": 0,
+   "side": "front"
+  },
+  {
+   "ref": "TB2",
+   "footprint": "Pin_D1.0mm_L10.0mm",
+   "value": "balun tab B",
+   "x": 63,
+   "y": 20.8,
+   "rot": 0,
+   "side": "front"
+  },
+  {
+   "ref": "TA3",
+   "footprint": "Pin_D1.0mm_L10.0mm",
+   "value": "balun tab A",
+   "x": 105,
+   "y": 25.2,
+   "rot": 0,
+   "side": "front"
+  },
+  {
+   "ref": "TB3",
+   "footprint": "Pin_D1.0mm_L10.0mm",
+   "value": "balun tab B",
+   "x": 105,
+   "y": 20.8,
+   "rot": 0,
+   "side": "front"
+  },
+  {
+   "ref": "TA4",
+   "footprint": "Pin_D1.0mm_L10.0mm",
+   "value": "balun tab A",
+   "x": 147,
+   "y": 25.2,
+   "rot": 0,
+   "side": "front"
+  },
+  {
+   "ref": "TB4",
+   "footprint": "Pin_D1.0mm_L10.0mm",
+   "value": "balun tab B",
+   "x": 147,
+   "y": 20.8,
+   "rot": 0,
+   "side": "front"
+  },
+  {
+   "ref": "TA5",
+   "footprint": "Pin_D1.0mm_L10.0mm",
+   "value": "balun tab A",
+   "x": 21,
+   "y": 71.2,
+   "rot": 0,
+   "side": "front"
+  },
+  {
+   "ref": "TB5",
+   "footprint": "Pin_D1.0mm_L10.0mm",
+   "value": "balun tab B",
+   "x": 21,
+   "y": 66.8,
+   "rot": 0,
+   "side": "front"
+  },
+  {
+   "ref": "TA6",
+   "footprint": "Pin_D1.0mm_L10.0mm",
+   "value": "balun tab A",
+   "x": 63,
+   "y": 71.2,
+   "rot": 0,
+   "side": "front"
+  },
+  {
+   "ref": "TB6",
+   "footprint": "Pin_D1.0mm_L10.0mm",
+   "value": "balun tab B",
+   "x": 63,
+   "y": 66.8,
+   "rot": 0,
+   "side": "front"
+  },
+  {
+   "ref": "TA7",
+   "footprint": "Pin_D1.0mm_L10.0mm",
+   "value": "balun tab A",
+   "x": 105,
+   "y": 71.2,
+   "rot": 0,
+   "side": "front"
+  },
+  {
+   "ref": "TB7",
+   "footprint": "Pin_D1.0mm_L10.0mm",
+   "value": "balun tab B",
+   "x": 105,
+   "y": 66.8,
+   "rot": 0,
+   "side": "front"
+  },
+  {
+   "ref": "TA8",
+   "footprint": "Pin_D1.0mm_L10.0mm",
+   "value": "balun tab A",
+   "x": 147,
+   "y": 71.2,
+   "rot": 0,
+   "side": "front"
+  },
+  {
+   "ref": "TB8",
+   "footprint": "Pin_D1.0mm_L10.0mm",
+   "value": "balun tab B",
+   "x": 147,
+   "y": 66.8,
+   "rot": 0,
+   "side": "front"
+  },
+  {
+   "ref": "H1",
+   "footprint": "Hole_3.2mm",
+   "value": "",
+   "x": 4,
+   "y": 4,
+   "rot": 0,
+   "side": "front"
+  },
+  {
+   "ref": "H2",
+   "footprint": "Hole_3.2mm",
+   "value": "",
+   "x": 164,
+   "y": 4,
+   "rot": 0,
+   "side": "front"
+  },
+  {
+   "ref": "H3",
+   "footprint": "Hole_3.2mm",
+   "value": "",
+   "x": 4,
+   "y": 88,
+   "rot": 0,
+   "side": "front"
+  },
+  {
+   "ref": "H4",
+   "footprint": "Hole_3.2mm",
+   "value": "",
+   "x": 164,
+   "y": 88,
+   "rot": 0,
+   "side": "front"
+  }
+ ],
+ "nets": [
+  {
+   "name": "ARM_A0",
+   "pins": [
+    "TA1-1"
+   ]
+  },
+  {
+   "name": "ARM_B0",
+   "pins": [
+    "TB1-1"
+   ]
+  },
+  {
+   "name": "ARM_A1",
+   "pins": [
+    "TA2-1"
+   ]
+  },
+  {
+   "name": "ARM_B1",
+   "pins": [
+    "TB2-1"
+   ]
+  },
+  {
+   "name": "ARM_A2",
+   "pins": [
+    "TA3-1"
+   ]
+  },
+  {
+   "name": "ARM_B2",
+   "pins": [
+    "TB3-1"
+   ]
+  },
+  {
+   "name": "ARM_A3",
+   "pins": [
+    "TA4-1"
+   ]
+  },
+  {
+   "name": "ARM_B3",
+   "pins": [
+    "TB4-1"
+   ]
+  },
+  {
+   "name": "ARM_A4",
+   "pins": [
+    "TA5-1"
+   ]
+  },
+  {
+   "name": "ARM_B4",
+   "pins": [
+    "TB5-1"
+   ]
+  },
+  {
+   "name": "ARM_A5",
+   "pins": [
+    "TA6-1"
+   ]
+  },
+  {
+   "name": "ARM_B5",
+   "pins": [
+    "TB6-1"
+   ]
+  },
+  {
+   "name": "ARM_A6",
+   "pins": [
+    "TA7-1"
+   ]
+  },
+  {
+   "name": "ARM_B6",
+   "pins": [
+    "TB7-1"
+   ]
+  },
+  {
+   "name": "ARM_A7",
+   "pins": [
+    "TA8-1"
+   ]
+  },
+  {
+   "name": "ARM_B7",
+   "pins": [
+    "TB8-1"
+   ]
+  }
+ ],
+ "rules": {
+  "width": 0.25,
+  "clearance": 0.2,
+  "viaDiameter": 0.8,
+  "viaDrill": 0.4,
+  "edgeClearance": 0.5,
+  "minTrackWidth": 0.1,
+  "minAnnularRing": 0.1,
+  "holeToCopper": 0.25,
+  "holeToHole": 0.25,
+  "silkToCopper": 0.15,
+  "silkWidth": 0.15,
+  "maskExpansion": 0.05,
+  "minMaskSliver": 0.1,
+  "viaLength": 1.6,
+  "minMicroviaDiameter": 0.2,
+  "minMicroviaDrill": 0.1,
+  "laserHoleToCopper": 0.15,
+  "laserHoleToHole": 0.24,
+  "laserHoleToHoleSameNet": 0.13,
+  "parallelGap": 0,
+  "parallelLimit": 0,
+  "tandemGap": 0,
+  "tandemLimit": 0
+ },
+ "traces": [],
+ "vias": [],
+ "keepouts": [],
+ "zones": [
+  {
+   "id": 1,
+   "net": "ARM_A0",
+   "layer": "F.Cu",
+   "points": [
+    {
+     "x": 12.225,
+     "y": 23.564
+    },
+    {
+     "x": 29.775,
+     "y": 23.564
+    },
+    {
+     "x": 29.775,
+     "y": 39.049
+    },
+    {
+     "x": 12.225,
+     "y": 39.049
+    }
+   ],
+   "clearance": 0.2,
+   "dynamic": false
+  },
+  {
+   "id": 2,
+   "net": "ARM_B0",
+   "layer": "F.Cu",
+   "points": [
+    {
+     "x": 12.225,
+     "y": 6.951
+    },
+    {
+     "x": 29.775,
+     "y": 6.951
+    },
+    {
+     "x": 29.775,
+     "y": 22.436
+    },
+    {
+     "x": 12.225,
+     "y": 22.436
+    }
+   ],
+   "clearance": 0.2,
+   "dynamic": false
+  },
+  {
+   "id": 3,
+   "net": "ARM_A1",
+   "layer": "F.Cu",
+   "points": [
+    {
+     "x": 54.225,
+     "y": 23.564
+    },
+    {
+     "x": 71.775,
+     "y": 23.564
+    },
+    {
+     "x": 71.775,
+     "y": 39.049
+    },
+    {
+     "x": 54.225,
+     "y": 39.049
+    }
+   ],
+   "clearance": 0.2,
+   "dynamic": false
+  },
+  {
+   "id": 4,
+   "net": "ARM_B1",
+   "layer": "F.Cu",
+   "points": [
+    {
+     "x": 54.225,
+     "y": 6.951
+    },
+    {
+     "x": 71.775,
+     "y": 6.951
+    },
+    {
+     "x": 71.775,
+     "y": 22.436
+    },
+    {
+     "x": 54.225,
+     "y": 22.436
+    }
+   ],
+   "clearance": 0.2,
+   "dynamic": false
+  },
+  {
+   "id": 5,
+   "net": "ARM_A2",
+   "layer": "F.Cu",
+   "points": [
+    {
+     "x": 96.225,
+     "y": 23.564
+    },
+    {
+     "x": 113.775,
+     "y": 23.564
+    },
+    {
+     "x": 113.775,
+     "y": 39.049
+    },
+    {
+     "x": 96.225,
+     "y": 39.049
+    }
+   ],
+   "clearance": 0.2,
+   "dynamic": false
+  },
+  {
+   "id": 6,
+   "net": "ARM_B2",
+   "layer": "F.Cu",
+   "points": [
+    {
+     "x": 96.225,
+     "y": 6.951
+    },
+    {
+     "x": 113.775,
+     "y": 6.951
+    },
+    {
+     "x": 113.775,
+     "y": 22.436
+    },
+    {
+     "x": 96.225,
+     "y": 22.436
+    }
+   ],
+   "clearance": 0.2,
+   "dynamic": false
+  },
+  {
+   "id": 7,
+   "net": "ARM_A3",
+   "layer": "F.Cu",
+   "points": [
+    {
+     "x": 138.225,
+     "y": 23.564
+    },
+    {
+     "x": 155.775,
+     "y": 23.564
+    },
+    {
+     "x": 155.775,
+     "y": 39.049
+    },
+    {
+     "x": 138.225,
+     "y": 39.049
+    }
+   ],
+   "clearance": 0.2,
+   "dynamic": false
+  },
+  {
+   "id": 8,
+   "net": "ARM_B3",
+   "layer": "F.Cu",
+   "points": [
+    {
+     "x": 138.225,
+     "y": 6.951
+    },
+    {
+     "x": 155.775,
+     "y": 6.951
+    },
+    {
+     "x": 155.775,
+     "y": 22.436
+    },
+    {
+     "x": 138.225,
+     "y": 22.436
+    }
+   ],
+   "clearance": 0.2,
+   "dynamic": false
+  },
+  {
+   "id": 9,
+   "net": "ARM_A4",
+   "layer": "F.Cu",
+   "points": [
+    {
+     "x": 12.225,
+     "y": 69.564
+    },
+    {
+     "x": 29.775,
+     "y": 69.564
+    },
+    {
+     "x": 29.775,
+     "y": 85.049
+    },
+    {
+     "x": 12.225,
+     "y": 85.049
+    }
+   ],
+   "clearance": 0.2,
+   "dynamic": false
+  },
+  {
+   "id": 10,
+   "net": "ARM_B4",
+   "layer": "F.Cu",
+   "points": [
+    {
+     "x": 12.225,
+     "y": 52.951
+    },
+    {
+     "x": 29.775,
+     "y": 52.951
+    },
+    {
+     "x": 29.775,
+     "y": 68.436
+    },
+    {
+     "x": 12.225,
+     "y": 68.436
+    }
+   ],
+   "clearance": 0.2,
+   "dynamic": false
+  },
+  {
+   "id": 11,
+   "net": "ARM_A5",
+   "layer": "F.Cu",
+   "points": [
+    {
+     "x": 54.225,
+     "y": 69.564
+    },
+    {
+     "x": 71.775,
+     "y": 69.564
+    },
+    {
+     "x": 71.775,
+     "y": 85.049
+    },
+    {
+     "x": 54.225,
+     "y": 85.049
+    }
+   ],
+   "clearance": 0.2,
+   "dynamic": false
+  },
+  {
+   "id": 12,
+   "net": "ARM_B5",
+   "layer": "F.Cu",
+   "points": [
+    {
+     "x": 54.225,
+     "y": 52.951
+    },
+    {
+     "x": 71.775,
+     "y": 52.951
+    },
+    {
+     "x": 71.775,
+     "y": 68.436
+    },
+    {
+     "x": 54.225,
+     "y": 68.436
+    }
+   ],
+   "clearance": 0.2,
+   "dynamic": false
+  },
+  {
+   "id": 13,
+   "net": "ARM_A6",
+   "layer": "F.Cu",
+   "points": [
+    {
+     "x": 96.225,
+     "y": 69.564
+    },
+    {
+     "x": 113.775,
+     "y": 69.564
+    },
+    {
+     "x": 113.775,
+     "y": 85.049
+    },
+    {
+     "x": 96.225,
+     "y": 85.049
+    }
+   ],
+   "clearance": 0.2,
+   "dynamic": false
+  },
+  {
+   "id": 14,
+   "net": "ARM_B6",
+   "layer": "F.Cu",
+   "points": [
+    {
+     "x": 96.225,
+     "y": 52.951
+    },
+    {
+     "x": 113.775,
+     "y": 52.951
+    },
+    {
+     "x": 113.775,
+     "y": 68.436
+    },
+    {
+     "x": 96.225,
+     "y": 68.436
+    }
+   ],
+   "clearance": 0.2,
+   "dynamic": false
+  },
+  {
+   "id": 15,
+   "net": "ARM_A7",
+   "layer": "F.Cu",
+   "points": [
+    {
+     "x": 138.225,
+     "y": 69.564
+    },
+    {
+     "x": 155.775,
+     "y": 69.564
+    },
+    {
+     "x": 155.775,
+     "y": 85.049
+    },
+    {
+     "x": 138.225,
+     "y": 85.049
+    }
+   ],
+   "clearance": 0.2,
+   "dynamic": false
+  },
+  {
+   "id": 16,
+   "net": "ARM_B7",
+   "layer": "F.Cu",
+   "points": [
+    {
+     "x": 138.225,
+     "y": 52.951
+    },
+    {
+     "x": 155.775,
+     "y": 52.951
+    },
+    {
+     "x": 155.775,
+     "y": 68.436
+    },
+    {
+     "x": 138.225,
+     "y": 68.436
+    }
+   ],
+   "clearance": 0.2,
+   "dynamic": false
+  }
+ ],
+ "diffPairs": [],
+ "lengthGroups": [],
+ "nextId": 17,
+ "netClasses": [],
+ "classClearances": [],
+ "regions": [],
+ "texts": [],
+ "dimensions": [],
+ "rooms": [],
+ "variants": [],
+ "structures": [],
+ "waivers": [],
+ "backdrill": [],
+ "sources": [],
+ "loads": [],
+ "rfElements": [],
+ "voids": [],
+ "bondWires": [],
+ "bondProfiles": [],
+ "flexZones": [],
+ "bends": [],
+ "stiffeners": []
+}

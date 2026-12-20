@@ -1,0 +1,25 @@
+OpenRoute 0.1 — design HoloStare-D64-frontend: 108 nets, 192 components, 4 layers, resolution um 1
+lattice 961x527x2 pitch=175 connections=381
+fanout pass   1 | routed 249/381 | unrouted 132 | conflicts 0 | vias 249 | length 43.6mm | 0.4s
+route  pass   2 | routed 381/381 | unrouted 0 | conflicts 39 | vias 339 | length 1225.2mm | 1.2s
+route  pass   3 | routed 381/381 | unrouted 0 | conflicts 0 | vias 342 | length 1223.1mm | 0.5s
+clean  pass   4 | routed 381/381 | unrouted 0 | conflicts 0 | vias 307 | length 1273.5mm | 3.2s
+clean: improved 30 connections
+clean  pass   5 | routed 381/381 | unrouted 0 | conflicts 0 | vias 307 | length 1271.0mm | 2.9s
+clean: improved 2 connections
+wrote session ./HoloStare-D64-frontend.ses
+#ROUTING STATUS <<< HoloStare-D64-frontend >>>
+Nets         =      108   Connections         =      381
+Completion   =  100.00%   Unconnections       =        0
+Conflicts    =        0   Total Vias          =      307
+Routed length=   1271.025 mm
+# Overall Routing Time: 8.4s
+
+  Kind   Pass | Unroutes | Conflicts |  Vias |  Length(mm) |   Time
+  fanout    1 |      132 |         0 |   249 |       43.58 |    0.4s
+  route     2 |        0 |        39 |   339 |     1225.17 |    1.2s
+  route     3 |        0 |         0 |   342 |     1223.08 |    0.5s
+  clean     4 |        0 |         0 |   307 |     1273.47 |    3.2s
+  clean     5 |        0 |         0 |   307 |     1271.03 |    2.9s
+
+total time 8.4s
