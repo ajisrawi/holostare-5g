@@ -10,3 +10,25 @@ linkedin-post.md
 # OS
 Thumbs.db
 .DS_Store
+# Python virtual env (EMerge, scikit-rf)
+.venv/
+rf2/results/*.log
+# previous HoloStare-FR1 design (kept locally, no longer published)
+index.html
+rf/
+assets/concept.svg
+hardware/HoloStare-FR1.*
+hardware/README.md
+hardware/build_board.mjs
+hardware/fab/
+hardware/route.log
+blender/HoloStare-FR1.blend
+blender/build_models.py
+blender/renders/0*.png
+blender/stl/back_shell.stl
+blender/stl/feed_arm.stl
+blender/stl/feed_radome.stl
+blender/stl/front_bezel.stl
+blender/stl/radome_2mm.stl
+control/holo_control.py
+firmware/main.py

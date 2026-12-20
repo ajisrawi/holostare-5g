@@ -1,4 +1,4 @@
-"""Generate the repository graphics (logo, banner, concept diagram) as SVG.
+"""Generate the repository graphics (logo, banner) as SVG.
 
 The cell pattern in every graphic is a real 1-bit hologram: each cell of an
 8x8 surface is ON when the phase of a spherical wave from the focal point,
@@ -108,11 +108,11 @@ def banner():
                  f'fill="none" stroke="url(#on)" stroke-width="3" stroke-opacity="{max(op,0.08):.2f}"/>')
     b.append(f'<circle cx="{ux}" cy="{uy}" r="46" fill="url(#spot)"/>')
     b.append(f'<circle cx="{ux}" cy="{uy}" r="9" fill="#fff" filter="url(#glow)"/>')
-    b.append(f'<text x="{ux}" y="{uy+78}" text-anchor="middle" font-family="{FONT}" font-size="18" fill="#cbd5e1">focal point (x, y, depth, t)</text>')
+    b.append(f'<text x="{ux}" y="{uy+78}" text-anchor="middle" font-family="{FONT}" font-size="18" fill="#cbd5e1">steered beam (θ, φ)</text>')
     # title
     b.append(f'<text x="380" y="168" font-family="{FONT}" font-size="76" font-weight="800" fill="#f8fafc">Holo<tspan fill="{CYAN}">Stare</tspan></text>')
-    b.append(f'<text x="384" y="214" font-family="{FONT}" font-size="26" fill="#cbd5e1">A 5G antenna that focuses on a point in space — not a direction</text>')
-    tags = [("4D near-field focusing", CYAN), ("5G n78 · 3.5 GHz", MAG), ("1-bit reflectarray", AMBER)]
+    b.append(f'<text x="384" y="214" font-family="{FONT}" font-size="26" fill="#cbd5e1">64-element 5G active phased array — a radio chain behind every element</text>')
+    tags = [("64 radio chains", CYAN), ("5G n78 · 3.5 GHz", MAG), ("6-bit beam steering", AMBER)]
     x = 384
     for t, c in tags:
         w = 18 + len(t) * 10.4
@@ -166,7 +166,7 @@ def concept():
 
 
 if __name__ == "__main__":
-    for name, fn in (("logo.svg", logo), ("banner.svg", banner), ("concept.svg", concept)):
+    for name, fn in (("logo.svg", logo), ("banner.svg", banner)):
         with open(os.path.join(HERE, name), "w", encoding="utf-8") as f:
             f.write(fn())
         print("wrote", name)

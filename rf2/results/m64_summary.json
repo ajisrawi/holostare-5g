@@ -1,0 +1,47 @@
+{
+ "element": {
+  "Ld": 32.1,
+  "wd": 17.55,
+  "h": 16.96,
+  "g": 1.13,
+  "Ls_nH": 2.46
+ },
+ "lattice_mm": [
+  42.0,
+  46.0
+ ],
+ "elements": 64,
+ "phase_bits": 6,
+ "broadside_worst_S11_dB_n78": -28.76,
+ "scan_S11_dB_3.55GHz": {
+  "E": {
+   "0": -41.1,
+   "15": -27.1,
+   "30": -14.7,
+   "45": -7.3,
+   "55": -3.6
+  },
+  "H": {
+   "0": -41.1,
+   "15": -26.5,
+   "30": -15.8,
+   "45": -9.5,
+   "55": -6.6
+  }
+ },
+ "gain_dBi_broadside": 23.38,
+ "eirp_dBm_broadside": 58.4,
+ "eirp_dBm_scan45_E": 56.0,
+ "eirp_dBm_scan45_H": 56.4,
+ "assumed_P_per_channel_dBm": 17.0,
+ "grating_lobe_free_scan_deg_at_3.8GHz": {
+  "H": 61.4,
+  "E": 45.6
+ },
+ "dc_power_W": {
+  "per_channel_tx": 0.541,
+  "per_channel_rx": 0.336,
+  "array_tx": 34.6,
+  "array_rx": 21.5
+ }
+}
