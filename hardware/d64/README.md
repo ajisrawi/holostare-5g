@@ -90,6 +90,46 @@ The scheduler picks the better option.
 - **Calibration:** each channel's TX and RX gain and phase. Measure them with a probe antenna on boresight, or between neighbouring elements through mutual coupling (no external equipment needed). The simulation assumes 0.3 dB / 3° residual.
 - **FPGA data path:** OFDM FFT, SRS extraction and per-subcarrier precoding. This is a firmware project of its own and is not in this repository. `control/stare_digital.py` is its reference model.
 
+## On a 3 m dish: narrower spot, same 64 channels
+
+The bare panel's spot at 2 km is about 450 m wide, because the panel is only 0.34 m across. Put the D64 at the focus of a 3 m prime-focus dish and the dish becomes the aperture. The 64 elements then act as a **digital focal-plane array**: each element looks through the dish in its own direction. Staring is unchanged: the wavefront is measured through the dish and sent back conjugated, so dish surface errors are measured and cancelled too.
+
+<p align="center">
+  <img src="../../blender/renders/dish_01_overview_labelled.png" width="49%" alt="D64 on a 3 m dish">
+  <img src="../../blender/renders/dish_04_side_labelled.png" width="49%" alt="side view, focal length">
+  <img src="../../blender/renders/dish_02_feed_from_dish_labelled.png" width="49%" alt="feed seen from the dish">
+  <img src="../../blender/renders/dish_03_back_hub_labelled.png" width="49%" alt="hub box with the RFSoC boards">
+  <img src="../../rf2/results/dish_patterns.png" width="100%" alt="dish gain, patterns and field of view">
+</p>
+
+**Dish design** (`rf2/dish_sim.py`: physical optics with exact ray paths; panel and strut blockage included):
+
+| | Value |
+|---|---|
+| Reflector | 3.0 m prime-focus paraboloid, **f/D 0.35**: focal length 1.05 m, depth 0.54 m, rim seen at ±71° from the focus |
+| Feed | The D64 panel, dipoles on the focal plane, facing the dish |
+| Gain | **38.9 dBi** (aperture efficiency 0.62 incl. 6 % blockage), against 23 dBi for the bare panel: about 16 dB more each way |
+| Beam width | 1.9° → **about 67 m wide at 2 km** (bare panel: about 450 m) |
+| Field of view (−3 dB) | about **±7° azimuth × ±7.7° elevation** (bare panel: about ±60°) |
+| Why f/D 0.35 | f/D 0.30 widens the view to ±7.7° but loses 1 dB; 0.40–0.50 gain little and narrow the view. 0.35 is common on 3 m satellite-TV dishes. |
+
+A stock 3–3.7 m C-band dish works. Buy **prime focus** (not offset or Cassegrain), solid or mesh with holes under about 1 cm. Ask the seller for its f/D. If it differs from 0.35, set `FD` in `blender/build_dish.py` and in `rf2/dish_sim.py` and rerun.
+
+### Installation
+
+1. **Mount and dish.** Set the pole in a concrete base. Fit the az-el mount, then the dish on the mount, following the dish's own instructions. Leave the stock feed and its support off.
+2. **Feed collar.** Bolt a square collar (40 × 40 mm steel box section) around the D64 chassis frame.
+3. **Quadripod.** Fit four struts from the rim at 45°, 135°, 225° and 315° to the collar corners. Set the length so the **dipoles sit on the focal plane, 1.05 m from the dish vertex**, centred on the dish axis. The dipoles must face the dish and the heatsink must face outward. Tolerance: ±1 cm along the axis, ±1 cm sideways.
+4. **Hub box.** Bolt the IP65 hub box to the back of the dish hub. It holds the 4 RFSoC boards, the clock and SYSREF unit and the power supply.
+5. **Cables.** Run the 128 coax, the 5 V supply and the TXEN/SW_EN control in one conduit: down the lower strut, round the rim and along a rib to the hub box. The low-noise amplifiers and PAs sit at the feed, so cable loss after them does not raise the noise figure. Keep the 128 coax the same length; calibration removes what's left.
+6. **Point and calibrate.** Point the dish axis at the centre of the area to cover; the view is about ±7°. Then run the per-channel calibration: a probe on boresight in the far field, or element-to-element coupling.
+
+**Trade-offs.**
+- **Narrow view.** One dish covers a narrow sector. For wider coverage use several dishes pointed side by side, or a bigger feed.
+- **Same direction, same spot.** At 2 km, phones closer together than about 67 m in angle still share one spot.
+- **Same in-line limit.** Phones one behind the other cannot be separated by any aperture of this size. They are separated by time of flight on receive and by scheduling.
+- **Not EM-simulated.** The feed is modelled as ideal cos¹·² elements. Neither the panel's own edge diffraction nor its scattering back onto the dish is modelled.
+
 ## Limits
 
 - **Simulated, not measured.** Same element caveats as before: infinite-array element model, and the balun card is not EM-modelled.

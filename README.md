@@ -45,6 +45,12 @@ Simulated results (`rf2/digital_sim.py`). The model: 100 MHz, urban channels, ph
 - **Position** in 3-D for 8 moving phones out to 2 km: median error 1.2 m, 95 % within 2.7 m.
 - **One limit holds for any number of ports.** Two phones in exactly the same direction in line of sight have the same wavefront: correlation 1.00 in the simulation. The scheduler serves them in different slots or on different subcarriers.
 
+**On a 3 m dish.** Put the D64 at the focus of a 3 m prime-focus dish (f/D 0.35) and the gain rises to 38.9 dBi, about 16 dB more each way. The spot at 2 km shrinks from about 450 m to about 67 m, still with only 64 channels; the field of view narrows to about ±7°. The panel itself is unchanged, so staring works as before. The design, the simulation and the installation steps are in [hardware/d64/README.md](hardware/d64/README.md#on-a-3-m-dish-narrower-spot-same-64-channels).
+
+<p align="center">
+  <img src="blender/renders/dish_01_overview_labelled.png" alt="D64 installed on a 3 m dish" width="85%">
+</p>
+
 Hardware, sampling plan, clocking and limits: **[hardware/d64/README.md](hardware/d64/README.md)**.
 
 ```bash
@@ -52,6 +58,8 @@ python rf2/digital_sim.py --fresh       # multi-phone + 4D simulation -> rf2/res
 python rfsoc/d64_rfsoc.py --plan        # RFSoC frequency plan and alias check
 node hardware/d64/build_frontend.mjs    # 8-channel front-end tile (openpcb)
 blender -b --python blender/build_d64.py
+python rf2/dish_sim.py                  # 3 m dish: gain, beam width, field of view
+blender -b --python blender/build_dish.py && python blender/annotate_dish.py
 ```
 
 ---
@@ -155,6 +163,9 @@ Full design notes, the board stackup, connector pinouts, the power budget and br
 ├── control/stare_digital.py D64 staring DSP: SRS extraction, 4D fix, RZF precoder, scheduler, tracker
 ├── rf2/digital_sim.py      D64 multi-phone and 4D simulation
 ├── blender/build_d64.py    D64 3-D model and renders
+├── blender/build_dish.py   D64 on a 3 m dish: installation model, labelled renders (annotate_dish.py)
+├── rf2/dish_sim.py         3 m dish + D64 focal-plane array: physical-optics patterns and field of view
+├── rf2/aperture3m_sim.py   0.34 m vs 3 m aperture: transmit focus and phone separation
 ├── hardware/m64/           openpcb generators for the 8-channel tile and the radiator sheet,
 │   └── fab/                board projects, route log, Gerbers, BOM, CPL, STEP
 ├── blender/build_m64.py    3-D model from the real board data, renders, printable STLs
