@@ -6,7 +6,7 @@ __pycache__/
 # run logs
 rf/results/*.log
 # personal drafts
-linkedin-post.md
+linkedin-post*.md
 # OS
 Thumbs.db
 .DS_Store

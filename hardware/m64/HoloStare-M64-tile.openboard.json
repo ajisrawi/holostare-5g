@@ -1523,7 +1523,7 @@
   {
    "ref": "U106",
    "footprint": "SOIC-16",
-   "value": "74HC595",
+   "value": "74HCT595",
    "x": 31,
    "y": 36,
    "rot": 0,
@@ -1730,7 +1730,7 @@
   {
    "ref": "U206",
    "footprint": "SOIC-16",
-   "value": "74HC595",
+   "value": "74HCT595",
    "x": 73,
    "y": 36,
    "rot": 0,
@@ -1937,7 +1937,7 @@
   {
    "ref": "U306",
    "footprint": "SOIC-16",
-   "value": "74HC595",
+   "value": "74HCT595",
    "x": 115,
    "y": 36,
    "rot": 0,
@@ -2144,7 +2144,7 @@
   {
    "ref": "U406",
    "footprint": "SOIC-16",
-   "value": "74HC595",
+   "value": "74HCT595",
    "x": 157,
    "y": 36,
    "rot": 0,
@@ -2351,7 +2351,7 @@
   {
    "ref": "U506",
    "footprint": "SOIC-16",
-   "value": "74HC595",
+   "value": "74HCT595",
    "x": 11,
    "y": 56,
    "rot": 180,
@@ -2558,7 +2558,7 @@
   {
    "ref": "U606",
    "footprint": "SOIC-16",
-   "value": "74HC595",
+   "value": "74HCT595",
    "x": 53,
    "y": 56,
    "rot": 180,
@@ -2765,7 +2765,7 @@
   {
    "ref": "U706",
    "footprint": "SOIC-16",
-   "value": "74HC595",
+   "value": "74HCT595",
    "x": 95,
    "y": 56,
    "rot": 180,
@@ -2972,7 +2972,7 @@
   {
    "ref": "U806",
    "footprint": "SOIC-16",
-   "value": "74HC595",
+   "value": "74HCT595",
    "x": 137,
    "y": 56,
    "rot": 180,

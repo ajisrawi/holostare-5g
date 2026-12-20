@@ -1,12 +1,12 @@
 OpenRoute 0.1 — design HoloStare-M64-tile: 163 nets, 204 components, 4 layers, resolution um 1
 lattice 961x527x2 pitch=175 connections=733
-fanout pass   1 | routed 475/733 | unrouted 258 | conflicts 0 | vias 475 | length 83.1mm | 1.6s
-route  pass   2 | routed 733/733 | unrouted 0 | conflicts 461 | vias 871 | length 5494.8mm | 6.2s
-route  pass   3 | routed 733/733 | unrouted 0 | conflicts 65 | vias 874 | length 5538.4mm | 4.1s
-route  pass   4 | routed 732/733 | unrouted 1 | conflicts 9 | vias 868 | length 5499.6mm | 0.7s
-route  pass   5 | routed 733/733 | unrouted 0 | conflicts 9 | vias 871 | length 5566.1mm | 0.5s
-route  pass   6 | routed 733/733 | unrouted 0 | conflicts 9 | vias 871 | length 5566.1mm | 0.1s
-route  pass   7 | routed 733/733 | unrouted 0 | conflicts 2 | vias 875 | length 5580.4mm | 0.1s
+fanout pass   1 | routed 475/733 | unrouted 258 | conflicts 0 | vias 475 | length 83.1mm | 2.1s
+route  pass   2 | routed 733/733 | unrouted 0 | conflicts 461 | vias 871 | length 5494.8mm | 8.7s
+route  pass   3 | routed 733/733 | unrouted 0 | conflicts 65 | vias 874 | length 5538.4mm | 5.7s
+route  pass   4 | routed 732/733 | unrouted 1 | conflicts 9 | vias 868 | length 5499.6mm | 0.9s
+route  pass   5 | routed 733/733 | unrouted 0 | conflicts 9 | vias 871 | length 5566.1mm | 0.6s
+route  pass   6 | routed 733/733 | unrouted 0 | conflicts 9 | vias 871 | length 5566.1mm | 0.2s
+route  pass   7 | routed 733/733 | unrouted 0 | conflicts 2 | vias 875 | length 5580.4mm | 0.2s
 route  pass   8 | routed 733/733 | unrouted 0 | conflicts 2 | vias 875 | length 5580.4mm | 0.0s
 route  pass   9 | routed 733/733 | unrouted 0 | conflicts 2 | vias 875 | length 5580.4mm | 0.0s
 route  pass  10 | routed 733/733 | unrouted 0 | conflicts 2 | vias 875 | length 5580.4mm | 0.0s
@@ -24,9 +24,9 @@ route  pass  21 | routed 733/733 | unrouted 0 | conflicts 2 | vias 875 | length 
 route  pass  22 | routed 733/733 | unrouted 0 | conflicts 2 | vias 875 | length 5580.4mm | 0.0s
 route  pass  23 | routed 732/733 | unrouted 1 | conflicts 0 | vias 874 | length 5580.2mm | 0.0s
 route  pass  24 | routed 733/733 | unrouted 0 | conflicts 0 | vias 875 | length 5580.6mm | 0.0s
-clean  pass  25 | routed 733/733 | unrouted 0 | conflicts 0 | vias 813 | length 5642.2mm | 7.1s
+clean  pass  25 | routed 733/733 | unrouted 0 | conflicts 0 | vias 813 | length 5642.2mm | 8.1s
 clean: improved 51 connections
-clean  pass  26 | routed 733/733 | unrouted 0 | conflicts 0 | vias 802 | length 5622.9mm | 5.9s
+clean  pass  26 | routed 733/733 | unrouted 0 | conflicts 0 | vias 802 | length 5622.9mm | 6.9s
 clean: improved 17 connections
 wrote session ./HoloStare-M64-tile.ses
 #ROUTING STATUS <<< HoloStare-M64-tile >>>
@@ -34,16 +34,16 @@ Nets         =      163   Connections         =      733
 Completion   =  100.00%   Unconnections       =        0
 Conflicts    =        0   Total Vias          =      802
 Routed length=   5622.925 mm
-# Overall Routing Time: 26.9s
+# Overall Routing Time: 33.8s
 
   Kind   Pass | Unroutes | Conflicts |  Vias |  Length(mm) |   Time
-  fanout    1 |      258 |         0 |   475 |       83.13 |    1.6s
-  route     2 |        0 |       461 |   871 |     5494.82 |    6.2s
-  route     3 |        0 |        65 |   874 |     5538.40 |    4.1s
-  route     4 |        1 |         9 |   868 |     5499.55 |    0.7s
-  route     5 |        0 |         9 |   871 |     5566.05 |    0.5s
-  route     6 |        0 |         9 |   871 |     5566.05 |    0.1s
-  route     7 |        0 |         2 |   875 |     5580.40 |    0.1s
+  fanout    1 |      258 |         0 |   475 |       83.13 |    2.1s
+  route     2 |        0 |       461 |   871 |     5494.82 |    8.7s
+  route     3 |        0 |        65 |   874 |     5538.40 |    5.7s
+  route     4 |        1 |         9 |   868 |     5499.55 |    0.9s
+  route     5 |        0 |         9 |   871 |     5566.05 |    0.6s
+  route     6 |        0 |         9 |   871 |     5566.05 |    0.2s
+  route     7 |        0 |         2 |   875 |     5580.40 |    0.2s
   route     8 |        0 |         2 |   875 |     5580.40 |    0.0s
   route     9 |        0 |         2 |   875 |     5580.40 |    0.0s
   route    10 |        0 |         2 |   875 |     5580.40 |    0.0s
@@ -61,7 +61,7 @@ Routed length=   5622.925 mm
   route    22 |        0 |         2 |   875 |     5580.40 |    0.0s
   route    23 |        1 |         0 |   874 |     5580.23 |    0.0s
   route    24 |        0 |         0 |   875 |     5580.57 |    0.0s
-  clean    25 |        0 |         0 |   813 |     5642.18 |    7.1s
-  clean    26 |        0 |         0 |   802 |     5622.93 |    5.9s
+  clean    25 |        0 |         0 |   813 |     5642.18 |    8.1s
+  clean    26 |        0 |         0 |   802 |     5622.93 |    6.9s
 
-total time 26.9s
+total time 33.8s

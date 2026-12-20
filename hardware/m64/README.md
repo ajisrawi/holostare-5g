@@ -16,7 +16,7 @@ its own radio chain and phase shifter: the expensive, hot, power-hungry part of 
    (external)       │  (x8)  (printed, H-tree)│  6-bit φ    switch A  └RX─ 10p ─ QPL9547 ┐ │   │
                     │                          │                                ─ 10p ─┘ │   │
                     │                          │                         HMC849A switch B ─┴─ balun card ─ dipole
-                    │                          └── 74HC595: φ bits 1..6 + channel mute       │
+                    │                          └── 74HCT595: φ bits 1..6 + channel mute      │
                     └─ … 7 more tiles                                                         │
 ```
 
@@ -25,8 +25,9 @@ its own radio chain and phase shifter: the expensive, hot, power-hungry part of 
 | Aperture | 8 × 8 printed dipoles, 42 mm (H-plane) × 46 mm (E-plane) lattice, 336 × 368 mm |
 | Element | Wide printed dipole: Ld 32.1 mm, width 17.6 mm, gap 1.1 mm, 17.0 mm above the reflector. Fed through a vertical hook-balun card with a 2.4 nH series chip inductor. Optimised in EMerge, see below |
 | Channel | HMC648A 6-bit phase shifter (5.625° LSB) → HMC849A T/R switch → GVA-84 PA (TX) or QPL9547 LNA (RX) → HMC849A → antenna |
-| Control | One 74HC595 per channel: QA..QF = phase bits, QG = channel mute. 64 registers daisy-chained, 512 bits per frame. Global TXEN / TXEN_N for T/R. A frame loads in ≈ 0.3 ms from a Pico; a radio FPGA would take ≈ 10 µs |
+| Control | One 74HCT595 per channel (TTL-level inputs, so a 3.3 V Pico drives it while it runs from 5 V): QA..QF = phase bits, QG = channel mute. 64 registers daisy-chained, 512 bits per frame, shifted by the Pico's PIO at 10 MHz in 51 µs while the previous frame stays latched. Global TXEN / TXEN_N for T/R |
 | Tile | 168 × 92 mm, 4 layers, 8 channels + 1:8 Wilkinson + −5 V charge pump. Eight identical tiles make the array |
+| Staring (sim) | Measures the user's wavefront through the single RF port (73-frame Hadamard sounding, 5.2 ms) and transmits its conjugate. Within 0.5 dB of ideal from 30 m to 5 km; follows a car at 2 km. See [Staring](#staring-at-any-distance) |
 | Gain / EIRP (sim) | 23.4 dBi broadside. EIRP 58.4 dBm at 17 dBm per channel, 56 dBm at 45° scan |
 | DC power (est.) | ≈ 0.54 W per channel in TX, ≈ 35 W for the array; ≈ 22 W in RX. Needs the finned back plate |
 
@@ -61,6 +62,67 @@ The printed dipole at about λ/5 over the ground is the element real n78 panels 
   <img src="../../rf2/results/m64_element_s11.png" width="80%" alt="active S11">
   <img src="../../rf2/results/m64_patterns.png" width="100%" alt="patterns">
 </p>
+
+## Staring at any distance
+
+**Staring** means the array measures the user's own wavefront and sends back its phase conjugate.
+That needs no position, no codebook and no near-field or far-field model. The same code
+works at 30 m and at 5 km, and in multipath it uses the reflections too.
+
+### Why it isn't limited to the near field
+
+The earlier version tried to put a *focus spot* on the user. A focus can only be shaped in depth
+inside the aperture's near field, 2D²/λ ≈ 3 m for this 0.34 m panel. A radar does not find range
+that way: it measures range from the signal's **time of flight**, which works at any distance.
+Staring now does both:
+
+| Dimension | How it is measured | Works out to |
+|---|---|---|
+| Azimuth, elevation | per-element phase of the user's uplink pilot (Hadamard sounding) | any distance with link margin: 5 km simulated |
+| Range | delay across the 100 MHz band, resolution c/B = 3 m (round-trip timing removes the phone's clock offset) | any distance |
+| Time | re-sounding every 20 ms, with a covariance tracker | continuous |
+
+### Measuring 64 elements through one port
+
+All 64 chains meet in the Wilkinson tree, so the array cannot read one element directly. While the phone sends its uplink pilot, firmware command `S` plays 73 frames:
+
+- **Hadamard frames (64).** In frame *k*, every element is set to 0° or 180°, following row *k* of a 64 × 64 Hadamard matrix.
+- **Reference frames (9).** The current beam is played before every 8th Hadamard frame and once at the end. It tracks the common phase drift (Doppler, oscillator offset), which is removed before the inversion.
+- **Inversion.** Because HᵀH = 64·I, the per-element channel is g = Hᵀy / 64.
+
+All LNAs stay on in every frame, so the measurement noise is the LNAs' own. Muting all but one element instead loses the combiner and receiver noise figure: 4–7 dB worse at 2 km in the simulation, and more further out.
+
+The weights for the whole 100 MHz band are the principal eigenvector of the measured wideband covariance.
+
+### Simulated results (`rf2/staring_sim.py`)
+
+The simulation runs the same `control/stare.py` the controller uses. Its model:
+
+- exact spherical waves per element and subcarrier;
+- an urban scatterer model;
+- HMC648A phase/amplitude errors and calibration error;
+- receiver noise, and motion during the sounding.
+
+| Downlink SNR, 100 MHz | 30 m | 300 m | 1 km | **2 km** | 5 km |
+|---|---|---|---|---|---|
+| Line of sight: staring / ideal | 72.1 / 72.1 | 52.2 / 52.1 | 41.7 / 41.7 | **35.5 / 35.7** | 27.7 / 27.7 |
+| Urban, no line of sight (−20 dB): staring / ideal | 36.2 / 40.5 | 29.6 / 31.2 | 21.5 / 22.1 | **15.7 / 16.3** | 7.5 / 8.0 |
+
+- **Distance.** At 2 km, line of sight gives 35 dB SNR, enough for 256-QAM. The urban case without line of sight still gives 16 dB.
+- **Tracking.** A car 2 km away with no line of sight, crossing at 108 km/h for 20 s, stays on average 1.1 dB below ideal. Weights frozen at the start fall by up to 17 dB as the car leaves the beam.
+- **4D.** Two phones in the same direction at 1950 m and 2000 m have the same spatial channel (correlation 0.998), but range separates them cleanly. A car driving in is tracked in range with 9 cm rms error.
+
+<p align="center">
+  <img src="../../rf2/results/m64_staring_range.png" width="100%" alt="Staring SNR vs distance">
+  <img src="../../rf2/results/m64_staring_4d.png" width="100%" alt="Angle-range image and range track">
+  <img src="../../rf2/results/m64_staring_tracking.png" width="100%" alt="Tracking a car at 2 km">
+</p>
+
+**Honest limits of staring**
+- **One user per slot.** With one RF port the array forms one beam at a time. Two phones in the same direction at 2 km are served in different time slots or subcarriers, chosen by range, not in the same resource. Serving both at once needs at least two RF ports.
+- **No beam gain over a codebook in line of sight.** At 2 km in line of sight, a well-chosen 5G grid beam is already near ideal; staring matches it, without needing a codebook or a sweep. Staring's gain shows up in multipath and up close, where a plain beam is not ideal.
+- **The phone must send a pilot.** Staring follows phones that transmit (5G SRS). It does not see passive objects; that would be radar mode, which needs a transmitter and receiver at the same time.
+- **Calibration is essential.** Without the TX/RX calibration tables, staring loses about 20 dB.
 
 ## Boards
 
@@ -123,10 +185,12 @@ TRX +26 dBm ─ 1:8 div (−9.5) ─ tile 1:8 Wilkinson (−10) ─ HMC648A (−
 
 1. Power one tile from 5 V with a current limit. Check that −5 V (TPS60403 output) is present before applying RF: the HMC648A needs Vss.
 2. Run `firmware/m64_main.py` on a Pico and wire it to J2 of the first tile. Send `M` (mute), then `X 0` (RX).
-3. On a VNA, measure SMA-to-antenna-pin for each channel, stepping the phase codes with `P …`.
-   - Store the per-channel phase errors with `K <128 hex>`.
+3. On a VNA, measure SMA-to-antenna-pin for each channel in RX (`X 0`) and in TX (`X 1`), stepping the phase codes with `P …`.
+   - Store the per-channel phase errors with `K R <128 hex>` and `K T <128 hex>`. Staring needs both: the simulation shows it loses ~20 dB without this calibration.
+   - With the panel assembled, the same tables can be measured over the air: a probe antenna on boresight, Hadamard sounding in RX (`S`) and the reverse in TX.
    - Check the polarity of `PH_INVERT`, the HMC849A EN (mute) and the VCTL/TX throw against the datasheets. They are marked "verify" in the firmware and the generator.
 4. Mount the balun cards and the radiator sheet. Sweep a beam (`python control/m64_control.py --sweep`) in a shielded room or an anechoic chamber.
+5. Staring: connect an SDR to the common RF port and the Pico's GP8 (SYNC) to its trigger, have a test phone or a second SDR send the pilot, then run `python control/m64_control.py --stare --port COMx --sdr driver=…`. Check `firmware` reports `late 0` for the sounding; if the shared SRCLK bus rings at 10 MHz, add the 33 Ω series resistors or halve the PIO clock and raise `FRAME_US`.
 
 ## Limits
 
@@ -135,6 +199,6 @@ TRX +26 dBm ─ 1:8 div (−9.5) ─ tile 1:8 Wilkinson (−10) ─ HMC648A (−
   The next step is a full FEM of the dipole plus card.
 - **PA headroom.** 17 dBm per channel is close to the GVA-84's P1dB for OFDM. With the back-off EVM requires, plan on EIRP of about 52–55 dBm.
   A 1 W-class n78 PA per channel is the upgrade path, but it is also where the power and heat go.
-- **Pinouts.** HMC648A, HMC849A, QPL9547, GVA-84 and 74HC595 pin maps are taken from their datasheets.
+- **Pinouts.** HMC648A, HMC849A, QPL9547, GVA-84 and 74HCT595 pin maps are taken from their datasheets.
   Logic polarities (phase bits, EN, VCTL throw) must be confirmed on the bench.
 - **Regulatory.** n78 transmission needs a licence or an experimental permit.

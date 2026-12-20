@@ -12,7 +12,7 @@
 //   common RF -> HMC648A 6-bit phase shifter -> HMC849A T/R switch A
 //       TX: -> DC block -> GVA-84 PA -> DC block -> HMC849A switch B -> antenna
 //       RX: antenna -> switch B -> DC block -> QPL9547 LNA -> DC block -> switch A
-//   74HC595 per channel: 6 phase bits + channel mute;  all 8 registers daisy-chained.
+//   74HCT595 per channel (TTL-level inputs: driven from a 3.3 V Pico while powered from 5 V): 6 phase bits + channel mute;  all 8 registers daisy-chained.
 import { execFileSync } from 'node:child_process';
 import { readFileSync, writeFileSync, rmSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -171,7 +171,7 @@ for (let k = 0; k < 8; k++) {
   put('LFCSP16', SB, 16.5, 22.67, 180, 'HMC849ALP4CE');
   put('DFN8', LNA, 10.25, 25.5, 90, 'QPL9547');
   put('SOT89', PA, 9.0, 36.0, 90, 'GVA-84+');
-  put('SOIC-16', SR, 31.0, 36.0, 0, '74HC595');
+  put('SOIC-16', SR, 31.0, 36.0, 0, '74HCT595');
   put('C0402', id('C1'), 4.70, 31.0, 90, '10p');    // TX DC blocks
   put('C0402', id('C2'), 13.0, 29.0, 90, '10p');
   put('C0402', id('C3'), 10.0, 23.0, 90, '10p');    // RX DC blocks
@@ -184,7 +184,7 @@ for (let k = 0; k < 8; k++) {
   put('C0402', id('C8'), 1.6, 18.5, 90, '100n');    // PS Vss
   put('C0402', id('C9'), 2.0, 22.8, 0, '100n');     // switch A Vdd
   put('C0402', id('C10'), 19.6, 20.6, 0, '100n');   // switch B Vdd
-  put('C0402', id('C11'), 31.0, 31.0, 0, '100n');   // 74HC595
+  put('C0402', id('C11'), 31.0, 31.0, 0, '100n');   // 74HCT595
   put('R0402', id('R1'), 8.3, 23.2, 0, '0R');       // LNA Vb (bias enable) -> +5 V
   put('PIN', id('P1'), 21.0, 23.0, 0, 'feed: balun card RF');
   put('PIN', id('P2'), 21.0, 17.5, 0, 'feed: balun card GND');

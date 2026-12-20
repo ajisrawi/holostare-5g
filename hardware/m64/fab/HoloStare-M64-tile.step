@@ -1,7 +1,7 @@
 ISO-10303-21;
 HEADER;
 FILE_DESCRIPTION(('OpenBoard board and component bodies'),'2;1');
-FILE_NAME('HoloStare-M64-tile.step','2026-12-20T06:04:50',('OpenBoard'),(''),'OpenBoard','OpenBoard','');
+FILE_NAME('HoloStare-M64-tile.step','2026-12-20T06:37:40',('OpenBoard'),(''),'OpenBoard','OpenBoard','');
 FILE_SCHEMA(('AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }'));
 ENDSEC;
 DATA;

@@ -363,28 +363,28 @@
     )
     (component SOIC-16
       (place U106 31000 36000 front 0
-        (PN 74HC595)
+        (PN 74HCT595)
       )
       (place U206 73000 36000 front 0
-        (PN 74HC595)
+        (PN 74HCT595)
       )
       (place U306 115000 36000 front 0
-        (PN 74HC595)
+        (PN 74HCT595)
       )
       (place U406 157000 36000 front 0
-        (PN 74HC595)
+        (PN 74HCT595)
       )
       (place U506 11000 56000 front 180
-        (PN 74HC595)
+        (PN 74HCT595)
       )
       (place U606 53000 56000 front 180
-        (PN 74HC595)
+        (PN 74HCT595)
       )
       (place U706 95000 56000 front 180
-        (PN 74HC595)
+        (PN 74HCT595)
       )
       (place U806 137000 56000 front 180
-        (PN 74HC595)
+        (PN 74HCT595)
       )
     )
     (component C_0402_1005Metric

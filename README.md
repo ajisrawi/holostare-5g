@@ -18,7 +18,8 @@
 
 # HoloStare-M64
 
-A buildable **64-element (8 × 8) active phased array for 5G NR band n78 (3.3–3.8 GHz)**.
+A buildable **64-element (8 × 8) active phased array for 5G NR band n78 (3.3–3.8 GHz)** that **stares** at each user:
+it measures the phone's own wavefront and sends back its phase conjugate, out to kilometres.
 
 It is built the way a normal massive-MIMO panel is built: there is a **radio chain and a phase shifter behind every element**. Real panels have 64–256 of them.
 That is the expensive, hot, power-hungry part of a base-station antenna, and this project builds it in full:
@@ -48,7 +49,7 @@ That is the expensive, hot, power-hungry part of a base-station antenna, and thi
 ```
 common RF ─ 1:8 Wilkinson ─ HMC648A 6-bit φ ─ HMC849A ─┬─ TX: GVA-84 PA ──┬─ HMC849A ─ balun card ─ dipole
                                                          └─ RX: QPL9547 LNA ┘
-                         74HC595: 6 phase bits + mute  ·  global TXEN / TXEN_N
+                         74HCT595: 6 phase bits + mute  ·  global TXEN / TXEN_N
 ```
 
 | | |
@@ -57,7 +58,8 @@ common RF ─ 1:8 Wilkinson ─ HMC648A 6-bit φ ─ HMC849A ─┬─ TX: GVA-8
 | Element match | **−28.8 dB worst-case active S11 over all of n78** (EMerge FEM, infinite array, every neighbour driven) |
 | Scan match @ 3.55 GHz | −27 dB at 15°, −15 dB at 30°, −7 / −10 dB at 45° (E / H plane) |
 | Gain / EIRP (sim) | 23.4 dBi. EIRP 58.4 dBm broadside and 56 dBm at 45°, at 17 dBm per channel |
-| Phase control | 6 bit (5.625° steps). A frame loads in ≈ 0.3 ms from a Pico |
+| Phase control | 6 bit (5.625° steps). A frame loads in 51 µs (Pico PIO, 10 MHz) |
+| Staring (sim) | Within 0.5 dB of ideal from 30 m to 5 km in line of sight; 35 dB SNR at 2 km; follows a 108 km/h car at 2 km without line of sight |
 | Hardware | 8 identical 4-layer tiles (168 × 92 mm, 8 channels each). Each tile is 100 % routed, DRC clean, and has Gerbers, BOM, CPL and STEP files |
 | DC power (est.) | ≈ 35 W in TX, ≈ 22 W in RX. Needs the finned back plate |
 
@@ -66,9 +68,36 @@ common RF ─ 1:8 Wilkinson ─ HMC648A 6-bit φ ─ HMC849A ─┬─ TX: GVA-8
   <img src="rf2/results/m64_patterns.png" alt="Beam steering patterns" width="100%">
 </p>
 
-The same 64 phase shifters can also focus energy on a point in the near field instead of forming a far-field beam:
+## Staring: 4D, at any distance
 
-<p align="center"><img src="rf2/results/m64_focus.png" alt="Beam vs near-field focus" width="85%"></p>
+A normal 5G panel picks a beam from a fixed grid and follows the user with it. HoloStare-M64 does not pick a beam: it **measures the user**.
+
+1. **Measure.** While the phone sends its uplink pilot, the phase shifters play 64 Hadamard patterns (0° / 180°). From those 64 measurements, the controller recovers the phase of the signal at every one of the 64 elements, through the panel's single RF port.
+2. **Conjugate.** It transmits the phase conjugate, so every element's signal arrives at the phone in step: the antenna "stares" at it.
+3. **Range.** The delay across the 100 MHz band gives the phone's range to 3 m resolution.
+4. **Time.** It repeats every 20 ms and follows the phone as it moves.
+
+That gives four dimensions: azimuth, elevation, range and time. Range comes from time of flight, as in a radar, not from a near-field focus. So it works at 2 km, not just within the ~3 m near field of a 0.34 m panel.
+
+<p align="center">
+  <img src="rf2/results/m64_staring_range.png" alt="Staring SNR vs distance" width="100%">
+  <img src="rf2/results/m64_staring_4d.png" alt="Two phones at the same angle separated by range; range track" width="100%">
+  <img src="rf2/results/m64_staring_tracking.png" alt="Tracking a car at 2 km" width="100%">
+</p>
+
+Simulated with exact spherical waves, urban multipath, hardware errors and noise (`rf2/staring_sim.py`, running the same `control/stare.py` the controller runs):
+
+- **2 km, line of sight:** downlink SNR 35.5 dB (ideal 35.7).
+- **2 km, no line of sight:** 15.7 dB (ideal 16.3).
+- **Moving car:** a car crossing at 108 km/h stays within about 1 dB of ideal.
+- **Same direction, different range:** two phones 50 m apart in range are cleanly separated, although their spatial channels are identical (correlation 0.998).
+
+What it cannot do:
+
+- **One beam at a time.** With a single RF port, those two phones are served in turn rather than at once.
+- **Calibration is required.** Staring needs the TX/RX calibration tables; without them it loses about 20 dB.
+
+Details are in [hardware/m64/README.md](hardware/m64/README.md#staring-at-any-distance).
 
 Full design notes, the board stackup, connector pinouts, the power budget and bring-up steps are in
 **[hardware/m64/README.md](hardware/m64/README.md)**.
@@ -84,8 +113,10 @@ Full design notes, the board stackup, connector pinouts, the power budget and br
 ├── hardware/m64/           openpcb generators for the 8-channel tile and the radiator sheet,
 │   └── fab/                board projects, route log, Gerbers, BOM, CPL, STEP
 ├── blender/build_m64.py    3-D model from the real board data, renders, printable STLs
-├── firmware/m64_main.py    MicroPython beam controller for the Raspberry Pi Pico
-└── control/m64_control.py  beams, near-field focus, beam sweeps, serial upload
+├── firmware/m64_main.py    MicroPython controller for the Raspberry Pi Pico: PIO frame loading, Hadamard sounding
+├── control/stare.py        staring: sounding plan, channel recovery, conjugate weights, tracker
+├── control/m64_control.py  staring loop (SDR on the RF port), beams, focus, sweeps
+└── tests/test_firmware.py  bit-level test of the register chain and the sounding plan
 ```
 
 ## Quick start
@@ -97,6 +128,8 @@ pip install emerge scipy matplotlib pyserial
 python rf2/opt_element.py              # differential evolution, 4 parallel solves
 python rf2/opt_element.py --polish     # local refinement -> rf2/results/best_element.json
 python rf2/array_sim.py                # scan S11, patterns, EIRP, focus -> rf2/results/m64_*
+python rf2/staring_sim.py              # staring 30 m..5 km, tracking, angle-range image
+python tests/test_firmware.py          # firmware frame packing + sounding plan
 
 # boards (needs openpcb; set OPENPCB_HOME to its checkout)
 node hardware/m64/build_tile.mjs
@@ -104,6 +137,10 @@ node hardware/m64/build_radiator.mjs
 
 # 3-D model, renders and STLs
 blender -b --python blender/build_m64.py
+
+# stare at a simulated phone 2 km away, or at a real one (SDR on the array's RF port)
+python control/m64_control.py --stare --simulate 2000
+python control/m64_control.py --stare --port COM5 --sdr driver=uhd
 
 # steer a beam 30 deg off broadside, or focus on a point 0.6 m away
 python control/m64_control.py --beam 30 0 --port COM5
